@@ -1,87 +1,79 @@
 {
   "sign": "Taurus",
-  "date_ist": "Saturday, 28 November 2026",
-  "date_key": "2026-11-28",
-  "fetched_ist": "28 Nov 2026, 09:39 PM IST",
+  "date_ist": "Sunday, 29 November 2026",
+  "date_key": "2026-11-29",
+  "fetched_ist": "29 Nov 2026, 02:18 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
       "ok": true,
-      "source_date": "28-11-2026",
-      "text": "As concerns of your future grip you, you will start working on a method to improve things today. It is a day of moderation and there will be neither an insurmountable problem nor a eulogistic high to brag about by the end of it. Things might get dull around the evening, but be patient as the new sunrise will have more exciting prospects to offer, says Ganesha."
+      "source_date": "29-11-2026",
+      "text": "You will spend your day in the company of near and dear ones, says Ganesha. Family and friends might gather at your place and you will leave no stone unturned in welcoming them to your nest. In all probability, home makers will be able to shine in cooking as well as hosting, foresees Ganesha."
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
       "ok": true,
-      "source_date": "Nov 28, 2026",
-      "text": "You may find it hard to get rolling today, Taurus. Be careful about letting this tension build. The most important thing for you today is to relax. Tackle things one step at a time and finish one project before starting another. You could get overwhelmed if you have too many things on your plate at once."
+      "source_date": "Nov 29, 2026",
+      "text": "If you find yourself tired and irritable now, Taurus, you should know that this is normal. You may have had a few months that were a little too studious. Would you like to continue with the same rhythm? Be careful that your ambitions don't lead you to physical exhaustion. If you get sick, you will be even more frustrated. So be wise and take care of your own basic needs."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
       "ok": true,
-      "source_date": "November 28, 2026",
-      "text": "Nurturing vibes permeate the air, darling Taurus, as Venus aligns with Jupiter and Chiron. Even small kindnesses can crack the most stoic masks. Use this energy to learn about the people around you. Enjoy quiet moments alone to reflect on what matters most to you when Saturn activates this evening."
+      "source_date": "November 29, 2026",
+      "text": "Your world bustles with excitement, darling Taurus, as Pluto and Uranus align. Take in these brilliant vibes as you discover untapped potential and new possibilities. As creative ideas emerge, consider how they fit into your big picture. Maintain a practical disposition while honoring your intuition when the Leo Moon squares Mercury this afternoon. Focus on your responsibilities for the work week ahead as the notes of fate activate this evening, easing stress before it builds. You'll sleep easy knowing that you're prepared for Monday's arrival once the Sun and Saturn connect tonight."
     },
     {
       "name": "AstroSage",
       "url": "https://www.astrosage.com/horoscope/daily-taurus-horoscope.asp",
       "ok": true,
-      "source_date": "Saturday, November 28, 2026",
-      "text": "Today, your health is expected to be healthy. Due to your good health, you can plan to play with your friends today. Today, you can learn the skill of accumulating and saving money and put it to the right use. Festive atmosphere at home would ease your tension. Make sure you also participate in this and not remain like a silent spectator. Today, you can go to a park or shopping mall with young members of the family. Today, you will get to spend the best evening of your life with your spouse. Today, your health can worsen all of a sudden, due to which you will remain stressed throughout the day."
+      "source_date": "Sunday, November 29, 2026",
+      "text": "You will be happy as people around you extend support. You'll come to understand the fact today that investing often proves to be very beneficial for you, as any old investment made by you an offer profitable returns. You will face some problems today- but be realistic and do not expect miracles from people who extend help. Today, you will have ample time to spend with your spouse. Rudeness of your spouse might keep you upset throughout the day. Your qualities will make you worthy of appreciation among the people today."
     }
   ],
   "glance": {
     "good": [
       {
-        "t": "Due to your good health, you can plan to play with your friends today.",
+        "t": "You'll sleep easy knowing that you're prepared for Monday's arrival once the Sun and Saturn connect tonight.",
+        "src": "Astrology.com"
+      },
+      {
+        "t": "You will be happy as people around you extend support.",
         "src": "AstroSage"
       },
       {
-        "t": "Today, you will get to spend the best evening of your life with your spouse.",
+        "t": "Your qualities will make you worthy of appreciation among the people today.",
         "src": "AstroSage"
       }
     ],
     "heads": [
       {
-        "t": "It is a day of moderation and there will be neither an insurmountable problem nor a eulogistic high to brag about by the end of it.",
-        "src": "GaneshaSpeaks"
-      },
-      {
-        "t": "You may find it hard to get rolling today, Taurus.",
+        "t": "If you get sick, you will be even more frustrated.",
         "src": "Horoscope.com"
       },
       {
-        "t": "Festive atmosphere at home would ease your tension.",
-        "src": "AstroSage"
-      },
-      {
-        "t": "Today, your health can worsen all of a sudden, due to which you will remain stressed throughout the day.",
+        "t": "You will face some problems today- but be realistic and do not expect miracles from people who extend help.",
         "src": "AstroSage"
       }
     ],
     "todo": [
       {
-        "t": "Be careful about letting this tension build.",
+        "t": "If you find yourself tired and irritable now, Taurus, you should know that this is normal.",
         "src": "Horoscope.com"
       },
       {
-        "t": "You could get overwhelmed if you have too many things on your plate at once.",
+        "t": "Be careful that your ambitions don't lead you to physical exhaustion.",
         "src": "Horoscope.com"
       },
       {
-        "t": "Use this energy to learn about the people around you.",
+        "t": "Take in these brilliant vibes as you discover untapped potential and new possibilities.",
         "src": "Astrology.com"
       },
       {
-        "t": "Enjoy quiet moments alone to reflect on what matters most to you when Saturn activates this evening.",
+        "t": "Focus on your responsibilities for the work week ahead as the notes of fate activate this evening, easing stress before it builds.",
         "src": "Astrology.com"
-      },
-      {
-        "t": "Make sure you also participate in this and not remain like a silent spectator.",
-        "src": "AstroSage"
       }
     ]
   },
@@ -89,31 +81,27 @@
     "career": {
       "readings": [
         {
-          "text": "You might have to face your boss’s disapproval when he reviews your performance and finds a lot of work is pending from your end. Gear up and go that extra mile if you have to, but finish all those tasks, advises Ganesha.",
+          "text": "The lively and creative part of you will help you come up with amazing ideas at the workplace. The best thing about your ideas is that they ensure practicality that brings achievable results. A generous dose of confidence will help you accomplish your tasks with ease, suggests Ganesha.",
           "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
           "src": "GaneshaSpeaks"
         },
         {
-          "text": "You will be floating as if you are on cloud nine. Remember that joy shared is joy doubled.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
+          "text": "You will get into a power struggle with someone today that may be quite difficult to resolve. Even if you never come face to face with this person, his or her energy has a strong hold on you. Try to relax and remember the big picture.",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
       "bits": [
         {
-          "t": "As concerns of your future grip you, you will start working on a method to improve things today.",
-          "src": "GaneshaSpeaks"
-        },
-        {
-          "t": "Tackle things one step at a time and finish one project before starting another.",
-          "src": "Horoscope.com"
+          "t": "Focus on your responsibilities for the work week ahead as the notes of fate activate this evening, easing stress before it builds.",
+          "src": "Astrology.com"
         }
       ]
     },
     "money": {
       "readings": [
         {
-          "text": "New source of income may make you feel happy. Old sources may also present themselves strongly so that will give you sense of security. As the day goes ahead, you will shift your focus to planning.",
+          "text": "You shall be thinking more about money matters today, as compared to other days, predicts Ganesha.",
           "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
           "src": "GaneshaSpeaks"
         },
@@ -125,11 +113,15 @@
       ],
       "bits": [
         {
-          "t": "Today, you can learn the skill of accumulating and saving money and put it to the right use.",
+          "t": "You will spend your day in the company of near and dear ones, says Ganesha.",
+          "src": "GaneshaSpeaks"
+        },
+        {
+          "t": "You'll come to understand the fact today that investing often proves to be very beneficial for you, as any old investment made by you an offer profitable returns.",
           "src": "AstroSage"
         },
         {
-          "t": "Today, you will get to spend the best evening of your life with your spouse.",
+          "t": "Today, you will have ample time to spend with your spouse.",
           "src": "AstroSage"
         }
       ]
@@ -137,32 +129,28 @@
     "health": {
       "readings": [
         {
-          "text": "It is high time you devoted time to improve your fitness. Basically, you work long hours and neglect your health. Surely, it is your duty to give priority to your job, but your body also needs adequate rest – take a break!",
+          "text": "Expect to remain in the pink of health on this beautiful day. Ganesha therefore suggests that you should divert your energy in the right direction and prudently spend your time. Do some creative tasks to the make the most of today.",
           "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
           "src": "GaneshaSpeaks"
         },
         {
-          "text": "With the current astral energy at play, you will certainly witness frequent occasions where your judgment will be tested. This is a time of determination for you, and in no area of your life is it more important to make good decisions than when it comes to your health. There is no telling what the future holds, but you can prepare yourself by taking steps to enhance your wellness: we make daily decisions about our diet, rest, and exercise. Use your powers wisely!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
+          "text": "You are especially sensitive to your surroundings today. You may or may not be a designer or architect, but you do care about how the physical world looks. You require balance and harmony between your inner and outer worlds. If there is something you've been meaning to change in your home or wardrobe to give you more comfort or peace of mind, go ahead and get it done. Your inner world is affected by procrastination of any kind and is apt to get dragged down by unresolved issues.",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
       "bits": [
         {
-          "t": "Use this energy to learn about the people around you.",
+          "t": "If you find yourself tired and irritable now, Taurus, you should know that this is normal.",
+          "src": "Horoscope.com"
+        },
+        {
+          "t": "Focus on your responsibilities for the work week ahead as the notes of fate activate this evening, easing stress before it builds.",
           "src": "Astrology.com"
         },
         {
-          "t": "Today, your health is expected to be healthy.",
-          "src": "AstroSage"
-        },
-        {
-          "t": "Due to your good health, you can plan to play with your friends today.",
-          "src": "AstroSage"
-        },
-        {
-          "t": "Today, your health can worsen all of a sudden, due to which you will remain stressed throughout the day.",
-          "src": "AstroSage"
+          "t": "You'll sleep easy knowing that you're prepared for Monday's arrival once the Sun and Saturn connect tonight.",
+          "src": "Astrology.com"
         }
       ]
     }
@@ -171,13 +159,13 @@
     {
       "src": "GaneshaSpeaks",
       "number": "8",
-      "color": "Light Cream"
+      "color": "Light Emerald Green"
     },
     {
       "src": "AstroSage",
-      "number": "8",
-      "color": "Black and Blue",
-      "remedy": "If you have to spend with someone you don’t like, it might give you frustration. To avoid that, apply a tilak of white sandalwood on your forehead"
+      "number": "2",
+      "color": "Silver and White",
+      "remedy": "Chant ॐ (Om) for about 28 or 108 times with a peaceful mind, day-night to lead a happy family life."
     }
   ],
   "ratings": {
@@ -185,7 +173,7 @@
     "items": [
       {
         "label": "Health",
-        "stars": 5
+        "stars": 4
       },
       {
         "label": "Wealth",
@@ -193,22 +181,22 @@
       },
       {
         "label": "Family",
-        "stars": 5
-      },
-      {
-        "label": "Occupation",
         "stars": 1
       },
       {
-        "label": "Married Life",
+        "label": "Occupation",
         "stars": 5
+      },
+      {
+        "label": "Married Life",
+        "stars": 1
       }
     ]
   },
   "extras": [
     {
       "title": "Bonus",
-      "text": "Finding a shortcut won't save you time now. The slow route is the only way to go.",
+      "text": "You're one step closer to breaking a bad habit. Keep pushing yourself to grow.",
       "src": "Astrology.com"
     }
   ],
@@ -221,7 +209,7 @@
         "k24": 12786,
         "k22": 11720,
         "change22": -50,
-        "date": "28 November 2026",
+        "date": "29 November 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
       {
@@ -230,7 +218,7 @@
         "k22": 11980,
         "k24": null,
         "change22": null,
-        "date": "28 November 2026",
+        "date": "29 November 2026",
         "url": "https://www.policybazaar.com/gold-rate/hyderabad/"
       },
       {
@@ -301,56 +289,56 @@
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
       "ok": true,
-      "source_date": "28-11-2026",
-      "text": "As concerns of your future grip you, you will start working on a method to improve things today. It is a day of moderation and there will be neither an insurmountable problem nor a eulogistic high to brag about by the end of it. Things might get dull around the evening, but be patient as the new sunrise will have more exciting prospects to offer, says Ganesha.",
+      "source_date": "29-11-2026",
+      "text": "You will spend your day in the company of near and dear ones, says Ganesha. Family and friends might gather at your place and you will leave no stone unturned in welcoming them to your nest. In all probability, home makers will be able to shine in cooking as well as hosting, foresees Ganesha. Emotions will run wild and free with your sweetheart, predicts Ganesha.",
       "lucky": {
         "number": "8",
-        "color": "Light Cream"
+        "color": "Light Emerald Green"
       },
       "areas": {
         "health": {
-          "text": "It is high time you devoted time to improve your fitness. Basically, you work long hours and neglect your health. Surely, it is your duty to give priority to your job, but your body also needs adequate rest – take a break!",
+          "text": "Expect to remain in the pink of health on this beautiful day. Ganesha therefore suggests that you should divert your energy in the right direction and prudently spend your time. Do some creative tasks to the make the most of today.",
           "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
           "src": "GaneshaSpeaks"
         },
         "money": {
-          "text": "New source of income may make you feel happy. Old sources may also present themselves strongly so that will give you sense of security. As the day goes ahead, you will shift your focus to planning.",
+          "text": "You shall be thinking more about money matters today, as compared to other days, predicts Ganesha. You will be calculative but there will be conflict between heart and mind when it comes to spending money.",
           "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
           "src": "GaneshaSpeaks"
         },
         "career": {
-          "text": "You might have to face your boss’s disapproval when he reviews your performance and finds a lot of work is pending from your end. Gear up and go that extra mile if you have to, but finish all those tasks, advises Ganesha.",
+          "text": "The lively and creative part of you will help you come up with amazing ideas at the workplace. The best thing about your ideas is that they ensure practicality that brings achievable results. A generous dose of confidence will help you accomplish your tasks with ease, suggests Ganesha.",
           "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
           "src": "GaneshaSpeaks"
         }
       }
     },
     "hc_general": {
-      "text": "You may find it hard to get rolling today, Taurus. It's likely that you're caught in a gridlock between your mind and heart. Be careful about letting this tension build. The most important thing for you today is to relax. Tackle things one step at a time and finish one project before starting another. You could get overwhelmed if you have too many things on your plate at once.",
-      "date": "Nov 28, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
+      "text": "If you find yourself tired and irritable now, Taurus, you should know that this is normal. You may have had a few months that were a little too studious. Would you like to continue with the same rhythm? Be careful that your ambitions don't lead you to physical exhaustion. If you get sick, you will be even more frustrated. So be wise and take care of your own basic needs.",
+      "date": "Nov 29, 2026",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
     },
     "hc_career": {
-      "text": "You will be floating as if you are on cloud nine. Be sure to share this love and radiance with others instead of keeping it all to yourself. Remember that joy shared is joy doubled. Your co-workers will love you for it.",
-      "date": "Nov 28, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
+      "text": "You will get into a power struggle with someone today that may be quite difficult to resolve. Even if you never come face to face with this person, his or her energy has a strong hold on you. Try to relax and remember the big picture.",
+      "date": "Nov 29, 2026",
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
     },
     "hc_wellness": {
-      "text": "With the current astral energy at play, you will certainly witness frequent occasions where your judgment will be tested. This is a time of determination for you, and in no area of your life is it more important to make good decisions than when it comes to your health. There is no telling what the future holds, but you can prepare yourself by taking steps to enhance your wellness: we make daily decisions about our diet, rest, and exercise. Use your powers wisely!",
-      "date": "Nov 28, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
+      "text": "You are especially sensitive to your surroundings today. You may or may not be a designer or architect, but you do care about how the physical world looks. You require balance and harmony between your inner and outer worlds. If there is something you've been meaning to change in your home or wardrobe to give you more comfort or peace of mind, go ahead and get it done. Your inner world is affected by procrastination of any kind and is apt to get dragged down by unresolved issues.",
+      "date": "Nov 29, 2026",
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
     },
     "hc_money": {
       "text": "You're poised to take advantage of new opportunities. Your masculine and feminine energies are working together, which has a positive effect on your bottom line. Your shared investments and property may require some action on your part. Just wait a few days before signing any paperwork or agreements. You and your partner should be on the same page, regardless.",
       "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2"
     },
     "ac": {
-      "text": "Nurturing vibes permeate the air, darling Taurus, as Venus aligns with Jupiter and Chiron. Don't shy away from the warmth others show you, and remember to love and care for them openly, too. Heartfelt interactions are abundant as the Leo Moon aspects Neptune, Pluto, and Uranus. Even small kindnesses can crack the most stoic masks. Use this energy to learn about the people around you. Clear the afternoon to spend quality time with your closest companions once the Sun and Luna align. Enjoy quiet moments alone to reflect on what matters most to you when Saturn activates this evening.",
-      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
+      "text": "Your world bustles with excitement, darling Taurus, as Pluto and Uranus align. Take in these brilliant vibes as you discover untapped potential and new possibilities. As creative ideas emerge, consider how they fit into your big picture. Maintain a practical disposition while honoring your intuition when the Leo Moon squares Mercury this afternoon. Otherwise, you may begin to over-romanticize relationships or situations you don't fully understand. Focus on your responsibilities for the work week ahead as the notes of fate activate this evening, easing stress before it builds. You'll sleep easy knowing that you're prepared for Monday's arrival once the Sun and Saturn connect tonight.",
+      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
       "extras": [
         {
           "title": "Bonus",
-          "text": "Finding a shortcut won't save you time now. The slow route is the only way to go.",
+          "text": "You're one step closer to breaking a bad habit. Keep pushing yourself to grow.",
           "src": "Astrology.com"
         }
       ]
@@ -359,17 +347,17 @@
       "name": "AstroSage",
       "url": "https://www.astrosage.com/horoscope/daily-taurus-horoscope.asp",
       "ok": true,
-      "source_date": "Saturday, November 28, 2026",
-      "text": "Today, your health is expected to be healthy. Due to your good health, you can plan to play with your friends today.  Today, you can learn the skill of accumulating and saving money and put it to the right use.  Festive atmosphere at home would ease your tension. Make sure you also participate in this and not remain like a silent spectator. New romance seems certain for some- Your love will blossom your life.  Today, you can go to a park or shopping mall with young members of the family.  Today, you will get to spend the best evening of your life with your spouse. Today, your health can worsen all of a sudden, due to which you will remain stressed throughout the day.",
+      "source_date": "Sunday, November 29, 2026",
+      "text": "You will be happy as people around you extend support.  You'll come to understand the fact today that investing often proves to be very beneficial for you, as any old investment made by you an offer profitable returns.  You will face some problems today- but be realistic and do not expect miracles from people who extend help. Even your precious gifts/presents might not bring in the cheerful moments, because it could be discarded by your lover. Today, you will have ample time to spend with your spouse. Your lover will feel overwhelmed at the attention and love s/he will get.  Rudeness of your spouse might keep you upset throughout the day. Your qualities will make you worthy of appreciation among the people today.",
       "lucky": {
-        "number": "8",
-        "color": "Black and Blue",
-        "remedy": "If you have to spend with someone you don’t like, it might give you frustration. To avoid that, apply a tilak of white sandalwood on your forehead"
+        "number": "2",
+        "color": "Silver and White",
+        "remedy": "Chant ॐ (Om) for about 28 or 108 times with a peaceful mind, day-night to lead a happy family life."
       },
       "ratings": [
         {
           "label": "Health",
-          "stars": 5
+          "stars": 4
         },
         {
           "label": "Wealth",
@@ -377,19 +365,19 @@
         },
         {
           "label": "Family",
-          "stars": 5
-        },
-        {
-          "label": "Love",
-          "stars": 5
-        },
-        {
-          "label": "Occupation",
           "stars": 1
         },
         {
-          "label": "Married Life",
+          "label": "Love",
+          "stars": 1
+        },
+        {
+          "label": "Occupation",
           "stars": 5
+        },
+        {
+          "label": "Married Life",
+          "stars": 1
         }
       ]
     },
@@ -397,20 +385,20 @@
       "key": "home",
       "name": "Home",
       "area": "",
-      "label": "Partly cloudy",
-      "icon": "⛅",
+      "label": "Cloudy",
+      "icon": "☁️",
       "now": {
-        "iso": "2026-11-28T21:30",
-        "time": "9:30 PM",
-        "hour": 21.5,
-        "temp": 21,
-        "feels": 22,
-        "humidity": 61,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-11-29T02:15",
+        "time": "2:15 AM",
+        "hour": 2.25,
+        "temp": 20,
+        "feels": 19,
+        "humidity": 63,
+        "label": "Clear sky",
+        "icon": "🌙"
       },
       "high": 28,
-      "low": 20,
+      "low": 17,
       "rain": 0,
       "uv": 6.65,
       "periods": [
@@ -420,213 +408,101 @@
           "to": 12,
           "icon": "⛅",
           "label": "Partly cloudy",
-          "temp": 23,
+          "temp": 22,
           "rain": 0
         },
         {
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "🌤️",
-          "label": "Mostly clear",
-          "temp": 28,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 27,
           "rain": 0
         },
         {
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 24,
-          "rain": 0
-        },
-        {
-          "name": "Night",
-          "from": 21,
-          "to": 30,
           "icon": "⛅",
           "label": "Partly cloudy",
-          "temp": 20,
-          "rain": 0
-        }
-      ],
-      "log": {
-        "Morning": {
-          "iso": "2026-11-28T09:45",
-          "time": "9:45 AM",
-          "temp": 24,
-          "feels": 25,
-          "humidity": 65,
-          "label": "Clear sky",
-          "icon": "☀️"
-        },
-        "Afternoon": {
-          "iso": "2026-11-28T15:00",
-          "time": "3:00 PM",
-          "temp": 28,
-          "feels": 28,
-          "humidity": 45,
-          "label": "Mostly clear",
-          "icon": "🌤️"
-        },
-        "Night": {
-          "iso": "2026-11-28T21:30",
-          "time": "9:30 PM",
-          "temp": 21,
-          "feels": 22,
-          "humidity": 61,
-          "label": "Partly cloudy",
-          "icon": "⛅"
-        }
-      }
-    },
-    "wxlog_home": {
-      "Morning": {
-        "iso": "2026-11-28T09:45",
-        "time": "9:45 AM",
-        "temp": 24,
-        "feels": 25,
-        "humidity": 65,
-        "label": "Clear sky",
-        "icon": "☀️"
-      },
-      "Afternoon": {
-        "iso": "2026-11-28T15:00",
-        "time": "3:00 PM",
-        "temp": 28,
-        "feels": 28,
-        "humidity": 45,
-        "label": "Mostly clear",
-        "icon": "🌤️"
-      },
-      "Night": {
-        "iso": "2026-11-28T21:30",
-        "time": "9:30 PM",
-        "temp": 21,
-        "feels": 22,
-        "humidity": 61,
-        "label": "Partly cloudy",
-        "icon": "⛅"
-      }
-    },
-    "wx_office": {
-      "key": "office",
-      "name": "Office",
-      "area": "",
-      "label": "Partly cloudy",
-      "icon": "⛅",
-      "now": {
-        "iso": "2026-11-28T21:30",
-        "time": "9:30 PM",
-        "hour": 21.5,
-        "temp": 21,
-        "feels": 22,
-        "humidity": 60,
-        "label": "Partly cloudy",
-        "icon": "⛅"
-      },
-      "high": 29,
-      "low": 20,
-      "rain": 0,
-      "uv": 6.65,
-      "periods": [
-        {
-          "name": "Morning",
-          "from": 6,
-          "to": 12,
-          "icon": "🌤️",
-          "label": "Mostly clear",
           "temp": 23,
           "rain": 0
         },
         {
-          "name": "Afternoon",
-          "from": 12,
-          "to": 17,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 28,
-          "rain": 0
-        },
-        {
-          "name": "Evening",
-          "from": 17,
-          "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 24,
-          "rain": 0
-        },
-        {
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 19,
           "rain": 0
         }
       ],
-      "log": {
-        "Morning": {
-          "iso": "2026-11-28T09:45",
-          "time": "9:45 AM",
-          "temp": 24,
-          "feels": 25,
-          "humidity": 62,
-          "label": "Clear sky",
-          "icon": "☀️"
-        },
-        "Afternoon": {
-          "iso": "2026-11-28T15:00",
-          "time": "3:00 PM",
-          "temp": 28,
-          "feels": 28,
-          "humidity": 43,
-          "label": "Clear sky",
-          "icon": "☀️"
-        },
-        "Night": {
-          "iso": "2026-11-28T21:30",
-          "time": "9:30 PM",
-          "temp": 21,
-          "feels": 22,
-          "humidity": 60,
+      "log": {}
+    },
+    "wxlog_home": {},
+    "wx_office": {
+      "key": "office",
+      "name": "Office",
+      "area": "",
+      "label": "Cloudy",
+      "icon": "☁️",
+      "now": {
+        "iso": "2026-11-29T02:15",
+        "time": "2:15 AM",
+        "hour": 2.25,
+        "temp": 20,
+        "feels": 19,
+        "humidity": 65,
+        "label": "Clear sky",
+        "icon": "🌙"
+      },
+      "high": 28,
+      "low": 18,
+      "rain": 0,
+      "uv": 6.7,
+      "periods": [
+        {
+          "name": "Morning",
+          "from": 6,
+          "to": 12,
+          "icon": "⛅",
           "label": "Partly cloudy",
-          "icon": "⛅"
+          "temp": 22,
+          "rain": 0
+        },
+        {
+          "name": "Afternoon",
+          "from": 12,
+          "to": 17,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 27,
+          "rain": 0
+        },
+        {
+          "name": "Evening",
+          "from": 17,
+          "to": 21,
+          "icon": "⛅",
+          "label": "Partly cloudy",
+          "temp": 23,
+          "rain": 0
+        },
+        {
+          "name": "Night",
+          "from": 21,
+          "to": 30,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 18,
+          "rain": 0
         }
-      }
+      ],
+      "log": {}
     },
-    "wxlog_office": {
-      "Morning": {
-        "iso": "2026-11-28T09:45",
-        "time": "9:45 AM",
-        "temp": 24,
-        "feels": 25,
-        "humidity": 62,
-        "label": "Clear sky",
-        "icon": "☀️"
-      },
-      "Afternoon": {
-        "iso": "2026-11-28T15:00",
-        "time": "3:00 PM",
-        "temp": 28,
-        "feels": 28,
-        "humidity": 43,
-        "label": "Clear sky",
-        "icon": "☀️"
-      },
-      "Night": {
-        "iso": "2026-11-28T21:30",
-        "time": "9:30 PM",
-        "temp": 21,
-        "feels": 22,
-        "humidity": 60,
-        "label": "Partly cloudy",
-        "icon": "⛅"
-      }
-    },
+    "wxlog_office": {},
     "gold": {
       "rows": {
         "GoodReturns": {
@@ -635,7 +511,7 @@
           "k24": 12786,
           "k22": 11720,
           "change22": -50,
-          "date": "28 November 2026",
+          "date": "29 November 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
         "PolicyBazaar": {
@@ -644,7 +520,7 @@
           "k22": 11980,
           "k24": 12579,
           "change22": null,
-          "date": "28 November 2026",
+          "date": "29 November 2026",
           "url": "https://www.policybazaar.com/gold-rate/hyderabad/"
         },
         "IBJA": {
@@ -713,21 +589,21 @@
   },
   "panchang": {
     "city": "Hyderabad",
-    "date": "2026-11-28",
-    "sunrise": "6:26 AM",
+    "date": "2026-11-29",
+    "sunrise": "6:27 AM",
     "sunset": "5:40 PM",
-    "sunrise_iso": "2026-11-28T06:26+05:30",
-    "sunset_iso": "2026-11-28T17:40+05:30",
-    "tithi": "Krishna Chaturthi",
-    "tithi_until": "6:40 AM",
-    "tithi_next": "Krishna Panchami",
-    "nakshatra": "Punarvasu",
-    "nak_until": "12:50 PM",
-    "nak_next": "Pushya",
+    "sunrise_iso": "2026-11-29T06:27+05:30",
+    "sunset_iso": "2026-11-29T17:40+05:30",
+    "tithi": "Krishna Shashthi",
+    "tithi_until": "1:48 AM, 30 Nov",
+    "tithi_next": "Krishna Saptami",
+    "nakshatra": "Pushya",
+    "nak_until": "10:59 AM",
+    "nak_next": "Ashlesha",
     "paksha": "Krishna Paksha · waning moon",
-    "rahu": "9:15 AM to 10:39 AM",
-    "rahu_start": "2026-11-28T09:15+05:30",
-    "rahu_end": "2026-11-28T10:39+05:30"
+    "rahu": "4:16 PM to 5:40 PM",
+    "rahu_start": "2026-11-29T16:16+05:30",
+    "rahu_end": "2026-11-29T17:40+05:30"
   },
   "festivals": {
     "today": [],
@@ -736,30 +612,30 @@
       "moon": false,
       "date": "2026-12-24",
       "label": "Thu, 24 Dec",
-      "days": 26
+      "days": 25
     }
   },
   "weather": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "places": [
       {
         "key": "home",
         "name": "Home",
         "area": "",
-        "label": "Partly cloudy",
-        "icon": "⛅",
+        "label": "Cloudy",
+        "icon": "☁️",
         "now": {
-          "iso": "2026-11-28T21:30",
-          "time": "9:30 PM",
-          "hour": 21.5,
-          "temp": 21,
-          "feels": 22,
-          "humidity": 61,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-11-29T02:15",
+          "time": "2:15 AM",
+          "hour": 2.25,
+          "temp": 20,
+          "feels": 19,
+          "humidity": 63,
+          "label": "Clear sky",
+          "icon": "🌙"
         },
         "high": 28,
-        "low": 20,
+        "low": 17,
         "rain": 0,
         "uv": 6.65,
         "periods": [
@@ -769,154 +645,98 @@
             "to": 12,
             "icon": "⛅",
             "label": "Partly cloudy",
-            "temp": 23,
+            "temp": 22,
             "rain": 0
           },
           {
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "🌤️",
-            "label": "Mostly clear",
-            "temp": 28,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 27,
             "rain": 0
           },
           {
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 24,
+            "icon": "⛅",
+            "label": "Partly cloudy",
+            "temp": 23,
             "rain": 0
           },
           {
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 20,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 19,
             "rain": 0
           }
         ],
-        "log": {
-          "Morning": {
-            "iso": "2026-11-28T09:45",
-            "time": "9:45 AM",
-            "temp": 24,
-            "feels": 25,
-            "humidity": 65,
-            "label": "Clear sky",
-            "icon": "☀️"
-          },
-          "Afternoon": {
-            "iso": "2026-11-28T15:00",
-            "time": "3:00 PM",
-            "temp": 28,
-            "feels": 28,
-            "humidity": 45,
-            "label": "Mostly clear",
-            "icon": "🌤️"
-          },
-          "Night": {
-            "iso": "2026-11-28T21:30",
-            "time": "9:30 PM",
-            "temp": 21,
-            "feels": 22,
-            "humidity": 61,
-            "label": "Partly cloudy",
-            "icon": "⛅"
-          }
-        }
+        "log": {}
       },
       {
         "key": "office",
         "name": "Office",
         "area": "",
-        "label": "Partly cloudy",
-        "icon": "⛅",
+        "label": "Cloudy",
+        "icon": "☁️",
         "now": {
-          "iso": "2026-11-28T21:30",
-          "time": "9:30 PM",
-          "hour": 21.5,
-          "temp": 21,
-          "feels": 22,
-          "humidity": 60,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-11-29T02:15",
+          "time": "2:15 AM",
+          "hour": 2.25,
+          "temp": 20,
+          "feels": 19,
+          "humidity": 65,
+          "label": "Clear sky",
+          "icon": "🌙"
         },
-        "high": 29,
-        "low": 20,
+        "high": 28,
+        "low": 18,
         "rain": 0,
-        "uv": 6.65,
+        "uv": 6.7,
         "periods": [
           {
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "🌤️",
-            "label": "Mostly clear",
-            "temp": 23,
+            "icon": "⛅",
+            "label": "Partly cloudy",
+            "temp": 22,
             "rain": 0
           },
           {
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 28,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 27,
             "rain": 0
           },
           {
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 24,
+            "icon": "⛅",
+            "label": "Partly cloudy",
+            "temp": 23,
             "rain": 0
           },
           {
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 19,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 18,
             "rain": 0
           }
         ],
-        "log": {
-          "Morning": {
-            "iso": "2026-11-28T09:45",
-            "time": "9:45 AM",
-            "temp": 24,
-            "feels": 25,
-            "humidity": 62,
-            "label": "Clear sky",
-            "icon": "☀️"
-          },
-          "Afternoon": {
-            "iso": "2026-11-28T15:00",
-            "time": "3:00 PM",
-            "temp": 28,
-            "feels": 28,
-            "humidity": 43,
-            "label": "Clear sky",
-            "icon": "☀️"
-          },
-          "Night": {
-            "iso": "2026-11-28T21:30",
-            "time": "9:30 PM",
-            "temp": 21,
-            "feels": 22,
-            "humidity": 60,
-            "label": "Partly cloudy",
-            "icon": "⛅"
-          }
-        }
+        "log": {}
       }
     ]
   }
