@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Sunday, 29 November 2026",
   "date_key": "2026-11-29",
-  "fetched_ist": "29 Nov 2026, 01:04 PM IST",
+  "fetched_ist": "29 Nov 2026, 03:03 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Nov 29, 2026",
       "text": "If you find yourself tired and irritable now, Taurus, you should know that this is normal. You may have had a few months that were a little too studious. Would you like to continue with the same rhythm? Be careful that your ambitions don't lead you to physical exhaustion. If you get sick, you will be even more frustrated. So be wise and take care of your own basic needs."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "November 29, 2026",
       "text": "Your world bustles with excitement, darling Taurus, as Pluto and Uranus align. Take in these brilliant vibes as you discover untapped potential and new possibilities. As creative ideas emerge, consider how they fit into your big picture. Maintain a practical disposition while honoring your intuition when the Leo Moon squares Mercury this afternoon. Focus on your responsibilities for the work week ahead as the notes of fate activate this evening, easing stress before it builds. You'll sleep easy knowing that you're prepared for Monday's arrival once the Sun and Saturn connect tonight."
@@ -87,7 +87,7 @@
         },
         {
           "text": "You will get into a power struggle with someone today that may be quite difficult to resolve. Even if you never come face to face with this person, his or her energy has a strong hold on you. Try to relax and remember the big picture.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -135,7 +135,7 @@
         },
         {
           "text": "You are especially sensitive to your surroundings today. You may or may not be a designer or architect, but you do care about how the physical world looks. You require balance and harmony between your inner and outer worlds. If there is something you've been meaning to change in your home or wardrobe to give you more comfort or peace of mind, go ahead and get it done. Your inner world is affected by procrastination of any kind and is apt to get dragged down by unresolved issues.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -316,17 +316,17 @@
     "hc_general": {
       "text": "If you find yourself tired and irritable now, Taurus, you should know that this is normal. You may have had a few months that were a little too studious. Would you like to continue with the same rhythm? Be careful that your ambitions don't lead you to physical exhaustion. If you get sick, you will be even more frustrated. So be wise and take care of your own basic needs.",
       "date": "Nov 29, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "You will get into a power struggle with someone today that may be quite difficult to resolve. Even if you never come face to face with this person, his or her energy has a strong hold on you. Try to relax and remember the big picture.",
       "date": "Nov 29, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You are especially sensitive to your surroundings today. You may or may not be a designer or architect, but you do care about how the physical world looks. You require balance and harmony between your inner and outer worlds. If there is something you've been meaning to change in your home or wardrobe to give you more comfort or peace of mind, go ahead and get it done. Your inner world is affected by procrastination of any kind and is apt to get dragged down by unresolved issues.",
       "date": "Nov 29, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "You're poised to take advantage of new opportunities. Your masculine and feminine energies are working together, which has a positive effect on your bottom line. Your shared investments and property may require some action on your part. Just wait a few days before signing any paperwork or agreements. You and your partner should be on the same page, regardless.",
@@ -334,7 +334,7 @@
     },
     "ac": {
       "text": "Your world bustles with excitement, darling Taurus, as Pluto and Uranus align. Take in these brilliant vibes as you discover untapped potential and new possibilities. As creative ideas emerge, consider how they fit into your big picture. Maintain a practical disposition while honoring your intuition when the Leo Moon squares Mercury this afternoon. Otherwise, you may begin to over-romanticize relationships or situations you don't fully understand. Focus on your responsibilities for the work week ahead as the notes of fate activate this evening, easing stress before it builds. You'll sleep easy knowing that you're prepared for Monday's arrival once the Sun and Saturn connect tonight.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -388,14 +388,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-11-29T13:00",
-        "time": "1:00 PM",
-        "hour": 13.0,
+        "iso": "2026-11-29T15:00",
+        "time": "3:00 PM",
+        "hour": 15.0,
         "temp": 27,
-        "feels": 27,
-        "humidity": 33,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "feels": 25,
+        "humidity": 29,
+        "label": "Clear sky",
+        "icon": "☀️"
       },
       "high": 27,
       "low": 17,
@@ -415,8 +415,8 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 27,
           "rain": 0
         },
@@ -450,13 +450,13 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-11-29T13:00",
-          "time": "1:00 PM",
+          "iso": "2026-11-29T15:00",
+          "time": "3:00 PM",
           "temp": 27,
-          "feels": 27,
-          "humidity": 33,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "feels": 25,
+          "humidity": 29,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -471,13 +471,13 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-11-29T13:00",
-        "time": "1:00 PM",
+        "iso": "2026-11-29T15:00",
+        "time": "3:00 PM",
         "temp": 27,
-        "feels": 27,
-        "humidity": 33,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "feels": 25,
+        "humidity": 29,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "wx_office": {
@@ -487,17 +487,17 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-11-29T13:00",
-        "time": "1:00 PM",
-        "hour": 13.0,
+        "iso": "2026-11-29T15:00",
+        "time": "3:00 PM",
+        "hour": 15.0,
         "temp": 27,
-        "feels": 27,
-        "humidity": 32,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "feels": 25,
+        "humidity": 31,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       },
       "high": 28,
-      "low": 18,
+      "low": 17,
       "rain": 0,
       "uv": 6.7,
       "periods": [
@@ -507,15 +507,15 @@
           "to": 12,
           "icon": "🌤️",
           "label": "Mostly clear",
-          "temp": 22,
+          "temp": 21,
           "rain": 0
         },
         {
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 27,
           "rain": 0
         },
@@ -549,13 +549,13 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-11-29T13:00",
-          "time": "1:00 PM",
+          "iso": "2026-11-29T15:00",
+          "time": "3:00 PM",
           "temp": 27,
-          "feels": 27,
-          "humidity": 32,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "feels": 25,
+          "humidity": 31,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         }
       }
     },
@@ -570,13 +570,13 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-11-29T13:00",
-        "time": "1:00 PM",
+        "iso": "2026-11-29T15:00",
+        "time": "3:00 PM",
         "temp": 27,
-        "feels": 27,
-        "humidity": 32,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "feels": 25,
+        "humidity": 31,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "gold": {
@@ -701,14 +701,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-11-29T13:00",
-          "time": "1:00 PM",
-          "hour": 13.0,
+          "iso": "2026-11-29T15:00",
+          "time": "3:00 PM",
+          "hour": 15.0,
           "temp": 27,
-          "feels": 27,
-          "humidity": 33,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "feels": 25,
+          "humidity": 29,
+          "label": "Clear sky",
+          "icon": "☀️"
         },
         "high": 27,
         "low": 17,
@@ -728,8 +728,8 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 27,
             "rain": 0
           },
@@ -763,13 +763,13 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-11-29T13:00",
-            "time": "1:00 PM",
+            "iso": "2026-11-29T15:00",
+            "time": "3:00 PM",
             "temp": 27,
-            "feels": 27,
-            "humidity": 33,
-            "label": "Partly cloudy",
-            "icon": "⛅"
+            "feels": 25,
+            "humidity": 29,
+            "label": "Clear sky",
+            "icon": "☀️"
           }
         }
       },
@@ -780,17 +780,17 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-11-29T13:00",
-          "time": "1:00 PM",
-          "hour": 13.0,
+          "iso": "2026-11-29T15:00",
+          "time": "3:00 PM",
+          "hour": 15.0,
           "temp": 27,
-          "feels": 27,
-          "humidity": 32,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "feels": 25,
+          "humidity": 31,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         },
         "high": 28,
-        "low": 18,
+        "low": 17,
         "rain": 0,
         "uv": 6.7,
         "periods": [
@@ -800,15 +800,15 @@
             "to": 12,
             "icon": "🌤️",
             "label": "Mostly clear",
-            "temp": 22,
+            "temp": 21,
             "rain": 0
           },
           {
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 27,
             "rain": 0
           },
@@ -842,13 +842,13 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-11-29T13:00",
-            "time": "1:00 PM",
+            "iso": "2026-11-29T15:00",
+            "time": "3:00 PM",
             "temp": 27,
-            "feels": 27,
-            "humidity": 32,
-            "label": "Partly cloudy",
-            "icon": "⛅"
+            "feels": 25,
+            "humidity": 31,
+            "label": "Mostly clear",
+            "icon": "🌤️"
           }
         }
       }
