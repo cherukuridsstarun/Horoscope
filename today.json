@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Sunday, 29 November 2026",
   "date_key": "2026-11-29",
-  "fetched_ist": "29 Nov 2026, 03:50 AM IST",
+  "fetched_ist": "29 Nov 2026, 08:51 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -208,7 +208,7 @@
         "label": "Hyderabad jewellers",
         "k24": 12786,
         "k22": 11720,
-        "change22": -50,
+        "change22": 0,
         "date": "29 November 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -232,11 +232,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "Nov 19, 2026",
-        "k22": 11980,
-        "k24": 13069
-      },
       {
         "date": "Nov 20, 2026",
         "k22": 11510,
@@ -279,6 +274,11 @@
       },
       {
         "date": "Nov 28, 2026",
+        "k22": 11720,
+        "k24": 12786
+      },
+      {
+        "date": "Nov 29, 2026",
         "k22": 11720,
         "k24": 12786
       }
@@ -388,16 +388,16 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-11-29T03:45",
-        "time": "3:45 AM",
-        "hour": 3.75,
-        "temp": 19,
-        "feels": 18,
-        "humidity": 62,
+        "iso": "2026-11-29T08:45",
+        "time": "8:45 AM",
+        "hour": 8.75,
+        "temp": 21,
+        "feels": 20,
+        "humidity": 51,
         "label": "Clear sky",
-        "icon": "🌙"
+        "icon": "☀️"
       },
-      "high": 28,
+      "high": 27,
       "low": 17,
       "rain": 0,
       "uv": 6.65,
@@ -406,9 +406,9 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "⛅",
-          "label": "Partly cloudy",
-          "temp": 22,
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 21,
           "rain": 0
         },
         {
@@ -424,69 +424,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
-          "temp": 23,
-          "rain": 0
-        },
-        {
-          "name": "Night",
-          "from": 21,
-          "to": 30,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 19,
-          "rain": 0
-        }
-      ],
-      "log": {}
-    },
-    "wxlog_home": {},
-    "wx_office": {
-      "key": "office",
-      "name": "Office",
-      "area": "",
-      "label": "Cloudy",
-      "icon": "☁️",
-      "now": {
-        "iso": "2026-11-29T03:45",
-        "time": "3:45 AM",
-        "hour": 3.75,
-        "temp": 19,
-        "feels": 18,
-        "humidity": 63,
-        "label": "Clear sky",
-        "icon": "🌙"
-      },
-      "high": 28,
-      "low": 18,
-      "rain": 0,
-      "uv": 6.7,
-      "periods": [
-        {
-          "name": "Morning",
-          "from": 6,
-          "to": 12,
-          "icon": "⛅",
-          "label": "Partly cloudy",
-          "temp": 22,
-          "rain": 0
-        },
-        {
-          "name": "Afternoon",
-          "from": 12,
-          "to": 17,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 27,
-          "rain": 0
-        },
-        {
-          "name": "Evening",
-          "from": 17,
-          "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
           "temp": 23,
           "rain": 0
         },
@@ -500,9 +439,110 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2026-11-29T08:45",
+          "time": "8:45 AM",
+          "temp": 21,
+          "feels": 20,
+          "humidity": 51,
+          "label": "Clear sky",
+          "icon": "☀️"
+        }
+      }
     },
-    "wxlog_office": {},
+    "wxlog_home": {
+      "Morning": {
+        "iso": "2026-11-29T08:45",
+        "time": "8:45 AM",
+        "temp": 21,
+        "feels": 20,
+        "humidity": 51,
+        "label": "Clear sky",
+        "icon": "☀️"
+      }
+    },
+    "wx_office": {
+      "key": "office",
+      "name": "Office",
+      "area": "",
+      "label": "Cloudy",
+      "icon": "☁️",
+      "now": {
+        "iso": "2026-11-29T08:45",
+        "time": "8:45 AM",
+        "hour": 8.75,
+        "temp": 21,
+        "feels": 20,
+        "humidity": 50,
+        "label": "Clear sky",
+        "icon": "☀️"
+      },
+      "high": 28,
+      "low": 18,
+      "rain": 0,
+      "uv": 6.65,
+      "periods": [
+        {
+          "name": "Morning",
+          "from": 6,
+          "to": 12,
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 22,
+          "rain": 0
+        },
+        {
+          "name": "Afternoon",
+          "from": 12,
+          "to": 17,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 27,
+          "rain": 0
+        },
+        {
+          "name": "Evening",
+          "from": 17,
+          "to": 21,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 22,
+          "rain": 0
+        },
+        {
+          "name": "Night",
+          "from": 21,
+          "to": 30,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 18,
+          "rain": 0
+        }
+      ],
+      "log": {
+        "Morning": {
+          "iso": "2026-11-29T08:45",
+          "time": "8:45 AM",
+          "temp": 21,
+          "feels": 20,
+          "humidity": 50,
+          "label": "Clear sky",
+          "icon": "☀️"
+        }
+      }
+    },
+    "wxlog_office": {
+      "Morning": {
+        "iso": "2026-11-29T08:45",
+        "time": "8:45 AM",
+        "temp": 21,
+        "feels": 20,
+        "humidity": 50,
+        "label": "Clear sky",
+        "icon": "☀️"
+      }
+    },
     "gold": {
       "rows": {
         "GoodReturns": {
@@ -510,7 +550,7 @@
           "label": "Hyderabad jewellers",
           "k24": 12786,
           "k22": 11720,
-          "change22": -50,
+          "change22": 0,
           "date": "29 November 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -534,11 +574,6 @@
         }
       },
       "trend": [
-        {
-          "date": "Nov 19, 2026",
-          "k22": 11980,
-          "k24": 13069
-        },
         {
           "date": "Nov 20, 2026",
           "k22": 11510,
@@ -583,6 +618,11 @@
           "date": "Nov 28, 2026",
           "k22": 11720,
           "k24": 12786
+        },
+        {
+          "date": "Nov 29, 2026",
+          "k22": 11720,
+          "k24": 12786
         }
       ]
     }
@@ -625,16 +665,16 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-11-29T03:45",
-          "time": "3:45 AM",
-          "hour": 3.75,
-          "temp": 19,
-          "feels": 18,
-          "humidity": 62,
+          "iso": "2026-11-29T08:45",
+          "time": "8:45 AM",
+          "hour": 8.75,
+          "temp": 21,
+          "feels": 20,
+          "humidity": 51,
           "label": "Clear sky",
-          "icon": "🌙"
+          "icon": "☀️"
         },
-        "high": 28,
+        "high": 27,
         "low": 17,
         "rain": 0,
         "uv": 6.65,
@@ -643,9 +683,9 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 22,
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 21,
             "rain": 0
           },
           {
@@ -661,68 +701,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 23,
-            "rain": 0
-          },
-          {
-            "name": "Night",
-            "from": 21,
-            "to": 30,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 19,
-            "rain": 0
-          }
-        ],
-        "log": {}
-      },
-      {
-        "key": "office",
-        "name": "Office",
-        "area": "",
-        "label": "Cloudy",
-        "icon": "☁️",
-        "now": {
-          "iso": "2026-11-29T03:45",
-          "time": "3:45 AM",
-          "hour": 3.75,
-          "temp": 19,
-          "feels": 18,
-          "humidity": 63,
-          "label": "Clear sky",
-          "icon": "🌙"
-        },
-        "high": 28,
-        "low": 18,
-        "rain": 0,
-        "uv": 6.7,
-        "periods": [
-          {
-            "name": "Morning",
-            "from": 6,
-            "to": 12,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 22,
-            "rain": 0
-          },
-          {
-            "name": "Afternoon",
-            "from": 12,
-            "to": 17,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 27,
-            "rain": 0
-          },
-          {
-            "name": "Evening",
-            "from": 17,
-            "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
             "temp": 23,
             "rain": 0
           },
@@ -736,7 +716,87 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2026-11-29T08:45",
+            "time": "8:45 AM",
+            "temp": 21,
+            "feels": 20,
+            "humidity": 51,
+            "label": "Clear sky",
+            "icon": "☀️"
+          }
+        }
+      },
+      {
+        "key": "office",
+        "name": "Office",
+        "area": "",
+        "label": "Cloudy",
+        "icon": "☁️",
+        "now": {
+          "iso": "2026-11-29T08:45",
+          "time": "8:45 AM",
+          "hour": 8.75,
+          "temp": 21,
+          "feels": 20,
+          "humidity": 50,
+          "label": "Clear sky",
+          "icon": "☀️"
+        },
+        "high": 28,
+        "low": 18,
+        "rain": 0,
+        "uv": 6.65,
+        "periods": [
+          {
+            "name": "Morning",
+            "from": 6,
+            "to": 12,
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 22,
+            "rain": 0
+          },
+          {
+            "name": "Afternoon",
+            "from": 12,
+            "to": 17,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 27,
+            "rain": 0
+          },
+          {
+            "name": "Evening",
+            "from": 17,
+            "to": 21,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 22,
+            "rain": 0
+          },
+          {
+            "name": "Night",
+            "from": 21,
+            "to": 30,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 18,
+            "rain": 0
+          }
+        ],
+        "log": {
+          "Morning": {
+            "iso": "2026-11-29T08:45",
+            "time": "8:45 AM",
+            "temp": 21,
+            "feels": 20,
+            "humidity": 50,
+            "label": "Clear sky",
+            "icon": "☀️"
+          }
+        }
       }
     ]
   }
