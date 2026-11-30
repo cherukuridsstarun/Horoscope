@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Monday, 30 November 2026",
   "date_key": "2026-11-30",
-  "fetched_ist": "30 Nov 2026, 09:19 AM IST",
+  "fetched_ist": "30 Nov 2026, 02:01 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Nov 30, 2026",
       "text": "A quarrel over money could interfere with a friendship today, Taurus. Perhaps someone hasn't repaid a loan and the lender now needs it. Perhaps a member of your household is unable to pay their share of the bills. Don't let yourself get drawn into quarrels or recriminations. Work something out with your friend if possible. Money isn't worth throwing away a friendship and leaving a gap in your life."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "November 30, 2026",
       "text": "Take your health into consideration while mapping out your agenda for the day, dearest Taurus. The Leo Moon aligns with Jupiter, Chiron, and Venus this morning, hinting that you'll work more efficiently if wellness needs are met. You'll feel alive, rambunctious, and ready to make a serious impact once Luna debuts in Virgo and unites with Mars. A disruptive energy could challenge your flow when Uranus activates this afternoon, but try not to get too far off track."
@@ -83,7 +83,7 @@
         },
         {
           "text": "Someone you work with is being a show-off. He or she is over-confident and is using this arrogance to boss others around and call the shots. Your best strategy for today is to avoid this person's influence. Focus on yourself and your own job.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -114,7 +114,7 @@
           "src": "GaneshaSpeaks"
         },
         {
-          "text": "You're poised to take advantage of new opportunities. Your masculine and feminine energies are working together, which has a positive effect on your bottom line. Your shared investments and property may require some action on your part. Just wait a few days before signing any paperwork or agreements.",
+          "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
         }
@@ -159,7 +159,7 @@
         },
         {
           "text": "Balancing our lives can become a challenge. This is a good time to think about balance where your health is concerned. Is there balance in what you feed your body? Do you expose your system to harmful substances, or are you depriving it of its vital rest? Think along these lines when you plan your days: are you amply providing for your body, thinking about the years you have ahead on this earth? This can be a serious task but remember it can also be fun. Exercising with a friend, if possible, is good for the spirit!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -230,9 +230,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12785,
-        "k22": 11719,
-        "change22": -1,
+        "k24": 12813,
+        "k22": 11745,
+        "change22": 25,
         "date": "30 November 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -248,10 +248,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11569,
-        "k24": 12630,
+        "k22": 11477,
+        "k24": 12529,
         "change22": null,
-        "date": "27 November 2026",
+        "date": "30 November 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -303,8 +303,8 @@
       },
       {
         "date": "Nov 30, 2026",
-        "k22": 11719,
-        "k24": 12785
+        "k22": 11745,
+        "k24": 12813
       }
     ]
   },
@@ -340,25 +340,25 @@
     "hc_general": {
       "text": "A quarrel over money could interfere with a friendship today, Taurus. Perhaps someone hasn't repaid a loan and the lender now needs it. Perhaps a member of your household is unable to pay their share of the bills. Don't let yourself get drawn into quarrels or recriminations. Work something out with your friend if possible. Money isn't worth throwing away a friendship and leaving a gap in your life.",
       "date": "Nov 30, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Someone you work with is being a show-off. He or she is over-confident and is using this arrogance to boss others around and call the shots. Your best strategy for today is to avoid this person's influence. Focus on yourself and your own job.",
       "date": "Nov 30, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Balancing our lives can become a challenge. This is a good time to think about balance where your health is concerned. Is there balance in what you feed your body? Do you expose your system to harmful substances, or are you depriving it of its vital rest? Think along these lines when you plan your days: are you amply providing for your body, thinking about the years you have ahead on this earth? This can be a serious task but remember it can also be fun. Exercising with a friend, if possible, is good for the spirit!",
       "date": "Nov 30, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
-      "text": "You're poised to take advantage of new opportunities. Your masculine and feminine energies are working together, which has a positive effect on your bottom line. Your shared investments and property may require some action on your part. Just wait a few days before signing any paperwork or agreements. You and your partner should be on the same page, regardless.",
+      "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
       "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2"
     },
     "ac": {
       "text": "Take your health into consideration while mapping out your agenda for the day, dearest Taurus. The Leo Moon aligns with Jupiter, Chiron, and Venus this morning, hinting that you'll work more efficiently if wellness needs are met. You'll feel alive, rambunctious, and ready to make a serious impact once Luna debuts in Virgo and unites with Mars. Let your passions guide you, even if doing so feels like swimming against the tides. A disruptive energy could challenge your flow when Uranus activates this afternoon, but try not to get too far off track. Protect your heart under tonight's quarter Moon, and avoid rushing into commitments.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -412,19 +412,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-11-30T09:15",
-        "time": "9:15 AM",
-        "hour": 9.25,
-        "temp": 22,
-        "feels": 21,
-        "humidity": 49,
+        "iso": "2026-11-30T14:00",
+        "time": "2:00 PM",
+        "hour": 14.0,
+        "temp": 26,
+        "feels": 25,
+        "humidity": 36,
         "label": "Cloudy",
         "icon": "☁️"
       },
       "high": 26,
-      "low": 17,
+      "low": 16,
       "rain": 0,
-      "uv": 6.05,
+      "uv": 5.9,
       "periods": [
         {
           "name": "Morning",
@@ -441,7 +441,7 @@
           "to": 17,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 25,
+          "temp": 26,
           "rain": 0
         },
         {
@@ -459,7 +459,7 @@
           "to": 30,
           "icon": "⛅",
           "label": "Partly cloudy",
-          "temp": 18,
+          "temp": 17,
           "rain": 0
         }
       ],
@@ -470,6 +470,15 @@
           "temp": 22,
           "feels": 21,
           "humidity": 49,
+          "label": "Cloudy",
+          "icon": "☁️"
+        },
+        "Afternoon": {
+          "iso": "2026-11-30T14:00",
+          "time": "2:00 PM",
+          "temp": 26,
+          "feels": 25,
+          "humidity": 36,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -484,6 +493,15 @@
         "humidity": 49,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Afternoon": {
+        "iso": "2026-11-30T14:00",
+        "time": "2:00 PM",
+        "temp": 26,
+        "feels": 25,
+        "humidity": 36,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -493,19 +511,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-11-30T09:15",
-        "time": "9:15 AM",
-        "hour": 9.25,
-        "temp": 22,
-        "feels": 21,
-        "humidity": 49,
+        "iso": "2026-11-30T14:00",
+        "time": "2:00 PM",
+        "hour": 14.0,
+        "temp": 26,
+        "feels": 25,
+        "humidity": 33,
         "label": "Cloudy",
         "icon": "☁️"
       },
       "high": 26,
       "low": 16,
       "rain": 0,
-      "uv": 6.3,
+      "uv": 5.55,
       "periods": [
         {
           "name": "Morning",
@@ -522,7 +540,7 @@
           "to": 17,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 25,
+          "temp": 26,
           "rain": 0
         },
         {
@@ -540,7 +558,7 @@
           "to": 30,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 17,
+          "temp": 16,
           "rain": 0
         }
       ],
@@ -551,6 +569,15 @@
           "temp": 22,
           "feels": 21,
           "humidity": 49,
+          "label": "Cloudy",
+          "icon": "☁️"
+        },
+        "Afternoon": {
+          "iso": "2026-11-30T14:00",
+          "time": "2:00 PM",
+          "temp": 26,
+          "feels": 25,
+          "humidity": 33,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -565,6 +592,15 @@
         "humidity": 49,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Afternoon": {
+        "iso": "2026-11-30T14:00",
+        "time": "2:00 PM",
+        "temp": 26,
+        "feels": 25,
+        "humidity": 33,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "gold": {
@@ -572,9 +608,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12785,
-          "k22": 11719,
-          "change22": -1,
+          "k24": 12813,
+          "k22": 11745,
+          "change22": 25,
           "date": "30 November 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -590,10 +626,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11569,
-          "k24": 12630,
+          "k22": 11477,
+          "k24": 12529,
           "change22": null,
-          "date": "27 November 2026",
+          "date": "30 November 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -645,8 +681,8 @@
         },
         {
           "date": "Nov 30, 2026",
-          "k22": 11719,
-          "k24": 12785
+          "k22": 11745,
+          "k24": 12813
         }
       ]
     }
@@ -689,19 +725,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-11-30T09:15",
-          "time": "9:15 AM",
-          "hour": 9.25,
-          "temp": 22,
-          "feels": 21,
-          "humidity": 49,
+          "iso": "2026-11-30T14:00",
+          "time": "2:00 PM",
+          "hour": 14.0,
+          "temp": 26,
+          "feels": 25,
+          "humidity": 36,
           "label": "Cloudy",
           "icon": "☁️"
         },
         "high": 26,
-        "low": 17,
+        "low": 16,
         "rain": 0,
-        "uv": 6.05,
+        "uv": 5.9,
         "periods": [
           {
             "name": "Morning",
@@ -718,7 +754,7 @@
             "to": 17,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 25,
+            "temp": 26,
             "rain": 0
           },
           {
@@ -736,7 +772,7 @@
             "to": 30,
             "icon": "⛅",
             "label": "Partly cloudy",
-            "temp": 18,
+            "temp": 17,
             "rain": 0
           }
         ],
@@ -749,6 +785,15 @@
             "humidity": 49,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Afternoon": {
+            "iso": "2026-11-30T14:00",
+            "time": "2:00 PM",
+            "temp": 26,
+            "feels": 25,
+            "humidity": 36,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -759,19 +804,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-11-30T09:15",
-          "time": "9:15 AM",
-          "hour": 9.25,
-          "temp": 22,
-          "feels": 21,
-          "humidity": 49,
+          "iso": "2026-11-30T14:00",
+          "time": "2:00 PM",
+          "hour": 14.0,
+          "temp": 26,
+          "feels": 25,
+          "humidity": 33,
           "label": "Cloudy",
           "icon": "☁️"
         },
         "high": 26,
         "low": 16,
         "rain": 0,
-        "uv": 6.3,
+        "uv": 5.55,
         "periods": [
           {
             "name": "Morning",
@@ -788,7 +833,7 @@
             "to": 17,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 25,
+            "temp": 26,
             "rain": 0
           },
           {
@@ -806,7 +851,7 @@
             "to": 30,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 17,
+            "temp": 16,
             "rain": 0
           }
         ],
@@ -817,6 +862,15 @@
             "temp": 22,
             "feels": 21,
             "humidity": 49,
+            "label": "Cloudy",
+            "icon": "☁️"
+          },
+          "Afternoon": {
+            "iso": "2026-11-30T14:00",
+            "time": "2:00 PM",
+            "temp": 26,
+            "feels": 25,
+            "humidity": 33,
             "label": "Cloudy",
             "icon": "☁️"
           }
