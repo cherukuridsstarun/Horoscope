@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Monday, 30 November 2026",
   "date_key": "2026-11-30",
-  "fetched_ist": "30 Nov 2026, 02:01 PM IST",
+  "fetched_ist": "30 Nov 2026, 04:12 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -230,9 +230,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12813,
-        "k22": 11745,
-        "change22": 25,
+        "k24": 12704,
+        "k22": 11645,
+        "change22": -75,
         "date": "30 November 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -303,8 +303,8 @@
       },
       {
         "date": "Nov 30, 2026",
-        "k22": 11745,
-        "k24": 12813
+        "k22": 11645,
+        "k24": 12704
       }
     ]
   },
@@ -608,9 +608,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12813,
-          "k22": 11745,
-          "change22": 25,
+          "k24": 12704,
+          "k22": 11645,
+          "change22": -75,
           "date": "30 November 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -681,8 +681,8 @@
         },
         {
           "date": "Nov 30, 2026",
-          "k22": 11745,
-          "k24": 12813
+          "k22": 11645,
+          "k24": 12704
         }
       ]
     }
