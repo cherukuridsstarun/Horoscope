@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 01 December 2026",
   "date_key": "2026-12-01",
-  "fetched_ist": "01 Dec 2026, 11:52 AM IST",
+  "fetched_ist": "01 Dec 2026, 04:48 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 1, 2026",
       "text": "Don't let other people's insensitive actions dictate your mood today, Taurus. Your state of mind is your responsibility, and you should work to come to a point at which you have full control over what you feel at all times. If something isn't working out, let it go. This isn't a good time to try to stick a square peg in a round hole."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 1, 2026",
       "text": "Enjoy some creative free play as the Moon moves through Virgo, dearest Taurus. A less structured approach to artistic expression can help you develop skills without feeling pressured to perfect them. Staying active with hands-on activities will allow you to stay grounded throughout this process. Be mindful of where your thoughts go when Mercury and the nodes of fate enter a harsh T-square."
@@ -91,7 +91,7 @@
         },
         {
           "text": "Unexpected information will come from a co-worker today. Pay attention to this little tidbit of knowledge. The tips you learn on the job right now will help you tremendously when you decide to move on to something new or spread your own wings.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -143,7 +143,7 @@
         },
         {
           "text": "You are a very busy person, and your mind has been running a thousand miles a minute for a few weeks now. Today's energy will help take some of the pressure off your over-active mind. Take advantage of this transit to let yourself get involved in a physical activity that you really enjoy - ice skating, fencing, climbing - the sky's the limit!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -228,10 +228,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11462,
-        "k24": 12513,
+        "k22": 11359,
+        "k24": 12401,
         "change22": null,
-        "date": "30 November 2026",
+        "date": "1 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -320,17 +320,17 @@
     "hc_general": {
       "text": "Don't let other people's insensitive actions dictate your mood today, Taurus. Your state of mind is your responsibility, and you should work to come to a point at which you have full control over what you feel at all times. If something isn't working out, let it go. This isn't a good time to try to stick a square peg in a round hole.",
       "date": "Dec 1, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Unexpected information will come from a co-worker today. Pay attention to this little tidbit of knowledge. The tips you learn on the job right now will help you tremendously when you decide to move on to something new or spread your own wings.",
       "date": "Dec 1, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You are a very busy person, and your mind has been running a thousand miles a minute for a few weeks now. Today's energy will help take some of the pressure off your over-active mind. Take advantage of this transit to let yourself get involved in a physical activity that you really enjoy - ice skating, fencing, climbing - the sky's the limit! If flamenco dancing is something you love but never do - this is something you need to pay attention to! Postponing what you love to do is exactly what happens when an over-active mind takes over.",
       "date": "Dec 1, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
@@ -338,7 +338,7 @@
     },
     "ac": {
       "text": "Enjoy some creative free play as the Moon moves through Virgo, dearest Taurus. A less structured approach to artistic expression can help you develop skills without feeling pressured to perfect them. Personal revelations emerge as Jupiter and Chiron form a healing aspect, making it easier to explore the depths of your heart and mind. Staying active with hands-on activities will allow you to stay grounded throughout this process. Be mindful of where your thoughts go when Mercury and the nodes of fate enter a harsh T-square. If toxic narratives aren't kept in check, resentments may fester and complicate relationships.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -392,14 +392,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-01T11:45",
-        "time": "11:45 AM",
-        "hour": 11.75,
+        "iso": "2026-12-01T16:45",
+        "time": "4:45 PM",
+        "hour": 16.75,
         "temp": 25,
-        "feels": 26,
-        "humidity": 39,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "feels": 24,
+        "humidity": 42,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 26,
       "low": 16,
@@ -430,7 +430,7 @@
           "to": 21,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 23,
+          "temp": 22,
           "rain": 0
         },
         {
@@ -452,6 +452,15 @@
           "humidity": 39,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-01T16:45",
+          "time": "4:45 PM",
+          "temp": 25,
+          "feels": 24,
+          "humidity": 42,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -464,6 +473,15 @@
         "humidity": 39,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-01T16:45",
+        "time": "4:45 PM",
+        "temp": 25,
+        "feels": 24,
+        "humidity": 42,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -473,14 +491,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-01T11:45",
-        "time": "11:45 AM",
-        "hour": 11.75,
-        "temp": 25,
-        "feels": 26,
-        "humidity": 40,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "iso": "2026-12-01T16:45",
+        "time": "4:45 PM",
+        "hour": 16.75,
+        "temp": 24,
+        "feels": 24,
+        "humidity": 45,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       },
       "high": 26,
       "low": 15,
@@ -533,6 +551,15 @@
           "humidity": 40,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-01T16:45",
+          "time": "4:45 PM",
+          "temp": 24,
+          "feels": 24,
+          "humidity": 45,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         }
       }
     },
@@ -545,6 +572,15 @@
         "humidity": 40,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-01T16:45",
+        "time": "4:45 PM",
+        "temp": 24,
+        "feels": 24,
+        "humidity": 45,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "gold": {
@@ -570,10 +606,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11462,
-          "k24": 12513,
+          "k22": 11359,
+          "k24": 12401,
           "change22": null,
-          "date": "30 November 2026",
+          "date": "1 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -669,14 +705,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-01T11:45",
-          "time": "11:45 AM",
-          "hour": 11.75,
+          "iso": "2026-12-01T16:45",
+          "time": "4:45 PM",
+          "hour": 16.75,
           "temp": 25,
-          "feels": 26,
-          "humidity": 39,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "feels": 24,
+          "humidity": 42,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 26,
         "low": 16,
@@ -707,7 +743,7 @@
             "to": 21,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 23,
+            "temp": 22,
             "rain": 0
           },
           {
@@ -729,6 +765,15 @@
             "humidity": 39,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-01T16:45",
+            "time": "4:45 PM",
+            "temp": 25,
+            "feels": 24,
+            "humidity": 42,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -739,14 +784,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-01T11:45",
-          "time": "11:45 AM",
-          "hour": 11.75,
-          "temp": 25,
-          "feels": 26,
-          "humidity": 40,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "iso": "2026-12-01T16:45",
+          "time": "4:45 PM",
+          "hour": 16.75,
+          "temp": 24,
+          "feels": 24,
+          "humidity": 45,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         },
         "high": 26,
         "low": 15,
@@ -799,6 +844,15 @@
             "humidity": 40,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-01T16:45",
+            "time": "4:45 PM",
+            "temp": 24,
+            "feels": 24,
+            "humidity": 45,
+            "label": "Mostly clear",
+            "icon": "🌤️"
           }
         }
       }
