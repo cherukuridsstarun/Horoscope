@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 01 December 2026",
   "date_key": "2026-12-01",
-  "fetched_ist": "01 Dec 2026, 04:48 PM IST",
+  "fetched_ist": "01 Dec 2026, 09:40 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -228,8 +228,8 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11359,
-        "k24": 12401,
+        "k22": 11475,
+        "k24": 12527,
         "change22": null,
         "date": "1 December 2026",
         "url": "https://ibjarates.com/"
@@ -606,8 +606,8 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11359,
-          "k24": 12401,
+          "k22": 11475,
+          "k24": 12527,
           "change22": null,
           "date": "1 December 2026",
           "url": "https://ibjarates.com/"
