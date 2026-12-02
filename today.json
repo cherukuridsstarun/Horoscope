@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Thursday, 03 December 2026",
   "date_key": "2026-12-03",
-  "fetched_ist": "03 Dec 2026, 03:08 AM IST",
+  "fetched_ist": "03 Dec 2026, 04:58 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -246,7 +246,7 @@
         "k22": 11444,
         "k24": 12493,
         "change22": null,
-        "date": "3 December 2026",
+        "date": "2 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -407,18 +407,18 @@
       "label": "Light drizzle",
       "icon": "🌦️",
       "now": {
-        "iso": "2026-12-03T03:00",
-        "time": "3:00 AM",
-        "hour": 3.0,
+        "iso": "2026-12-03T04:45",
+        "time": "4:45 AM",
+        "hour": 4.75,
         "temp": 21,
-        "feels": 24,
-        "humidity": 88,
+        "feels": 23,
+        "humidity": 93,
         "label": "Clear sky",
         "icon": "🌙"
       },
       "high": 28,
       "low": 20,
-      "rain": 20,
+      "rain": 24,
       "uv": 6.05,
       "periods": [
         {
@@ -428,7 +428,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 24,
-          "rain": 20
+          "rain": 0
         },
         {
           "name": "Afternoon",
@@ -437,7 +437,7 @@
           "icon": "🌦️",
           "label": "Light drizzle",
           "temp": 27,
-          "rain": 20
+          "rain": 24
         },
         {
           "name": "Evening",
@@ -446,7 +446,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 25,
-          "rain": 4
+          "rain": 22
         },
         {
           "name": "Night",
@@ -468,18 +468,18 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-03T03:00",
-        "time": "3:00 AM",
-        "hour": 3.0,
-        "temp": 21,
+        "iso": "2026-12-03T04:45",
+        "time": "4:45 AM",
+        "hour": 4.75,
+        "temp": 20,
         "feels": 23,
-        "humidity": 87,
+        "humidity": 93,
         "label": "Clear sky",
         "icon": "🌙"
       },
       "high": 28,
       "low": 20,
-      "rain": 20,
+      "rain": 24,
       "uv": 6.3,
       "periods": [
         {
@@ -489,7 +489,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 24,
-          "rain": 20
+          "rain": 0
         },
         {
           "name": "Afternoon",
@@ -498,7 +498,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 28,
-          "rain": 20
+          "rain": 24
         },
         {
           "name": "Evening",
@@ -507,7 +507,7 @@
           "icon": "🌤️",
           "label": "Mostly clear",
           "temp": 25,
-          "rain": 4
+          "rain": 22
         },
         {
           "name": "Night",
@@ -548,7 +548,7 @@
           "k22": 11444,
           "k24": 12493,
           "change22": null,
-          "date": "3 December 2026",
+          "date": "2 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -644,18 +644,18 @@
         "label": "Light drizzle",
         "icon": "🌦️",
         "now": {
-          "iso": "2026-12-03T03:00",
-          "time": "3:00 AM",
-          "hour": 3.0,
+          "iso": "2026-12-03T04:45",
+          "time": "4:45 AM",
+          "hour": 4.75,
           "temp": 21,
-          "feels": 24,
-          "humidity": 88,
+          "feels": 23,
+          "humidity": 93,
           "label": "Clear sky",
           "icon": "🌙"
         },
         "high": 28,
         "low": 20,
-        "rain": 20,
+        "rain": 24,
         "uv": 6.05,
         "periods": [
           {
@@ -665,7 +665,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 24,
-            "rain": 20
+            "rain": 0
           },
           {
             "name": "Afternoon",
@@ -674,7 +674,7 @@
             "icon": "🌦️",
             "label": "Light drizzle",
             "temp": 27,
-            "rain": 20
+            "rain": 24
           },
           {
             "name": "Evening",
@@ -683,7 +683,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 25,
-            "rain": 4
+            "rain": 22
           },
           {
             "name": "Night",
@@ -704,18 +704,18 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-03T03:00",
-          "time": "3:00 AM",
-          "hour": 3.0,
-          "temp": 21,
+          "iso": "2026-12-03T04:45",
+          "time": "4:45 AM",
+          "hour": 4.75,
+          "temp": 20,
           "feels": 23,
-          "humidity": 87,
+          "humidity": 93,
           "label": "Clear sky",
           "icon": "🌙"
         },
         "high": 28,
         "low": 20,
-        "rain": 20,
+        "rain": 24,
         "uv": 6.3,
         "periods": [
           {
@@ -725,7 +725,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 24,
-            "rain": 20
+            "rain": 0
           },
           {
             "name": "Afternoon",
@@ -734,7 +734,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 28,
-            "rain": 20
+            "rain": 24
           },
           {
             "name": "Evening",
@@ -743,7 +743,7 @@
             "icon": "🌤️",
             "label": "Mostly clear",
             "temp": 25,
-            "rain": 4
+            "rain": 22
           },
           {
             "name": "Night",
