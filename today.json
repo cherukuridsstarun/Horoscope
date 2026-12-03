@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Thursday, 03 December 2026",
   "date_key": "2026-12-03",
-  "fetched_ist": "03 Dec 2026, 09:13 PM IST",
+  "fetched_ist": "03 Dec 2026, 11:13 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -234,7 +234,7 @@
       {
         "src": "PolicyBazaar",
         "label": "Hyderabad retail · 22K only",
-        "k22": 11980,
+        "k22": 11755,
         "k24": null,
         "change22": null,
         "date": "03 December 2026",
@@ -407,13 +407,13 @@
       "label": "Light drizzle",
       "icon": "🌦️",
       "now": {
-        "iso": "2026-12-03T21:00",
-        "time": "9:00 PM",
-        "hour": 21.0,
+        "iso": "2026-12-03T23:00",
+        "time": "11:00 PM",
+        "hour": 23.0,
         "temp": 23,
-        "feels": 26,
-        "humidity": 79,
-        "label": "Clear sky",
+        "feels": 25,
+        "humidity": 83,
+        "label": "Mostly clear",
         "icon": "🌙"
       },
       "high": 29,
@@ -460,24 +460,24 @@
       ],
       "log": {
         "Night": {
-          "iso": "2026-12-03T21:00",
-          "time": "9:00 PM",
+          "iso": "2026-12-03T23:00",
+          "time": "11:00 PM",
           "temp": 23,
-          "feels": 26,
-          "humidity": 79,
-          "label": "Clear sky",
+          "feels": 25,
+          "humidity": 83,
+          "label": "Mostly clear",
           "icon": "🌙"
         }
       }
     },
     "wxlog_home": {
       "Night": {
-        "iso": "2026-12-03T21:00",
-        "time": "9:00 PM",
+        "iso": "2026-12-03T23:00",
+        "time": "11:00 PM",
         "temp": 23,
-        "feels": 26,
-        "humidity": 79,
-        "label": "Clear sky",
+        "feels": 25,
+        "humidity": 83,
+        "label": "Mostly clear",
         "icon": "🌙"
       }
     },
@@ -488,13 +488,13 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-03T21:00",
-        "time": "9:00 PM",
-        "hour": 21.0,
-        "temp": 24,
-        "feels": 26,
-        "humidity": 74,
-        "label": "Clear sky",
+        "iso": "2026-12-03T23:00",
+        "time": "11:00 PM",
+        "hour": 23.0,
+        "temp": 23,
+        "feels": 25,
+        "humidity": 77,
+        "label": "Mostly clear",
         "icon": "🌙"
       },
       "high": 29,
@@ -541,24 +541,24 @@
       ],
       "log": {
         "Night": {
-          "iso": "2026-12-03T21:00",
-          "time": "9:00 PM",
-          "temp": 24,
-          "feels": 26,
-          "humidity": 74,
-          "label": "Clear sky",
+          "iso": "2026-12-03T23:00",
+          "time": "11:00 PM",
+          "temp": 23,
+          "feels": 25,
+          "humidity": 77,
+          "label": "Mostly clear",
           "icon": "🌙"
         }
       }
     },
     "wxlog_office": {
       "Night": {
-        "iso": "2026-12-03T21:00",
-        "time": "9:00 PM",
-        "temp": 24,
-        "feels": 26,
-        "humidity": 74,
-        "label": "Clear sky",
+        "iso": "2026-12-03T23:00",
+        "time": "11:00 PM",
+        "temp": 23,
+        "feels": 25,
+        "humidity": 77,
+        "label": "Mostly clear",
         "icon": "🌙"
       }
     },
@@ -576,8 +576,8 @@
         "PolicyBazaar": {
           "src": "PolicyBazaar",
           "label": "Hyderabad retail",
-          "k22": 11980,
-          "k24": 12579,
+          "k22": 11755,
+          "k24": 12343,
           "change22": null,
           "date": "03 December 2026",
           "url": "https://www.policybazaar.com/gold-rate/hyderabad/"
@@ -684,13 +684,13 @@
         "label": "Light drizzle",
         "icon": "🌦️",
         "now": {
-          "iso": "2026-12-03T21:00",
-          "time": "9:00 PM",
-          "hour": 21.0,
+          "iso": "2026-12-03T23:00",
+          "time": "11:00 PM",
+          "hour": 23.0,
           "temp": 23,
-          "feels": 26,
-          "humidity": 79,
-          "label": "Clear sky",
+          "feels": 25,
+          "humidity": 83,
+          "label": "Mostly clear",
           "icon": "🌙"
         },
         "high": 29,
@@ -737,12 +737,12 @@
         ],
         "log": {
           "Night": {
-            "iso": "2026-12-03T21:00",
-            "time": "9:00 PM",
+            "iso": "2026-12-03T23:00",
+            "time": "11:00 PM",
             "temp": 23,
-            "feels": 26,
-            "humidity": 79,
-            "label": "Clear sky",
+            "feels": 25,
+            "humidity": 83,
+            "label": "Mostly clear",
             "icon": "🌙"
           }
         }
@@ -754,13 +754,13 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-03T21:00",
-          "time": "9:00 PM",
-          "hour": 21.0,
-          "temp": 24,
-          "feels": 26,
-          "humidity": 74,
-          "label": "Clear sky",
+          "iso": "2026-12-03T23:00",
+          "time": "11:00 PM",
+          "hour": 23.0,
+          "temp": 23,
+          "feels": 25,
+          "humidity": 77,
+          "label": "Mostly clear",
           "icon": "🌙"
         },
         "high": 29,
@@ -807,12 +807,12 @@
         ],
         "log": {
           "Night": {
-            "iso": "2026-12-03T21:00",
-            "time": "9:00 PM",
-            "temp": 24,
-            "feels": 26,
-            "humidity": 74,
-            "label": "Clear sky",
+            "iso": "2026-12-03T23:00",
+            "time": "11:00 PM",
+            "temp": 23,
+            "feels": 25,
+            "humidity": 77,
+            "label": "Mostly clear",
             "icon": "🌙"
           }
         }
