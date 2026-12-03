@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Thursday, 03 December 2026",
   "date_key": "2026-12-03",
-  "fetched_ist": "03 Dec 2026, 04:58 AM IST",
+  "fetched_ist": "03 Dec 2026, 02:29 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 3, 2026",
       "text": "There may be a thousand things for you to do today, Taurus, but you can only get them done if you concentrate on one at a time. Take a lighthearted approach. You will never finish by focusing on the sheer amount of work you have to do. Break it up into smaller pieces and delegate tasks if you can. Try to see the fun side of things. Schedule in breaks and snacks."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 3, 2026",
       "text": "Commit to self-improvement and the act of letting go, darling Taurus, as the Libra Moon aligns with Saturn and the Sun. These vibes illuminate the path to your best self, but you'll likely need to do some healing along the way. Going within to acknowledge and resolve issues weighing on you will accelerate your journey toward fulfillment. Emotionally charged conversations could emerge when Mercury squares Jupiter tonight, but try to balance negative thoughts or feelings by focusing on the positives as well."
@@ -119,7 +119,7 @@
         },
         {
           "text": "You will feel a tremendously creative surge run through you today. Your imagination is running wild. Don't stop it or try to tame it. Capitalize on this energy by taking a more artistic approach to your career and you will flourish like never before.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -167,7 +167,7 @@
         },
         {
           "text": "Have you ever noticed how good intentions can sometimes misfire? The approach is often at fault, not the intention. So, it is with good health. If you want to steer yourself in a new direction, do so knowing that change is hard for anyone. Don't be any harder on yourself than you would a dear friend. The easiest things to change are habits that cause immediate effect. Increase the amount of water you drink and notice how your appetite decreases.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -225,9 +225,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12671,
-        "k22": 11615,
-        "change22": -55,
+        "k24": 12824,
+        "k22": 11755,
+        "change22": 140,
         "date": "3 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -243,19 +243,14 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11444,
-        "k24": 12493,
+        "k22": 11544,
+        "k24": 12603,
         "change22": null,
-        "date": "2 December 2026",
+        "date": "3 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
     "trend": [
-      {
-        "date": "Nov 23, 2026",
-        "k22": 11600,
-        "k24": 12656
-      },
       {
         "date": "Nov 24, 2026",
         "k22": 11715,
@@ -300,6 +295,11 @@
         "date": "Dec 02, 2026",
         "k22": 11615,
         "k24": 12671
+      },
+      {
+        "date": "Dec 03, 2026",
+        "k22": 11755,
+        "k24": 12824
       }
     ]
   },
@@ -335,17 +335,17 @@
     "hc_general": {
       "text": "There may be a thousand things for you to do today, Taurus, but you can only get them done if you concentrate on one at a time. Take a lighthearted approach. You will never finish by focusing on the sheer amount of work you have to do. Break it up into smaller pieces and delegate tasks if you can. Try to see the fun side of things. Schedule in breaks and snacks.",
       "date": "Dec 3, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "You will feel a tremendously creative surge run through you today. Your imagination is running wild. Don't stop it or try to tame it. Capitalize on this energy by taking a more artistic approach to your career and you will flourish like never before.",
       "date": "Dec 3, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Have you ever noticed how good intentions can sometimes misfire? The approach is often at fault, not the intention. So, it is with good health. If you want to steer yourself in a new direction, do so knowing that change is hard for anyone. Don't be any harder on yourself than you would a dear friend. The easiest things to change are habits that cause immediate effect. Increase the amount of water you drink and notice how your appetite decreases.",
       "date": "Dec 3, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
@@ -353,7 +353,7 @@
     },
     "ac": {
       "text": "Commit to self-improvement and the act of letting go, darling Taurus, as the Libra Moon aligns with Saturn and the Sun. These vibes illuminate the path to your best self, but you'll likely need to do some healing along the way. Going within to acknowledge and resolve issues weighing on you will accelerate your journey toward fulfillment. In romantic or professional commitments, focus on fostering healthy exchanges to keep important partnerships afloat. Emotionally charged conversations could emerge when Mercury squares Jupiter tonight, but try to balance negative thoughts or feelings by focusing on the positives as well.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -527,9 +527,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12671,
-          "k22": 11615,
-          "change22": -55,
+          "k24": 12824,
+          "k22": 11755,
+          "change22": 140,
           "date": "3 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -545,19 +545,14 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11444,
-          "k24": 12493,
+          "k22": 11544,
+          "k24": 12603,
           "change22": null,
-          "date": "2 December 2026",
+          "date": "3 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
       "trend": [
-        {
-          "date": "Nov 23, 2026",
-          "k22": 11600,
-          "k24": 12656
-        },
         {
           "date": "Nov 24, 2026",
           "k22": 11715,
@@ -602,6 +597,11 @@
           "date": "Dec 02, 2026",
           "k22": 11615,
           "k24": 12671
+        },
+        {
+          "date": "Dec 03, 2026",
+          "k22": 11755,
+          "k24": 12824
         }
       ]
     }
