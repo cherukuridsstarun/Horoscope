@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 04 December 2026",
   "date_key": "2026-12-04",
-  "fetched_ist": "04 Dec 2026, 08:06 AM IST",
+  "fetched_ist": "04 Dec 2026, 04:50 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 4, 2026",
       "text": "Try to see the positive in people, Taurus. Relax and don't get so worked up over your internal drama. You're the one responsible for creating this turmoil. Find comfort in a creative project. There's an expansive feeling in the air that's likely to amplify whatever mood you project."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 4, 2026",
       "text": "Don't let minor inconveniences spoil your mood when Mars squares Uranus, and give others a chance to recalibrate if irritations arise. Tap into your patience to show emotional maturity as the Libra Moon aspects the nodes of fate, Chiron, and Jupiter."
@@ -91,7 +91,7 @@
         },
         {
           "text": "Someone has a rather over-inflated idea of themselves and unfortunately, this is blocking the way for new ideas to come through. You are caught in a difficult position since you can't move forward until this issue is resolved.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -155,7 +155,7 @@
         },
         {
           "text": "The cosmic climate gives you the emotional security to pick and choose what you want. Whom you communicate with, what you have for dinner, when you go to bed - these desires are made clearer at this time. On the other hand, be on the lookout that certain areas of your life don't fluctuate with your changing moods. You should try to exercise at least three times a week. If you fail to do so because you \"just weren't in the mood,\" I guarantee your mood will worsen.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -178,8 +178,8 @@
   "lucky": [
     {
       "src": "GaneshaSpeaks",
-      "number": "6",
-      "color": "Cream"
+      "number": "1",
+      "color": "Emerald Green"
     },
     {
       "src": "AstroSage",
@@ -226,9 +226,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12994,
-        "k22": 11911,
-        "change22": 1,
+        "k24": 12715,
+        "k22": 11655,
+        "change22": -255,
         "date": "4 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -244,10 +244,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11697,
-        "k24": 12770,
+        "k22": 11472,
+        "k24": 12524,
         "change22": null,
-        "date": "3 December 2026",
+        "date": "4 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -299,8 +299,8 @@
       },
       {
         "date": "Dec 04, 2026",
-        "k22": 11911,
-        "k24": 12994
+        "k22": 11655,
+        "k24": 12715
       }
     ]
   },
@@ -312,8 +312,8 @@
       "source_date": "04-12-2026",
       "text": "Ganesha sees you being very planned and focuses, poised and practical in handling your affairs today. You’ll be able to take identify the best strategy, course of action that the situations demand. This day you would be performing like a specialist, a real expert and will not fail to accomplish whatever you have set out to do. Most likely you will be taking up several projects and assignments in course of the day.",
       "lucky": {
-        "number": "6",
-        "color": "Cream"
+        "number": "1",
+        "color": "Emerald Green"
       },
       "areas": {
         "health": {
@@ -336,17 +336,17 @@
     "hc_general": {
       "text": "Try to see the positive in people, Taurus. Relax and don't get so worked up over your internal drama. You're the one responsible for creating this turmoil. Find comfort in a creative project. Do something that you love to do that makes you truly happy. There's an expansive feeling in the air that's likely to amplify whatever mood you project.",
       "date": "Dec 4, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Someone has a rather over-inflated idea of themselves and unfortunately, this is blocking the way for new ideas to come through. You are caught in a difficult position since you can't move forward until this issue is resolved.",
       "date": "Dec 4, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "The cosmic climate gives you the emotional security to pick and choose what you want. Whom you communicate with, what you have for dinner, when you go to bed - these desires are made clearer at this time. On the other hand, be on the lookout that certain areas of your life don't fluctuate with your changing moods. You should try to exercise at least three times a week. If you fail to do so because you \"just weren't in the mood,\" I guarantee your mood will worsen.",
       "date": "Dec 4, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
@@ -354,7 +354,7 @@
     },
     "ac": {
       "text": "A renewed appreciation for your closest companions soothes your heart throughout the coming weeks, darling Taurus. Your love life could also evolve, leading you to new commitments or personal revelations. Don't let minor inconveniences spoil your mood when Mars squares Uranus, and give others a chance to recalibrate if irritations arise. Tap into your patience to show emotional maturity as the Libra Moon aspects the nodes of fate, Chiron, and Jupiter. A little compassion will go a long way toward helping loved ones feel safe. Embrace an intimate date night or deeply restorative self-care session when Luna unites with Venus in Scorpio later tonight.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -408,19 +408,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-04T08:00",
-        "time": "8:00 AM",
-        "hour": 8.0,
-        "temp": 22,
-        "feels": 24,
-        "humidity": 87,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-12-04T16:45",
+        "time": "4:45 PM",
+        "hour": 16.75,
+        "temp": 28,
+        "feels": 29,
+        "humidity": 43,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
-      "high": 29,
+      "high": 30,
       "low": 20,
-      "rain": 0,
-      "uv": 5.9,
+      "rain": 2,
+      "uv": 5.95,
       "periods": [
         {
           "name": "Morning",
@@ -428,7 +428,7 @@
           "to": 12,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 24,
+          "temp": 23,
           "rain": 0
         },
         {
@@ -438,7 +438,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 29,
-          "rain": 0
+          "rain": 2
         },
         {
           "name": "Evening",
@@ -447,14 +447,14 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 27,
-          "rain": 0
+          "rain": 2
         },
         {
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "🌙",
+          "label": "Mostly clear",
           "temp": 22,
           "rain": 0
         }
@@ -468,6 +468,15 @@
           "humidity": 87,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Afternoon": {
+          "iso": "2026-12-04T16:45",
+          "time": "4:45 PM",
+          "temp": 28,
+          "feels": 29,
+          "humidity": 43,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -480,6 +489,15 @@
         "humidity": 87,
         "label": "Partly cloudy",
         "icon": "⛅"
+      },
+      "Afternoon": {
+        "iso": "2026-12-04T16:45",
+        "time": "4:45 PM",
+        "temp": 28,
+        "feels": 29,
+        "humidity": 43,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -489,19 +507,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-04T08:00",
-        "time": "8:00 AM",
-        "hour": 8.0,
-        "temp": 22,
-        "feels": 24,
-        "humidity": 86,
+        "iso": "2026-12-04T16:45",
+        "time": "4:45 PM",
+        "hour": 16.75,
+        "temp": 28,
+        "feels": 28,
+        "humidity": 44,
         "label": "Cloudy",
         "icon": "☁️"
       },
       "high": 30,
       "low": 20,
-      "rain": 0,
-      "uv": 5.95,
+      "rain": 2,
+      "uv": 6.0,
       "periods": [
         {
           "name": "Morning",
@@ -509,7 +527,7 @@
           "to": 12,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 24,
+          "temp": 23,
           "rain": 0
         },
         {
@@ -519,7 +537,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 29,
-          "rain": 0
+          "rain": 2
         },
         {
           "name": "Evening",
@@ -527,15 +545,15 @@
           "to": 21,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 27,
-          "rain": 0
+          "temp": 26,
+          "rain": 2
         },
         {
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "🌙",
+          "label": "Clear sky",
           "temp": 22,
           "rain": 0
         }
@@ -547,6 +565,15 @@
           "temp": 22,
           "feels": 24,
           "humidity": 86,
+          "label": "Cloudy",
+          "icon": "☁️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-04T16:45",
+          "time": "4:45 PM",
+          "temp": 28,
+          "feels": 28,
+          "humidity": 44,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -561,6 +588,15 @@
         "humidity": 86,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-04T16:45",
+        "time": "4:45 PM",
+        "temp": 28,
+        "feels": 28,
+        "humidity": 44,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "gold": {
@@ -568,9 +604,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12994,
-          "k22": 11911,
-          "change22": 1,
+          "k24": 12715,
+          "k22": 11655,
+          "change22": -255,
           "date": "4 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -586,10 +622,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11697,
-          "k24": 12770,
+          "k22": 11472,
+          "k24": 12524,
           "change22": null,
-          "date": "3 December 2026",
+          "date": "4 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -641,8 +677,8 @@
         },
         {
           "date": "Dec 04, 2026",
-          "k22": 11911,
-          "k24": 12994
+          "k22": 11655,
+          "k24": 12715
         }
       ]
     }
@@ -691,19 +727,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-04T08:00",
-          "time": "8:00 AM",
-          "hour": 8.0,
-          "temp": 22,
-          "feels": 24,
-          "humidity": 87,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-12-04T16:45",
+          "time": "4:45 PM",
+          "hour": 16.75,
+          "temp": 28,
+          "feels": 29,
+          "humidity": 43,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
-        "high": 29,
+        "high": 30,
         "low": 20,
-        "rain": 0,
-        "uv": 5.9,
+        "rain": 2,
+        "uv": 5.95,
         "periods": [
           {
             "name": "Morning",
@@ -711,7 +747,7 @@
             "to": 12,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 24,
+            "temp": 23,
             "rain": 0
           },
           {
@@ -721,7 +757,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 29,
-            "rain": 0
+            "rain": 2
           },
           {
             "name": "Evening",
@@ -730,14 +766,14 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 27,
-            "rain": 0
+            "rain": 2
           },
           {
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "🌙",
+            "label": "Mostly clear",
             "temp": 22,
             "rain": 0
           }
@@ -751,6 +787,15 @@
             "humidity": 87,
             "label": "Partly cloudy",
             "icon": "⛅"
+          },
+          "Afternoon": {
+            "iso": "2026-12-04T16:45",
+            "time": "4:45 PM",
+            "temp": 28,
+            "feels": 29,
+            "humidity": 43,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -761,19 +806,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-04T08:00",
-          "time": "8:00 AM",
-          "hour": 8.0,
-          "temp": 22,
-          "feels": 24,
-          "humidity": 86,
+          "iso": "2026-12-04T16:45",
+          "time": "4:45 PM",
+          "hour": 16.75,
+          "temp": 28,
+          "feels": 28,
+          "humidity": 44,
           "label": "Cloudy",
           "icon": "☁️"
         },
         "high": 30,
         "low": 20,
-        "rain": 0,
-        "uv": 5.95,
+        "rain": 2,
+        "uv": 6.0,
         "periods": [
           {
             "name": "Morning",
@@ -781,7 +826,7 @@
             "to": 12,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 24,
+            "temp": 23,
             "rain": 0
           },
           {
@@ -791,7 +836,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 29,
-            "rain": 0
+            "rain": 2
           },
           {
             "name": "Evening",
@@ -799,15 +844,15 @@
             "to": 21,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 27,
-            "rain": 0
+            "temp": 26,
+            "rain": 2
           },
           {
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "🌙",
+            "label": "Clear sky",
             "temp": 22,
             "rain": 0
           }
@@ -819,6 +864,15 @@
             "temp": 22,
             "feels": 24,
             "humidity": 86,
+            "label": "Cloudy",
+            "icon": "☁️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-04T16:45",
+            "time": "4:45 PM",
+            "temp": 28,
+            "feels": 28,
+            "humidity": 44,
             "label": "Cloudy",
             "icon": "☁️"
           }
