@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 05 December 2026",
   "date_key": "2026-12-05",
-  "fetched_ist": "05 Dec 2026, 01:24 PM IST",
+  "fetched_ist": "05 Dec 2026, 03:24 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 5, 2026",
       "text": "There are days when you feel wonderful without being able to attribute the feeling to any real event. Of course, your rational mind will search for a reason for your happiness. But if you count the number of times when you do things against your will, it becomes obvious that logic and reason don't always apply to this world. Don't even try to understand. Just enjoy!"
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 5, 2026",
       "text": "The universe calls out bad behavior with dramatic consequences, dearest bull, as Mars and Pluto form an unbalanced aspect. Take precautions to ensure you're operating on the up and up, especially in professional matters. Remember that reputations are built slowly over time, but one wrong move can destroy them in an instant. On a personal level, use this energy to establish a healthier mind/body connection so your instincts stay sharp. The Scorpio Moon offers up harmonious vibes, though you'll need to release any pent-up stress that has prevented you from living your best life."
@@ -95,7 +95,7 @@
         },
         {
           "text": "The bubble will burst today, and you may find yourself back at square one with a project or goal that is important to you. In short, an unrealistic idea that you have been counting on meets with reality and the situation does not look good.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -138,7 +138,7 @@
         },
         {
           "text": "Keeping yourself busy is never a problem. However, you will be more easily home in on what activities are priorities while the current transit lasts. There is an order of priority which, if you don't stray from, will build your health and self-esteem from the inside out. It all starts with what you eat, how often you exercise and how well you sleep. It's a short list, but mastering it is not easy!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -319,17 +319,17 @@
     "hc_general": {
       "text": "There are days when you feel wonderful without being able to attribute the feeling to any real event. Of course, your rational mind will search for a reason for your happiness. But if you count the number of times when you do things against your will, it becomes obvious that logic and reason don't always apply to this world. Don't even try to understand. Just enjoy!",
       "date": "Dec 5, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "The bubble will burst today, and you may find yourself back at square one with a project or goal that is important to you. In short, an unrealistic idea that you have been counting on meets with reality and the situation does not look good.",
       "date": "Dec 5, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Keeping yourself busy is never a problem. However, you will be more easily home in on what activities are priorities while the current transit lasts. There is an order of priority which, if you don't stray from, will build your health and self-esteem from the inside out. It all starts with what you eat, how often you exercise and how well you sleep. It's a short list, but mastering it is not easy!",
       "date": "Dec 5, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
@@ -337,7 +337,7 @@
     },
     "ac": {
       "text": "The universe calls out bad behavior with dramatic consequences, dearest bull, as Mars and Pluto form an unbalanced aspect. Take precautions to ensure you're operating on the up and up, especially in professional matters. Remember that reputations are built slowly over time, but one wrong move can destroy them in an instant. On a personal level, use this energy to establish a healthier mind/body connection so your instincts stay sharp. The Scorpio Moon offers up harmonious vibes, though you'll need to release any pent-up stress that has prevented you from living your best life.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -391,12 +391,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2026-12-05T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
+        "iso": "2026-12-05T15:15",
+        "time": "3:15 PM",
+        "hour": 15.25,
         "temp": 28,
-        "feels": 30,
-        "humidity": 43,
+        "feels": 29,
+        "humidity": 42,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -453,11 +453,11 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-05T13:15",
-          "time": "1:15 PM",
+          "iso": "2026-12-05T15:15",
+          "time": "3:15 PM",
           "temp": 28,
-          "feels": 30,
-          "humidity": 43,
+          "feels": 29,
+          "humidity": 42,
           "label": "Clear sky",
           "icon": "☀️"
         }
@@ -474,11 +474,11 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-05T13:15",
-        "time": "1:15 PM",
+        "iso": "2026-12-05T15:15",
+        "time": "3:15 PM",
         "temp": 28,
-        "feels": 30,
-        "humidity": 43,
+        "feels": 29,
+        "humidity": 42,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -490,11 +490,11 @@
       "label": "Mostly clear",
       "icon": "🌤️",
       "now": {
-        "iso": "2026-12-05T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
+        "iso": "2026-12-05T15:15",
+        "time": "3:15 PM",
+        "hour": 15.25,
         "temp": 29,
-        "feels": 30,
+        "feels": 29,
         "humidity": 41,
         "label": "Clear sky",
         "icon": "☀️"
@@ -552,10 +552,10 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-05T13:15",
-          "time": "1:15 PM",
+          "iso": "2026-12-05T15:15",
+          "time": "3:15 PM",
           "temp": 29,
-          "feels": 30,
+          "feels": 29,
           "humidity": 41,
           "label": "Clear sky",
           "icon": "☀️"
@@ -573,10 +573,10 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-05T13:15",
-        "time": "1:15 PM",
+        "iso": "2026-12-05T15:15",
+        "time": "3:15 PM",
         "temp": 29,
-        "feels": 30,
+        "feels": 29,
         "humidity": 41,
         "label": "Clear sky",
         "icon": "☀️"
@@ -704,12 +704,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2026-12-05T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
+          "iso": "2026-12-05T15:15",
+          "time": "3:15 PM",
+          "hour": 15.25,
           "temp": 28,
-          "feels": 30,
-          "humidity": 43,
+          "feels": 29,
+          "humidity": 42,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -766,11 +766,11 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-05T13:15",
-            "time": "1:15 PM",
+            "iso": "2026-12-05T15:15",
+            "time": "3:15 PM",
             "temp": 28,
-            "feels": 30,
-            "humidity": 43,
+            "feels": 29,
+            "humidity": 42,
             "label": "Clear sky",
             "icon": "☀️"
           }
@@ -783,11 +783,11 @@
         "label": "Mostly clear",
         "icon": "🌤️",
         "now": {
-          "iso": "2026-12-05T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
+          "iso": "2026-12-05T15:15",
+          "time": "3:15 PM",
+          "hour": 15.25,
           "temp": 29,
-          "feels": 30,
+          "feels": 29,
           "humidity": 41,
           "label": "Clear sky",
           "icon": "☀️"
@@ -845,10 +845,10 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-05T13:15",
-            "time": "1:15 PM",
+            "iso": "2026-12-05T15:15",
+            "time": "3:15 PM",
             "temp": 29,
-            "feels": 30,
+            "feels": 29,
             "humidity": 41,
             "label": "Clear sky",
             "icon": "☀️"
