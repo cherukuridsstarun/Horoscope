@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Sunday, 06 December 2026",
   "date_key": "2026-12-06",
-  "fetched_ist": "06 Dec 2026, 01:10 PM IST",
+  "fetched_ist": "06 Dec 2026, 03:04 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 6, 2026",
       "text": "You may be planning for the future, Taurus, yet find yourself needing to make choices that will resonate far beyond the next few months. It's possible that you will have to consider sending your children to a new school, for example, or decide to move across the country. These are big decisions, to be sure, but trust that you won't be making them alone."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 6, 2026",
       "text": "You're a skilled negotiator when there's a cause to believe in, darling Taurus. As Mercury debuts in Sagittarius and your solar eighth house, recommit to goals that can reshape your world. The mental clarity that follows will help you outfox even the fiercest competition. However, understand the value others provide so you can compromise without submitting to unrealistic expectations. Your imagination runs wild once Venus and Neptune form an unbalanced aspect, but failing to bridge fantasy and reality will only waste time. You may struggle to maintain focus without turning off your emotions when the Scorpio Moon squares the nodes of fate, which could signal a need for balance."
@@ -70,7 +70,7 @@
         },
         {
           "text": "Projects that have been stuck in a difficult rut will finally start moving forward again. You will feel a greater sense of discipline today that will help you finish whatever task has been plaguing you for quite some time now. Full steam ahead!",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -105,7 +105,7 @@
         },
         {
           "text": "Keeping things in balance is never a done deal: there is always another day with things that need tweaking, issues that need ironing out. Give yourself the benefit of regularly balancing what you eat, in order to satisfy that desire for equilibrium. Eating fresh, organic produce is one of the best things you can do for your health. But you don't always have to be the one who cooks! Treating yourself to takeout once in a while can have a relaxing effect.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -273,17 +273,17 @@
     "hc_general": {
       "text": "You may be planning for the future, Taurus, yet find yourself needing to make choices that will resonate far beyond the next few months. It's possible that you will have to consider sending your children to a new school, for example, or decide to move across the country. These are big decisions, to be sure, but trust that you won't be making them alone. Your loved ones have a say in these matters!",
       "date": "Dec 6, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Projects that have been stuck in a difficult rut will finally start moving forward again. You will feel a greater sense of discipline today that will help you finish whatever task has been plaguing you for quite some time now. Full steam ahead!",
       "date": "Dec 6, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Keeping things in balance is never a done deal: there is always another day with things that need tweaking, issues that need ironing out. Give yourself the benefit of regularly balancing what you eat, in order to satisfy that desire for equilibrium. Eating fresh, organic produce is one of the best things you can do for your health. But you don't always have to be the one who cooks! Treating yourself to takeout once in a while can have a relaxing effect.",
       "date": "Dec 6, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
@@ -291,7 +291,7 @@
     },
     "ac": {
       "text": "You're a skilled negotiator when there's a cause to believe in, darling Taurus. As Mercury debuts in Sagittarius and your solar eighth house, recommit to goals that can reshape your world. The mental clarity that follows will help you outfox even the fiercest competition. However, understand the value others provide so you can compromise without submitting to unrealistic expectations. Your imagination runs wild once Venus and Neptune form an unbalanced aspect, but failing to bridge fantasy and reality will only waste time. You may struggle to maintain focus without turning off your emotions when the Scorpio Moon squares the nodes of fate, which could signal a need for balance.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -345,11 +345,11 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-06T13:00",
-        "time": "1:00 PM",
-        "hour": 13.0,
+        "iso": "2026-12-06T15:00",
+        "time": "3:00 PM",
+        "hour": 15.0,
         "temp": 29,
-        "feels": 29,
+        "feels": 28,
         "humidity": 35,
         "label": "Cloudy",
         "icon": "☁️"
@@ -407,10 +407,10 @@
           "icon": "☁️"
         },
         "Afternoon": {
-          "iso": "2026-12-06T13:00",
-          "time": "1:00 PM",
+          "iso": "2026-12-06T15:00",
+          "time": "3:00 PM",
           "temp": 29,
-          "feels": 29,
+          "feels": 28,
           "humidity": 35,
           "label": "Cloudy",
           "icon": "☁️"
@@ -428,10 +428,10 @@
         "icon": "☁️"
       },
       "Afternoon": {
-        "iso": "2026-12-06T13:00",
-        "time": "1:00 PM",
+        "iso": "2026-12-06T15:00",
+        "time": "3:00 PM",
         "temp": 29,
-        "feels": 29,
+        "feels": 28,
         "humidity": 35,
         "label": "Cloudy",
         "icon": "☁️"
@@ -444,12 +444,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-06T13:00",
-        "time": "1:00 PM",
-        "hour": 13.0,
-        "temp": 30,
-        "feels": 30,
-        "humidity": 33,
+        "iso": "2026-12-06T15:00",
+        "time": "3:00 PM",
+        "hour": 15.0,
+        "temp": 29,
+        "feels": 28,
+        "humidity": 34,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -506,11 +506,11 @@
           "icon": "☁️"
         },
         "Afternoon": {
-          "iso": "2026-12-06T13:00",
-          "time": "1:00 PM",
-          "temp": 30,
-          "feels": 30,
-          "humidity": 33,
+          "iso": "2026-12-06T15:00",
+          "time": "3:00 PM",
+          "temp": 29,
+          "feels": 28,
+          "humidity": 34,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -527,11 +527,11 @@
         "icon": "☁️"
       },
       "Afternoon": {
-        "iso": "2026-12-06T13:00",
-        "time": "1:00 PM",
-        "temp": 30,
-        "feels": 30,
-        "humidity": 33,
+        "iso": "2026-12-06T15:00",
+        "time": "3:00 PM",
+        "temp": 29,
+        "feels": 28,
+        "humidity": 34,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -664,11 +664,11 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-06T13:00",
-          "time": "1:00 PM",
-          "hour": 13.0,
+          "iso": "2026-12-06T15:00",
+          "time": "3:00 PM",
+          "hour": 15.0,
           "temp": 29,
-          "feels": 29,
+          "feels": 28,
           "humidity": 35,
           "label": "Cloudy",
           "icon": "☁️"
@@ -726,10 +726,10 @@
             "icon": "☁️"
           },
           "Afternoon": {
-            "iso": "2026-12-06T13:00",
-            "time": "1:00 PM",
+            "iso": "2026-12-06T15:00",
+            "time": "3:00 PM",
             "temp": 29,
-            "feels": 29,
+            "feels": 28,
             "humidity": 35,
             "label": "Cloudy",
             "icon": "☁️"
@@ -743,12 +743,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-06T13:00",
-          "time": "1:00 PM",
-          "hour": 13.0,
-          "temp": 30,
-          "feels": 30,
-          "humidity": 33,
+          "iso": "2026-12-06T15:00",
+          "time": "3:00 PM",
+          "hour": 15.0,
+          "temp": 29,
+          "feels": 28,
+          "humidity": 34,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -805,11 +805,11 @@
             "icon": "☁️"
           },
           "Afternoon": {
-            "iso": "2026-12-06T13:00",
-            "time": "1:00 PM",
-            "temp": 30,
-            "feels": 30,
-            "humidity": 33,
+            "iso": "2026-12-06T15:00",
+            "time": "3:00 PM",
+            "temp": 29,
+            "feels": 28,
+            "humidity": 34,
             "label": "Cloudy",
             "icon": "☁️"
           }
