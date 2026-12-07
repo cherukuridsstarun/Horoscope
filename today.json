@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Monday, 07 December 2026",
   "date_key": "2026-12-07",
-  "fetched_ist": "07 Dec 2026, 09:21 AM IST",
+  "fetched_ist": "07 Dec 2026, 01:51 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 7, 2026",
       "text": "Today, Taurus, you probably aren't going to feel very friendly. You're most likely to want to sequester yourself at home and not see or speak to anyone. If your need for solitude is that strong, indulge it. You won't do yourself any good by forcing contact with others. You might feel a little out of sorts physically, so it's especially important to eat right and get lots of vitamin C."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 7, 2026",
       "text": "Your subconscious will have plenty to say as Mercury and Neptune form an intuitive aspect, dearest Taurus, so pay attention to dreams and gut feelings that surface upon awakening. The insights you gain could help you navigate emotional ties that have become overly complicated. Guards are lowered once the Moon debuts in Sagittarius, aspecting Pluto and Uranus. Be careful not to overcommit while Mars becomes restless later today, providing a short-lived burst of endurance that may come with an energetic crash. Reassess your options through a practical lens when Saturn stirs tonight."
@@ -83,7 +83,7 @@
         },
         {
           "text": "Make sure that you are in control of your work instead of allowing your work to take control of you. Are you consciously working toward a greater career goal, or are you simply going through the motions of a daily job to pay the bills? You decide.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -102,7 +102,7 @@
           "src": "GaneshaSpeaks"
         },
         {
-          "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
+          "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Struggle could result if something remains hidden.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
         }
@@ -123,7 +123,7 @@
         },
         {
           "text": "The planetary energy is encouraging you to quit any intake of harmful food or empty calories. This is also a good time for fasting and purification. Borage, Gravel root and Buchu maintain health in the kidneys and can be added to your juices. If fasting is out of the question, check out some of the herbal cleansing combinations available online or at your local health food store.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -184,9 +184,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 13199,
-        "k22": 12099,
-        "change22": -1,
+        "k24": 13086,
+        "k22": 11995,
+        "change22": -105,
         "date": "7 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -202,10 +202,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11518,
-        "k24": 12575,
+        "k22": 11778,
+        "k24": 12859,
         "change22": null,
-        "date": "4 December 2026",
+        "date": "7 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -257,8 +257,8 @@
       },
       {
         "date": "Dec 07, 2026",
-        "k22": 12099,
-        "k24": 13199
+        "k22": 11995,
+        "k24": 13086
       }
     ]
   },
@@ -294,25 +294,25 @@
     "hc_general": {
       "text": "Today, Taurus, you probably aren't going to feel very friendly. You're most likely to want to sequester yourself at home and not see or speak to anyone. If your need for solitude is that strong, indulge it. You won't do yourself any good by forcing contact with others. You might feel a little out of sorts physically, so it's especially important to eat right and get lots of vitamin C.",
       "date": "Dec 7, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Make sure that you are in control of your work instead of allowing your work to take control of you. Are you consciously working toward a greater career goal, or are you simply going through the motions of a daily job to pay the bills? You decide.",
       "date": "Dec 7, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "The planetary energy is encouraging you to quit any intake of harmful food or empty calories. This is also a good time for fasting and purification. If you are able, a juice fast is a lovely way to purify your body without too much disruption to your daily life. Borage, Gravel root and Buchu maintain health in the kidneys and can be added to your juices. If fasting is out of the question, check out some of the herbal cleansing combinations available online or at your local health food store.",
       "date": "Dec 7, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
-      "text": "The Universe is asking you to assert yourself in your debt sector by making payment arrangements, sending in those checks, and cutting up old credit cards. Meanwhile, there are important messages in your dreams and psychic flashes. As you display your formidable ambition, don't forget to remain karmically clean. Treat others the way you'd like to be treated in the same position.",
+      "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Make sure you're up to date with debt payments. Struggle could result if something remains hidden.",
       "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2"
     },
     "ac": {
       "text": "Your subconscious will have plenty to say as Mercury and Neptune form an intuitive aspect, dearest Taurus, so pay attention to dreams and gut feelings that surface upon awakening. The insights you gain could help you navigate emotional ties that have become overly complicated. Guards are lowered once the Moon debuts in Sagittarius, aspecting Pluto and Uranus. Deepen relationships by showcasing your own vulnerabilities so others feel safe, even if doing so feels risky at first. Be careful not to overcommit while Mars becomes restless later today, providing a short-lived burst of endurance that may come with an energetic crash. Reassess your options through a practical lens when Saturn stirs tonight.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -366,19 +366,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-07T09:15",
-        "time": "9:15 AM",
-        "hour": 9.25,
-        "temp": 25,
-        "feels": 26,
-        "humidity": 46,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "iso": "2026-12-07T13:45",
+        "time": "1:45 PM",
+        "hour": 13.75,
+        "temp": 30,
+        "feels": 30,
+        "humidity": 37,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 30,
       "low": 20,
       "rain": 0,
-      "uv": 6.4,
+      "uv": 6.35,
       "periods": [
         {
           "name": "Morning",
@@ -393,17 +393,17 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "⛅",
-          "label": "Partly cloudy",
-          "temp": 30,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 29,
           "rain": 0
         },
         {
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 25,
           "rain": 0
         },
@@ -426,6 +426,15 @@
           "humidity": 46,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-07T13:45",
+          "time": "1:45 PM",
+          "temp": 30,
+          "feels": 30,
+          "humidity": 37,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -438,6 +447,15 @@
         "humidity": 46,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-07T13:45",
+        "time": "1:45 PM",
+        "temp": 30,
+        "feels": 30,
+        "humidity": 37,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -447,16 +465,16 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-07T09:15",
-        "time": "9:15 AM",
-        "hour": 9.25,
-        "temp": 26,
-        "feels": 26,
-        "humidity": 45,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-07T13:45",
+        "time": "1:45 PM",
+        "hour": 13.75,
+        "temp": 30,
+        "feels": 30,
+        "humidity": 36,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
-      "high": 31,
+      "high": 30,
       "low": 18,
       "rain": 0,
       "uv": 6.4,
@@ -483,8 +501,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 26,
           "rain": 0
         },
@@ -494,7 +512,7 @@
           "to": 30,
           "icon": "🌙",
           "label": "Clear sky",
-          "temp": 21,
+          "temp": 20,
           "rain": 0
         }
       ],
@@ -507,6 +525,15 @@
           "humidity": 45,
           "label": "Mostly clear",
           "icon": "🌤️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-07T13:45",
+          "time": "1:45 PM",
+          "temp": 30,
+          "feels": 30,
+          "humidity": 36,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -519,6 +546,15 @@
         "humidity": 45,
         "label": "Mostly clear",
         "icon": "🌤️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-07T13:45",
+        "time": "1:45 PM",
+        "temp": 30,
+        "feels": 30,
+        "humidity": 36,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "gold": {
@@ -526,9 +562,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 13199,
-          "k22": 12099,
-          "change22": -1,
+          "k24": 13086,
+          "k22": 11995,
+          "change22": -105,
           "date": "7 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -544,10 +580,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11518,
-          "k24": 12575,
+          "k22": 11778,
+          "k24": 12859,
           "change22": null,
-          "date": "4 December 2026",
+          "date": "7 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -599,8 +635,8 @@
         },
         {
           "date": "Dec 07, 2026",
-          "k22": 12099,
-          "k24": 13199
+          "k22": 11995,
+          "k24": 13086
         }
       ]
     }
@@ -643,19 +679,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-07T09:15",
-          "time": "9:15 AM",
-          "hour": 9.25,
-          "temp": 25,
-          "feels": 26,
-          "humidity": 46,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "iso": "2026-12-07T13:45",
+          "time": "1:45 PM",
+          "hour": 13.75,
+          "temp": 30,
+          "feels": 30,
+          "humidity": 37,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 30,
         "low": 20,
         "rain": 0,
-        "uv": 6.4,
+        "uv": 6.35,
         "periods": [
           {
             "name": "Morning",
@@ -670,17 +706,17 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 30,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 29,
             "rain": 0
           },
           {
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 25,
             "rain": 0
           },
@@ -703,6 +739,15 @@
             "humidity": 46,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-07T13:45",
+            "time": "1:45 PM",
+            "temp": 30,
+            "feels": 30,
+            "humidity": 37,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -713,16 +758,16 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-07T09:15",
-          "time": "9:15 AM",
-          "hour": 9.25,
-          "temp": 26,
-          "feels": 26,
-          "humidity": 45,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-07T13:45",
+          "time": "1:45 PM",
+          "hour": 13.75,
+          "temp": 30,
+          "feels": 30,
+          "humidity": 36,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
-        "high": 31,
+        "high": 30,
         "low": 18,
         "rain": 0,
         "uv": 6.4,
@@ -749,8 +794,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 26,
             "rain": 0
           },
@@ -760,7 +805,7 @@
             "to": 30,
             "icon": "🌙",
             "label": "Clear sky",
-            "temp": 21,
+            "temp": 20,
             "rain": 0
           }
         ],
@@ -773,6 +818,15 @@
             "humidity": 45,
             "label": "Mostly clear",
             "icon": "🌤️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-07T13:45",
+            "time": "1:45 PM",
+            "temp": 30,
+            "feels": 30,
+            "humidity": 36,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       }
