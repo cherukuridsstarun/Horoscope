@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 08 December 2026",
   "date_key": "2026-12-08",
-  "fetched_ist": "08 Dec 2026, 01:26 PM IST",
+  "fetched_ist": "08 Dec 2026, 04:28 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 8, 2026",
       "text": "Dreams of a new career could fill your mind today, perhaps because of too much stress in your current one. You might even think of becoming a movie star! Go for your dream if you feel it's what you want, Taurus. Remember that any moneymaking enterprise, no matter how creative, is still a business. Make use of your natural business talent to find out what you need to know."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 8, 2026",
       "text": "Start the day slowly, darling Taurus, as Mercury aligns with Uranus and Pluto. A clear vision of your agenda will make it easier to manage stress, though the occasional hurdle may force you to improvise. Financial and professional matters will require extra attention, and you may realize existing systems no longer work for you. Don't hesitate to change your approach to solving problems or building success. The Sagittarius New Moon nudges you to embrace transformations that can expand your reach and sense of power. Deep connections also evolve, causing you to ponder whether you're ready to commit or move on from certain dynamics."
@@ -95,7 +95,7 @@
         },
         {
           "text": "Today is an \"off\" day for you with regard to your career. Don't sweat it. It is simply one of those days. Nothing seems to be going right, but this doesn't mean that you are doomed forever. Go easy on yourself and be patient. Things will improve.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -167,7 +167,7 @@
         },
         {
           "text": "Give yourself some breathing room in order to fully know what your body needs this at this time. By \"breathing room,\" I mean aerobic exercise. Yoga is a great example of something that gives you the skills to relax and deepen your breath. This is the main benefit of yoga and needs to be understood by those who practice it. Rather than focusing on \"tightening your butt,\" let yoga loosen your tight grip on reality and through expanding your lung capacity and give you important perspective.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -344,17 +344,17 @@
     "hc_general": {
       "text": "Dreams of a new career could fill your mind today, perhaps because of too much stress in your current one. You might even think of becoming a movie star! Go for your dream if you feel it's what you want, Taurus. Remember that any moneymaking enterprise, no matter how creative, is still a business. Make use of your natural business talent to find out what you need to know.",
       "date": "Dec 8, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Today is an \"off\" day for you with regard to your career. Don't sweat it. It is simply one of those days. Nothing seems to be going right, but this doesn't mean that you are doomed forever. Go easy on yourself and be patient. Things will improve.",
       "date": "Dec 8, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Give yourself some breathing room in order to fully know what your body needs this at this time. By \"breathing room,\" I mean aerobic exercise. Yoga is a great example of something that gives you the skills to relax and deepen your breath. This is the main benefit of yoga and needs to be understood by those who practice it. Rather than focusing on \"tightening your butt,\" let yoga loosen your tight grip on reality and through expanding your lung capacity and give you important perspective.",
       "date": "Dec 8, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Make sure you're up to date with debt payments. Struggle could result if something remains hidden.",
@@ -362,7 +362,7 @@
     },
     "ac": {
       "text": "Start the day slowly, darling Taurus, as Mercury aligns with Uranus and Pluto. A clear vision of your agenda will make it easier to manage stress, though the occasional hurdle may force you to improvise. Financial and professional matters will require extra attention, and you may realize existing systems no longer work for you. Don't hesitate to change your approach to solving problems or building success. The Sagittarius New Moon nudges you to embrace transformations that can expand your reach and sense of power. Deep connections also evolve, causing you to ponder whether you're ready to commit or move on from certain dynamics.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -416,14 +416,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-08T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
+        "iso": "2026-12-08T16:15",
+        "time": "4:15 PM",
+        "hour": 16.25,
         "temp": 29,
-        "feels": 30,
-        "humidity": 40,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "feels": 29,
+        "humidity": 45,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 30,
       "low": 20,
@@ -478,13 +478,13 @@
           "icon": "⛅"
         },
         "Afternoon": {
-          "iso": "2026-12-08T13:15",
-          "time": "1:15 PM",
+          "iso": "2026-12-08T16:15",
+          "time": "4:15 PM",
           "temp": 29,
-          "feels": 30,
-          "humidity": 40,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "feels": 29,
+          "humidity": 45,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -499,13 +499,13 @@
         "icon": "⛅"
       },
       "Afternoon": {
-        "iso": "2026-12-08T13:15",
-        "time": "1:15 PM",
+        "iso": "2026-12-08T16:15",
+        "time": "4:15 PM",
         "temp": 29,
-        "feels": 30,
-        "humidity": 40,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "feels": 29,
+        "humidity": 45,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -515,14 +515,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-08T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
+        "iso": "2026-12-08T16:15",
+        "time": "4:15 PM",
+        "hour": 16.25,
         "temp": 30,
-        "feels": 31,
-        "humidity": 33,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "feels": 30,
+        "humidity": 37,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       },
       "high": 31,
       "low": 17,
@@ -577,13 +577,13 @@
           "icon": "⛅"
         },
         "Afternoon": {
-          "iso": "2026-12-08T13:15",
-          "time": "1:15 PM",
+          "iso": "2026-12-08T16:15",
+          "time": "4:15 PM",
           "temp": 30,
-          "feels": 31,
-          "humidity": 33,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "feels": 30,
+          "humidity": 37,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         }
       }
     },
@@ -598,13 +598,13 @@
         "icon": "⛅"
       },
       "Afternoon": {
-        "iso": "2026-12-08T13:15",
-        "time": "1:15 PM",
+        "iso": "2026-12-08T16:15",
+        "time": "4:15 PM",
         "temp": 30,
-        "feels": 31,
-        "humidity": 33,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "feels": 30,
+        "humidity": 37,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "gold": {
@@ -735,14 +735,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-08T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
+          "iso": "2026-12-08T16:15",
+          "time": "4:15 PM",
+          "hour": 16.25,
           "temp": 29,
-          "feels": 30,
-          "humidity": 40,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "feels": 29,
+          "humidity": 45,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 30,
         "low": 20,
@@ -797,13 +797,13 @@
             "icon": "⛅"
           },
           "Afternoon": {
-            "iso": "2026-12-08T13:15",
-            "time": "1:15 PM",
+            "iso": "2026-12-08T16:15",
+            "time": "4:15 PM",
             "temp": 29,
-            "feels": 30,
-            "humidity": 40,
-            "label": "Cloudy",
-            "icon": "☁️"
+            "feels": 29,
+            "humidity": 45,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -814,14 +814,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-08T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
+          "iso": "2026-12-08T16:15",
+          "time": "4:15 PM",
+          "hour": 16.25,
           "temp": 30,
-          "feels": 31,
-          "humidity": 33,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "feels": 30,
+          "humidity": 37,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         },
         "high": 31,
         "low": 17,
@@ -876,13 +876,13 @@
             "icon": "⛅"
           },
           "Afternoon": {
-            "iso": "2026-12-08T13:15",
-            "time": "1:15 PM",
+            "iso": "2026-12-08T16:15",
+            "time": "4:15 PM",
             "temp": 30,
-            "feels": 31,
-            "humidity": 33,
-            "label": "Cloudy",
-            "icon": "☁️"
+            "feels": 30,
+            "humidity": 37,
+            "label": "Mostly clear",
+            "icon": "🌤️"
           }
         }
       }
