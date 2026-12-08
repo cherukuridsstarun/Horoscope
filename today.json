@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 08 December 2026",
   "date_key": "2026-12-08",
-  "fetched_ist": "08 Dec 2026, 10:15 AM IST",
+  "fetched_ist": "08 Dec 2026, 01:26 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -252,10 +252,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11811,
-        "k24": 12895,
+        "k22": 11821,
+        "k24": 12905,
         "change22": null,
-        "date": "7 December 2026",
+        "date": "8 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -416,19 +416,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-08T10:15",
-        "time": "10:15 AM",
-        "hour": 10.25,
-        "temp": 26,
-        "feels": 28,
-        "humidity": 47,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-12-08T13:15",
+        "time": "1:15 PM",
+        "hour": 13.25,
+        "temp": 29,
+        "feels": 30,
+        "humidity": 40,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 30,
       "low": 20,
       "rain": 0,
-      "uv": 6.35,
+      "uv": 6.45,
       "periods": [
         {
           "name": "Morning",
@@ -452,17 +452,17 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 26,
+          "icon": "⛅",
+          "label": "Partly cloudy",
+          "temp": 25,
           "rain": 0
         },
         {
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "🌙",
+          "label": "Mostly clear",
           "temp": 21,
           "rain": 0
         }
@@ -476,6 +476,15 @@
           "humidity": 47,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Afternoon": {
+          "iso": "2026-12-08T13:15",
+          "time": "1:15 PM",
+          "temp": 29,
+          "feels": 30,
+          "humidity": 40,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -488,6 +497,15 @@
         "humidity": 47,
         "label": "Partly cloudy",
         "icon": "⛅"
+      },
+      "Afternoon": {
+        "iso": "2026-12-08T13:15",
+        "time": "1:15 PM",
+        "temp": 29,
+        "feels": 30,
+        "humidity": 40,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -497,19 +515,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-08T10:15",
-        "time": "10:15 AM",
-        "hour": 10.25,
-        "temp": 27,
-        "feels": 28,
-        "humidity": 45,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-12-08T13:15",
+        "time": "1:15 PM",
+        "hour": 13.25,
+        "temp": 30,
+        "feels": 31,
+        "humidity": 33,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 31,
-      "low": 18,
+      "low": 17,
       "rain": 0,
-      "uv": 6.4,
+      "uv": 6.45,
       "periods": [
         {
           "name": "Morning",
@@ -526,15 +544,15 @@
           "to": 17,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 31,
+          "temp": 30,
           "rain": 0
         },
         {
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 26,
           "rain": 0
         },
@@ -542,8 +560,8 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "🌙",
+          "label": "Mostly clear",
           "temp": 21,
           "rain": 0
         }
@@ -557,6 +575,15 @@
           "humidity": 45,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Afternoon": {
+          "iso": "2026-12-08T13:15",
+          "time": "1:15 PM",
+          "temp": 30,
+          "feels": 31,
+          "humidity": 33,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -569,6 +596,15 @@
         "humidity": 45,
         "label": "Partly cloudy",
         "icon": "⛅"
+      },
+      "Afternoon": {
+        "iso": "2026-12-08T13:15",
+        "time": "1:15 PM",
+        "temp": 30,
+        "feels": 31,
+        "humidity": 33,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "gold": {
@@ -594,10 +630,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11811,
-          "k24": 12895,
+          "k22": 11821,
+          "k24": 12905,
           "change22": null,
-          "date": "7 December 2026",
+          "date": "8 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -699,19 +735,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-08T10:15",
-          "time": "10:15 AM",
-          "hour": 10.25,
-          "temp": 26,
-          "feels": 28,
-          "humidity": 47,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-12-08T13:15",
+          "time": "1:15 PM",
+          "hour": 13.25,
+          "temp": 29,
+          "feels": 30,
+          "humidity": 40,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 30,
         "low": 20,
         "rain": 0,
-        "uv": 6.35,
+        "uv": 6.45,
         "periods": [
           {
             "name": "Morning",
@@ -735,17 +771,17 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 26,
+            "icon": "⛅",
+            "label": "Partly cloudy",
+            "temp": 25,
             "rain": 0
           },
           {
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "🌙",
+            "label": "Mostly clear",
             "temp": 21,
             "rain": 0
           }
@@ -759,6 +795,15 @@
             "humidity": 47,
             "label": "Partly cloudy",
             "icon": "⛅"
+          },
+          "Afternoon": {
+            "iso": "2026-12-08T13:15",
+            "time": "1:15 PM",
+            "temp": 29,
+            "feels": 30,
+            "humidity": 40,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -769,19 +814,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-08T10:15",
-          "time": "10:15 AM",
-          "hour": 10.25,
-          "temp": 27,
-          "feels": 28,
-          "humidity": 45,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-12-08T13:15",
+          "time": "1:15 PM",
+          "hour": 13.25,
+          "temp": 30,
+          "feels": 31,
+          "humidity": 33,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 31,
-        "low": 18,
+        "low": 17,
         "rain": 0,
-        "uv": 6.4,
+        "uv": 6.45,
         "periods": [
           {
             "name": "Morning",
@@ -798,15 +843,15 @@
             "to": 17,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 31,
+            "temp": 30,
             "rain": 0
           },
           {
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 26,
             "rain": 0
           },
@@ -814,8 +859,8 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "🌙",
+            "label": "Mostly clear",
             "temp": 21,
             "rain": 0
           }
@@ -829,6 +874,15 @@
             "humidity": 45,
             "label": "Partly cloudy",
             "icon": "⛅"
+          },
+          "Afternoon": {
+            "iso": "2026-12-08T13:15",
+            "time": "1:15 PM",
+            "temp": 30,
+            "feels": 31,
+            "humidity": 33,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       }
