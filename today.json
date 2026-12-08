@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 08 December 2026",
   "date_key": "2026-12-08",
-  "fetched_ist": "08 Dec 2026, 08:21 AM IST",
+  "fetched_ist": "08 Dec 2026, 10:15 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -234,9 +234,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 13085,
-        "k22": 11994,
-        "change22": -1,
+        "k24": 13102,
+        "k22": 12010,
+        "change22": 15,
         "date": "8 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -307,8 +307,8 @@
       },
       {
         "date": "Dec 08, 2026",
-        "k22": 11994,
-        "k24": 13085
+        "k22": 12010,
+        "k24": 13102
       }
     ]
   },
@@ -416,12 +416,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-08T08:15",
-        "time": "8:15 AM",
-        "hour": 8.25,
-        "temp": 22,
-        "feels": 24,
-        "humidity": 68,
+        "iso": "2026-12-08T10:15",
+        "time": "10:15 AM",
+        "hour": 10.25,
+        "temp": 26,
+        "feels": 28,
+        "humidity": 47,
         "label": "Partly cloudy",
         "icon": "⛅"
       },
@@ -469,11 +469,11 @@
       ],
       "log": {
         "Morning": {
-          "iso": "2026-12-08T08:15",
-          "time": "8:15 AM",
-          "temp": 22,
-          "feels": 24,
-          "humidity": 68,
+          "iso": "2026-12-08T10:15",
+          "time": "10:15 AM",
+          "temp": 26,
+          "feels": 28,
+          "humidity": 47,
           "label": "Partly cloudy",
           "icon": "⛅"
         }
@@ -481,11 +481,11 @@
     },
     "wxlog_home": {
       "Morning": {
-        "iso": "2026-12-08T08:15",
-        "time": "8:15 AM",
-        "temp": 22,
-        "feels": 24,
-        "humidity": 68,
+        "iso": "2026-12-08T10:15",
+        "time": "10:15 AM",
+        "temp": 26,
+        "feels": 28,
+        "humidity": 47,
         "label": "Partly cloudy",
         "icon": "⛅"
       }
@@ -497,14 +497,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-08T08:15",
-        "time": "8:15 AM",
-        "hour": 8.25,
-        "temp": 21,
-        "feels": 23,
-        "humidity": 75,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-08T10:15",
+        "time": "10:15 AM",
+        "hour": 10.25,
+        "temp": 27,
+        "feels": 28,
+        "humidity": 45,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 31,
       "low": 18,
@@ -550,25 +550,25 @@
       ],
       "log": {
         "Morning": {
-          "iso": "2026-12-08T08:15",
-          "time": "8:15 AM",
-          "temp": 21,
-          "feels": 23,
-          "humidity": 75,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-08T10:15",
+          "time": "10:15 AM",
+          "temp": 27,
+          "feels": 28,
+          "humidity": 45,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
     "wxlog_office": {
       "Morning": {
-        "iso": "2026-12-08T08:15",
-        "time": "8:15 AM",
-        "temp": 21,
-        "feels": 23,
-        "humidity": 75,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-08T10:15",
+        "time": "10:15 AM",
+        "temp": 27,
+        "feels": 28,
+        "humidity": 45,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "gold": {
@@ -576,9 +576,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 13085,
-          "k22": 11994,
-          "change22": -1,
+          "k24": 13102,
+          "k22": 12010,
+          "change22": 15,
           "date": "8 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -649,8 +649,8 @@
         },
         {
           "date": "Dec 08, 2026",
-          "k22": 11994,
-          "k24": 13085
+          "k22": 12010,
+          "k24": 13102
         }
       ]
     }
@@ -699,12 +699,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-08T08:15",
-          "time": "8:15 AM",
-          "hour": 8.25,
-          "temp": 22,
-          "feels": 24,
-          "humidity": 68,
+          "iso": "2026-12-08T10:15",
+          "time": "10:15 AM",
+          "hour": 10.25,
+          "temp": 26,
+          "feels": 28,
+          "humidity": 47,
           "label": "Partly cloudy",
           "icon": "⛅"
         },
@@ -752,11 +752,11 @@
         ],
         "log": {
           "Morning": {
-            "iso": "2026-12-08T08:15",
-            "time": "8:15 AM",
-            "temp": 22,
-            "feels": 24,
-            "humidity": 68,
+            "iso": "2026-12-08T10:15",
+            "time": "10:15 AM",
+            "temp": 26,
+            "feels": 28,
+            "humidity": 47,
             "label": "Partly cloudy",
             "icon": "⛅"
           }
@@ -769,14 +769,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-08T08:15",
-          "time": "8:15 AM",
-          "hour": 8.25,
-          "temp": 21,
-          "feels": 23,
-          "humidity": 75,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-08T10:15",
+          "time": "10:15 AM",
+          "hour": 10.25,
+          "temp": 27,
+          "feels": 28,
+          "humidity": 45,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 31,
         "low": 18,
@@ -822,13 +822,13 @@
         ],
         "log": {
           "Morning": {
-            "iso": "2026-12-08T08:15",
-            "time": "8:15 AM",
-            "temp": 21,
-            "feels": 23,
-            "humidity": 75,
-            "label": "Mostly clear",
-            "icon": "🌤️"
+            "iso": "2026-12-08T10:15",
+            "time": "10:15 AM",
+            "temp": 27,
+            "feels": 28,
+            "humidity": 45,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       }
