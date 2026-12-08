@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 08 December 2026",
   "date_key": "2026-12-08",
-  "fetched_ist": "08 Dec 2026, 04:28 PM IST",
+  "fetched_ist": "08 Dec 2026, 05:59 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -252,8 +252,8 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11821,
-        "k24": 12905,
+        "k22": 11813,
+        "k24": 12897,
         "change22": null,
         "date": "8 December 2026",
         "url": "https://ibjarates.com/"
@@ -416,19 +416,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-08T16:15",
-        "time": "4:15 PM",
-        "hour": 16.25,
-        "temp": 29,
-        "feels": 29,
-        "humidity": 45,
+        "iso": "2026-12-08T17:45",
+        "time": "5:45 PM",
+        "hour": 17.75,
+        "temp": 27,
+        "feels": 28,
+        "humidity": 54,
         "label": "Partly cloudy",
         "icon": "⛅"
       },
       "high": 30,
       "low": 20,
       "rain": 0,
-      "uv": 6.45,
+      "uv": 6.4,
       "periods": [
         {
           "name": "Morning",
@@ -485,6 +485,15 @@
           "humidity": 45,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Evening": {
+          "iso": "2026-12-08T17:45",
+          "time": "5:45 PM",
+          "temp": 27,
+          "feels": 28,
+          "humidity": 54,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -506,6 +515,15 @@
         "humidity": 45,
         "label": "Partly cloudy",
         "icon": "⛅"
+      },
+      "Evening": {
+        "iso": "2026-12-08T17:45",
+        "time": "5:45 PM",
+        "temp": 27,
+        "feels": 28,
+        "humidity": 54,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -515,14 +533,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-08T16:15",
-        "time": "4:15 PM",
-        "hour": 16.25,
-        "temp": 30,
-        "feels": 30,
-        "humidity": 37,
+        "iso": "2026-12-08T17:45",
+        "time": "5:45 PM",
+        "hour": 17.75,
+        "temp": 28,
+        "feels": 28,
+        "humidity": 46,
         "label": "Mostly clear",
-        "icon": "🌤️"
+        "icon": "🌙"
       },
       "high": 31,
       "low": 17,
@@ -584,6 +602,15 @@
           "humidity": 37,
           "label": "Mostly clear",
           "icon": "🌤️"
+        },
+        "Evening": {
+          "iso": "2026-12-08T17:45",
+          "time": "5:45 PM",
+          "temp": 28,
+          "feels": 28,
+          "humidity": 46,
+          "label": "Mostly clear",
+          "icon": "🌙"
         }
       }
     },
@@ -605,6 +632,15 @@
         "humidity": 37,
         "label": "Mostly clear",
         "icon": "🌤️"
+      },
+      "Evening": {
+        "iso": "2026-12-08T17:45",
+        "time": "5:45 PM",
+        "temp": 28,
+        "feels": 28,
+        "humidity": 46,
+        "label": "Mostly clear",
+        "icon": "🌙"
       }
     },
     "gold": {
@@ -630,8 +666,8 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11821,
-          "k24": 12905,
+          "k22": 11813,
+          "k24": 12897,
           "change22": null,
           "date": "8 December 2026",
           "url": "https://ibjarates.com/"
@@ -735,19 +771,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-08T16:15",
-          "time": "4:15 PM",
-          "hour": 16.25,
-          "temp": 29,
-          "feels": 29,
-          "humidity": 45,
+          "iso": "2026-12-08T17:45",
+          "time": "5:45 PM",
+          "hour": 17.75,
+          "temp": 27,
+          "feels": 28,
+          "humidity": 54,
           "label": "Partly cloudy",
           "icon": "⛅"
         },
         "high": 30,
         "low": 20,
         "rain": 0,
-        "uv": 6.45,
+        "uv": 6.4,
         "periods": [
           {
             "name": "Morning",
@@ -804,6 +840,15 @@
             "humidity": 45,
             "label": "Partly cloudy",
             "icon": "⛅"
+          },
+          "Evening": {
+            "iso": "2026-12-08T17:45",
+            "time": "5:45 PM",
+            "temp": 27,
+            "feels": 28,
+            "humidity": 54,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -814,14 +859,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-08T16:15",
-          "time": "4:15 PM",
-          "hour": 16.25,
-          "temp": 30,
-          "feels": 30,
-          "humidity": 37,
+          "iso": "2026-12-08T17:45",
+          "time": "5:45 PM",
+          "hour": 17.75,
+          "temp": 28,
+          "feels": 28,
+          "humidity": 46,
           "label": "Mostly clear",
-          "icon": "🌤️"
+          "icon": "🌙"
         },
         "high": 31,
         "low": 17,
@@ -883,6 +928,15 @@
             "humidity": 37,
             "label": "Mostly clear",
             "icon": "🌤️"
+          },
+          "Evening": {
+            "iso": "2026-12-08T17:45",
+            "time": "5:45 PM",
+            "temp": 28,
+            "feels": 28,
+            "humidity": 46,
+            "label": "Mostly clear",
+            "icon": "🌙"
           }
         }
       }
