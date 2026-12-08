@@ -2,14 +2,14 @@
   "sign": "Taurus",
   "date_ist": "Wednesday, 09 December 2026",
   "date_key": "2026-12-09",
-  "fetched_ist": "09 Dec 2026, 01:00 AM IST",
+  "fetched_ist": "09 Dec 2026, 05:27 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "08-12-2026",
-      "text": null
+      "ok": true,
+      "source_date": "09-12-2026",
+      "text": "This day you are going to be particularly conscious of your beliefs and principles. You will be very proud and sensitive, and are not likely to brook any adverse comment or criticism. Anyone who dares to question or deride them will get a fitting response from you. Ganesha, however warns you to be more tolerant of others’ views and beliefs. Intolerance, particularly in the form of sharp and acidic retorts, could alienate some important persons."
     },
     {
       "name": "Horoscope.com",
@@ -84,6 +84,11 @@
     "career": {
       "readings": [
         {
+          "text": "Things may not go your way today. Therefore, you are advised to remain observant since you may come across adverse or undesirable circumstances. Your views may be opposed by your colleagues.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "Moving forward with projects today will be much easier than you might have expected. If you are in the market for a new job, today is a good time for you to get out there and search. Something is sure to come your way. Lady luck is on your side.",
           "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
@@ -99,6 +104,11 @@
     "money": {
       "readings": [
         {
+          "text": "Today you shall be concerned about your savings and general financial situation. At the same time, you will be on the lookout for chances of earning more through other avenues.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Struggle could result if something remains hidden.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
@@ -108,6 +118,11 @@
     },
     "health": {
       "readings": [
+        {
+          "text": "You will get lot of satisfaction today, both in personal life and on the professional front, says Ganesha. Your work will be well appreciated in your office. As you will be happy with your work’s appreciation, you will be motivated to take up more work.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
         {
           "text": "You often find yourself caught in the middle: in the middle of two friends who aren't getting along, in the middle of trying to accomplish many goals at once, in the middle of trying to get from point A to point B without hurting or disappointing anyone. This is how you exhaust yourself! To help vitalize your inner core, focus on your diet and exercise. Doing whatever it takes to execute these two areas of your life will give you the peace of mind to choose what goals you can realistically accomplish.",
           "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
@@ -133,8 +148,8 @@
   "lucky": [
     {
       "src": "GaneshaSpeaks",
-      "number": "6",
-      "color": "Light Cream"
+      "number": "8",
+      "color": "Light Emerald Green"
     },
     {
       "src": "AstroSage",
@@ -181,9 +196,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 13102,
-        "k22": 12010,
-        "change22": 15,
+        "k24": 13103,
+        "k22": 12011,
+        "change22": 1,
         "date": "9 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -202,16 +217,11 @@
         "k22": 11813,
         "k24": 12897,
         "change22": null,
-        "date": "9 December 2026",
+        "date": "8 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
     "trend": [
-      {
-        "date": "Nov 29, 2026",
-        "k22": 11720,
-        "k24": 12786
-      },
       {
         "date": "Nov 30, 2026",
         "k22": 11645,
@@ -256,6 +266,11 @@
         "date": "Dec 08, 2026",
         "k22": 12010,
         "k24": 13102
+      },
+      {
+        "date": "Dec 09, 2026",
+        "k22": 12011,
+        "k24": 13103
       }
     ]
   },
@@ -263,14 +278,30 @@
     "ganesha": {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "08-12-2026",
-      "text": null,
+      "ok": true,
+      "source_date": "09-12-2026",
+      "text": "This day you are going to be particularly conscious of your beliefs and principles. You will be very proud and sensitive, and are not likely to brook any adverse comment or criticism. Anyone who dares to question or deride them will get a fitting response from you. Ganesha, however warns you to be more tolerant of others’ views and beliefs. Intolerance, particularly in the form of sharp and acidic retorts, could alienate some important persons.",
       "lucky": {
-        "number": "6",
-        "color": "Light Cream"
+        "number": "8",
+        "color": "Light Emerald Green"
       },
-      "areas": {}
+      "areas": {
+        "health": {
+          "text": "You will get lot of satisfaction today, both in personal life and on the professional front, says Ganesha. Your work will be well appreciated in your office. As you will be happy with your work’s appreciation, you will be motivated to take up more work.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "money": {
+          "text": "Today you shall be concerned about your savings and general financial situation. At the same time, you will be on the lookout for chances of earning more through other avenues.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "career": {
+          "text": "Things may not go your way today. Even a single reaction of yours may endanger the situation in the meeting. Therefore, you are advised to remain observant since you may come across adverse or undesirable circumstances. Your views may be opposed by your colleagues.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        }
+      }
     },
     "hc_general": {
       "text": "Your practicality and good sense prove invaluable today, Taurus. Those close to you might be restless and upset, and you might have to steer them in the right direction. A close friend or lover may experience a financial upset, and you could be asked to help out. This isn't a good day to make a loan, although it's favorable for helping others find their own solutions.",
@@ -347,12 +378,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-09T01:00",
-        "time": "1:00 AM",
-        "hour": 1.0,
-        "temp": 21,
-        "feels": 24,
-        "humidity": 79,
+        "iso": "2026-12-09T05:15",
+        "time": "5:15 AM",
+        "hour": 5.25,
+        "temp": 20,
+        "feels": 23,
+        "humidity": 83,
         "label": "Clear sky",
         "icon": "🌙"
       },
@@ -408,13 +439,13 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-09T01:00",
-        "time": "1:00 AM",
-        "hour": 1.0,
-        "temp": 21,
-        "feels": 23,
-        "humidity": 78,
-        "label": "Mostly clear",
+        "iso": "2026-12-09T05:15",
+        "time": "5:15 AM",
+        "hour": 5.25,
+        "temp": 20,
+        "feels": 22,
+        "humidity": 87,
+        "label": "Clear sky",
         "icon": "🌙"
       },
       "high": 32,
@@ -467,9 +498,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 13102,
-          "k22": 12010,
-          "change22": 15,
+          "k24": 13103,
+          "k22": 12011,
+          "change22": 1,
           "date": "9 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -488,16 +519,11 @@
           "k22": 11813,
           "k24": 12897,
           "change22": null,
-          "date": "9 December 2026",
+          "date": "8 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
       "trend": [
-        {
-          "date": "Nov 29, 2026",
-          "k22": 11720,
-          "k24": 12786
-        },
         {
           "date": "Nov 30, 2026",
           "k22": 11645,
@@ -542,6 +568,11 @@
           "date": "Dec 08, 2026",
           "k22": 12010,
           "k24": 13102
+        },
+        {
+          "date": "Dec 09, 2026",
+          "k22": 12011,
+          "k24": 13103
         }
       ]
     }
@@ -584,12 +615,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-09T01:00",
-          "time": "1:00 AM",
-          "hour": 1.0,
-          "temp": 21,
-          "feels": 24,
-          "humidity": 79,
+          "iso": "2026-12-09T05:15",
+          "time": "5:15 AM",
+          "hour": 5.25,
+          "temp": 20,
+          "feels": 23,
+          "humidity": 83,
           "label": "Clear sky",
           "icon": "🌙"
         },
@@ -644,13 +675,13 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-09T01:00",
-          "time": "1:00 AM",
-          "hour": 1.0,
-          "temp": 21,
-          "feels": 23,
-          "humidity": 78,
-          "label": "Mostly clear",
+          "iso": "2026-12-09T05:15",
+          "time": "5:15 AM",
+          "hour": 5.25,
+          "temp": 20,
+          "feels": 22,
+          "humidity": 87,
+          "label": "Clear sky",
           "icon": "🌙"
         },
         "high": 32,
