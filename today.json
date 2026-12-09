@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Wednesday, 09 December 2026",
   "date_key": "2026-12-09",
-  "fetched_ist": "09 Dec 2026, 12:46 PM IST",
+  "fetched_ist": "09 Dec 2026, 05:02 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 9, 2026",
       "text": "Your practicality and good sense prove invaluable today, Taurus. Those close to you might be restless and upset, and you might have to steer them in the right direction. This isn't a good day to make a loan, although it's favorable for helping others find their own solutions."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 9, 2026",
       "text": "Slow down long enough to double-check your work without obsessing over the details. Rather than digging in your heels, look for ways to support each other better. Constructive conversations offer healing as the hours pass and the Sagittarius Moon aligns with the nodes of fate, Chiron, and Jupiter. Embrace a spiritual practice before bed to invite in psychic dreams once Luna enters Capricorn and aspects intuitive Neptune."
@@ -90,7 +90,7 @@
         },
         {
           "text": "Moving forward with projects today will be much easier than you might have expected. If you are in the market for a new job, today is a good time for you to get out there and search. Something is sure to come your way. Lady luck is on your side.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -125,7 +125,7 @@
         },
         {
           "text": "You often find yourself caught in the middle: in the middle of two friends who aren't getting along, in the middle of trying to accomplish many goals at once, in the middle of trying to get from point A to point B without hurting or disappointing anyone. This is how you exhaust yourself! To help vitalize your inner core, focus on your diet and exercise. Doing whatever it takes to execute these two areas of your life will give you the peace of mind to choose what goals you can realistically accomplish.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -306,17 +306,17 @@
     "hc_general": {
       "text": "Your practicality and good sense prove invaluable today, Taurus. Those close to you might be restless and upset, and you might have to steer them in the right direction. A close friend or lover may experience a financial upset, and you could be asked to help out. This isn't a good day to make a loan, although it's favorable for helping others find their own solutions.",
       "date": "Dec 9, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Moving forward with projects today will be much easier than you might have expected. If you are in the market for a new job, today is a good time for you to get out there and search. Something is sure to come your way. Lady luck is on your side.",
       "date": "Dec 9, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You often find yourself caught in the middle: in the middle of two friends who aren't getting along, in the middle of trying to accomplish many goals at once, in the middle of trying to get from point A to point B without hurting or disappointing anyone. This is how you exhaust yourself! To help vitalize your inner core, focus on your diet and exercise. Doing whatever it takes to execute these two areas of your life will give you the peace of mind to choose what goals you can realistically accomplish.",
       "date": "Dec 9, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Make sure you're up to date with debt payments. Struggle could result if something remains hidden.",
@@ -324,7 +324,7 @@
     },
     "ac": {
       "text": "Passion projects gain momentum as Mercury and Mars square off, dearest Taurus, though striving for perfection could cause you to over-edit. Slow down long enough to double-check your work without obsessing over the details. Power struggles may emerge within close partnerships while Venus and Pluto clash, especially if you or your counterpart has been carrying too much stress. Rather than digging in your heels, look for ways to support each other better. Constructive conversations offer healing as the hours pass and the Sagittarius Moon aligns with the nodes of fate, Chiron, and Jupiter. Embrace a spiritual practice before bed to invite in psychic dreams once Luna enters Capricorn and aspects intuitive Neptune.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -378,14 +378,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-09T12:45",
-        "time": "12:45 PM",
-        "hour": 12.75,
-        "temp": 30,
-        "feels": 30,
-        "humidity": 35,
-        "label": "Clear sky",
-        "icon": "☀️"
+        "iso": "2026-12-09T17:00",
+        "time": "5:00 PM",
+        "hour": 17.0,
+        "temp": 28,
+        "feels": 28,
+        "humidity": 38,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       },
       "high": 30,
       "low": 19,
@@ -447,6 +447,15 @@
           "humidity": 35,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-09T17:00",
+          "time": "5:00 PM",
+          "temp": 28,
+          "feels": 28,
+          "humidity": 38,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         }
       }
     },
@@ -468,6 +477,15 @@
         "humidity": 35,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-09T17:00",
+        "time": "5:00 PM",
+        "temp": 28,
+        "feels": 28,
+        "humidity": 38,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "wx_office": {
@@ -477,14 +495,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-09T12:45",
-        "time": "12:45 PM",
-        "hour": 12.75,
-        "temp": 31,
-        "feels": 31,
-        "humidity": 28,
-        "label": "Clear sky",
-        "icon": "☀️"
+        "iso": "2026-12-09T17:00",
+        "time": "5:00 PM",
+        "hour": 17.0,
+        "temp": 29,
+        "feels": 28,
+        "humidity": 32,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       },
       "high": 31,
       "low": 19,
@@ -546,6 +564,15 @@
           "humidity": 28,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-09T17:00",
+          "time": "5:00 PM",
+          "temp": 29,
+          "feels": 28,
+          "humidity": 32,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         }
       }
     },
@@ -567,6 +594,15 @@
         "humidity": 28,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-09T17:00",
+        "time": "5:00 PM",
+        "temp": 29,
+        "feels": 28,
+        "humidity": 32,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "gold": {
@@ -691,14 +727,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-09T12:45",
-          "time": "12:45 PM",
-          "hour": 12.75,
-          "temp": 30,
-          "feels": 30,
-          "humidity": 35,
-          "label": "Clear sky",
-          "icon": "☀️"
+          "iso": "2026-12-09T17:00",
+          "time": "5:00 PM",
+          "hour": 17.0,
+          "temp": 28,
+          "feels": 28,
+          "humidity": 38,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         },
         "high": 30,
         "low": 19,
@@ -760,6 +796,15 @@
             "humidity": 35,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-09T17:00",
+            "time": "5:00 PM",
+            "temp": 28,
+            "feels": 28,
+            "humidity": 38,
+            "label": "Mostly clear",
+            "icon": "🌤️"
           }
         }
       },
@@ -770,14 +815,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-09T12:45",
-          "time": "12:45 PM",
-          "hour": 12.75,
-          "temp": 31,
-          "feels": 31,
-          "humidity": 28,
-          "label": "Clear sky",
-          "icon": "☀️"
+          "iso": "2026-12-09T17:00",
+          "time": "5:00 PM",
+          "hour": 17.0,
+          "temp": 29,
+          "feels": 28,
+          "humidity": 32,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         },
         "high": 31,
         "low": 19,
@@ -839,6 +884,15 @@
             "humidity": 28,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-09T17:00",
+            "time": "5:00 PM",
+            "temp": 29,
+            "feels": 28,
+            "humidity": 32,
+            "label": "Mostly clear",
+            "icon": "🌤️"
           }
         }
       }
