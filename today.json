@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Wednesday, 09 December 2026",
   "date_key": "2026-12-09",
-  "fetched_ist": "09 Dec 2026, 05:27 AM IST",
+  "fetched_ist": "09 Dec 2026, 07:05 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -378,17 +378,17 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-09T05:15",
-        "time": "5:15 AM",
-        "hour": 5.25,
+        "iso": "2026-12-09T07:00",
+        "time": "7:00 AM",
+        "hour": 7.0,
         "temp": 20,
-        "feels": 23,
+        "feels": 22,
         "humidity": 83,
         "label": "Clear sky",
-        "icon": "🌙"
+        "icon": "☀️"
       },
-      "high": 31,
-      "low": 20,
+      "high": 30,
+      "low": 19,
       "rain": 0,
       "uv": 6.15,
       "periods": [
@@ -396,8 +396,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 24,
           "rain": 0
         },
@@ -414,8 +414,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 26,
           "rain": 0
         },
@@ -429,9 +429,29 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2026-12-09T07:00",
+          "time": "7:00 AM",
+          "temp": 20,
+          "feels": 22,
+          "humidity": 83,
+          "label": "Clear sky",
+          "icon": "☀️"
+        }
+      }
     },
-    "wxlog_home": {},
+    "wxlog_home": {
+      "Morning": {
+        "iso": "2026-12-09T07:00",
+        "time": "7:00 AM",
+        "temp": 20,
+        "feels": 22,
+        "humidity": 83,
+        "label": "Clear sky",
+        "icon": "☀️"
+      }
+    },
     "wx_office": {
       "key": "office",
       "name": "Office",
@@ -439,14 +459,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-09T05:15",
-        "time": "5:15 AM",
-        "hour": 5.25,
-        "temp": 20,
-        "feels": 22,
-        "humidity": 87,
+        "iso": "2026-12-09T07:00",
+        "time": "7:00 AM",
+        "hour": 7.0,
+        "temp": 19,
+        "feels": 21,
+        "humidity": 88,
         "label": "Clear sky",
-        "icon": "🌙"
+        "icon": "☀️"
       },
       "high": 32,
       "low": 19,
@@ -457,8 +477,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 24,
           "rain": 0
         },
@@ -475,8 +495,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 27,
           "rain": 0
         },
@@ -490,9 +510,29 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2026-12-09T07:00",
+          "time": "7:00 AM",
+          "temp": 19,
+          "feels": 21,
+          "humidity": 88,
+          "label": "Clear sky",
+          "icon": "☀️"
+        }
+      }
     },
-    "wxlog_office": {},
+    "wxlog_office": {
+      "Morning": {
+        "iso": "2026-12-09T07:00",
+        "time": "7:00 AM",
+        "temp": 19,
+        "feels": 21,
+        "humidity": 88,
+        "label": "Clear sky",
+        "icon": "☀️"
+      }
+    },
     "gold": {
       "rows": {
         "GoodReturns": {
@@ -615,17 +655,17 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-09T05:15",
-          "time": "5:15 AM",
-          "hour": 5.25,
+          "iso": "2026-12-09T07:00",
+          "time": "7:00 AM",
+          "hour": 7.0,
           "temp": 20,
-          "feels": 23,
+          "feels": 22,
           "humidity": 83,
           "label": "Clear sky",
-          "icon": "🌙"
+          "icon": "☀️"
         },
-        "high": 31,
-        "low": 20,
+        "high": 30,
+        "low": 19,
         "rain": 0,
         "uv": 6.15,
         "periods": [
@@ -633,8 +673,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 24,
             "rain": 0
           },
@@ -651,8 +691,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 26,
             "rain": 0
           },
@@ -666,7 +706,17 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2026-12-09T07:00",
+            "time": "7:00 AM",
+            "temp": 20,
+            "feels": 22,
+            "humidity": 83,
+            "label": "Clear sky",
+            "icon": "☀️"
+          }
+        }
       },
       {
         "key": "office",
@@ -675,14 +725,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-09T05:15",
-          "time": "5:15 AM",
-          "hour": 5.25,
-          "temp": 20,
-          "feels": 22,
-          "humidity": 87,
+          "iso": "2026-12-09T07:00",
+          "time": "7:00 AM",
+          "hour": 7.0,
+          "temp": 19,
+          "feels": 21,
+          "humidity": 88,
           "label": "Clear sky",
-          "icon": "🌙"
+          "icon": "☀️"
         },
         "high": 32,
         "low": 19,
@@ -693,8 +743,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 24,
             "rain": 0
           },
@@ -711,8 +761,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 27,
             "rain": 0
           },
@@ -726,7 +776,17 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2026-12-09T07:00",
+            "time": "7:00 AM",
+            "temp": 19,
+            "feels": 21,
+            "humidity": 88,
+            "label": "Clear sky",
+            "icon": "☀️"
+          }
+        }
       }
     ]
   }
