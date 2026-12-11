@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 11 December 2026",
   "date_key": "2026-12-11",
-  "fetched_ist": "11 Dec 2026, 01:23 PM IST",
+  "fetched_ist": "11 Dec 2026, 05:20 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 11, 2026",
       "text": "Your thoughts may have a dreamy quality today, Taurus. You will find that things are less stable than they have been for the past few days. Don't get discouraged by pessimistic people. Offer your own creative solutions. You have a great deal of wisdom to share with others whether you realize it or not. Don't sell yourself short. Have confidence in your thoughts and ideas."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": true,
       "source_date": "December 11, 2026",
       "text": "Devotion to your goals is met with divine support, darling Taurus, as the Capricorn Moon activates the sector of your chart that governs luck. Keep negotiations under wraps for now, and wait until all the details are settled before sharing big news."
@@ -107,7 +107,7 @@
         },
         {
           "text": "There is a restlessness within you today that you may try to push away. You must realize that this stir of aggravating energy within you is actually helping you to be more proactive with regard to your work and career life. Embrace this energy.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -155,7 +155,7 @@
         },
         {
           "text": "You can't hold a grudge for too long - it's too involved in seeking out the higher truth of the matter. Likewise, you won't be caught on some trendy diet for too long - you're too interested in working towards a balanced lifestyle that involves healthy practices that nobody's last name belongs on. You know the routine: lots of water, seasonal local produce, low on carbohydrates, low on protein, lots of rest. Moderation in all things, including moderation!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -226,9 +226,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12720,
-        "k22": 11660,
-        "change22": -365,
+        "k24": 12851,
+        "k22": 11780,
+        "change22": -245,
         "date": "11 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -244,8 +244,8 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11463,
-        "k24": 12515,
+        "k22": 11655,
+        "k24": 12724,
         "change22": null,
         "date": "11 December 2026",
         "url": "https://ibjarates.com/"
@@ -299,8 +299,8 @@
       },
       {
         "date": "Dec 11, 2026",
-        "k22": 11660,
-        "k24": 12720
+        "k22": 11780,
+        "k24": 12851
       }
     ]
   },
@@ -336,17 +336,17 @@
     "hc_general": {
       "text": "Your thoughts may have a dreamy quality today, Taurus. You will find that things are less stable than they have been for the past few days. Don't get discouraged by pessimistic people. Offer your own creative solutions. You have a great deal of wisdom to share with others whether you realize it or not. Don't sell yourself short. Have confidence in your thoughts and ideas.",
       "date": "Dec 11, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "There is a restlessness within you today that you may try to push away. You must realize that this stir of aggravating energy within you is actually helping you to be more proactive with regard to your work and career life. Embrace this energy.",
       "date": "Dec 11, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You can't hold a grudge for too long - it's too involved in seeking out the higher truth of the matter. Likewise, you won't be caught on some trendy diet for too long - you're too interested in working towards a balanced lifestyle that involves healthy practices that nobody's last name belongs on. You know the routine: lots of water, seasonal local produce, low on carbohydrates, low on protein, lots of rest. Moderation in all things, including moderation!",
       "date": "Dec 11, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Make sure you're up to date with debt payments. Struggle could result if something remains hidden.",
@@ -354,7 +354,7 @@
     },
     "ac": {
       "text": "Devotion to your goals is met with divine support, darling Taurus, as the Capricorn Moon activates the sector of your chart that governs luck. Meanwhile, Mercury and Saturn align, encouraging you to seal deals or invest in partnerships that will bring you closer to success. Keep negotiations under wraps for now, and wait until all the details are settled before sharing big news. Let the heart guide you while Venus and Mars form a soft aspect tonight, especially where romance is concerned. Acknowledge your desires as chemistry builds, and don't hesitate to take risks you might normally avoid.",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": [
         {
           "title": "Bonus",
@@ -408,12 +408,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2026-12-11T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 30,
-        "feels": 31,
-        "humidity": 34,
+        "iso": "2026-12-11T17:15",
+        "time": "5:15 PM",
+        "hour": 17.25,
+        "temp": 28,
+        "feels": 28,
+        "humidity": 40,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -477,6 +477,15 @@
           "humidity": 34,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-11T17:15",
+          "time": "5:15 PM",
+          "temp": 28,
+          "feels": 28,
+          "humidity": 40,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -498,6 +507,15 @@
         "humidity": 34,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-11T17:15",
+        "time": "5:15 PM",
+        "temp": 28,
+        "feels": 28,
+        "humidity": 40,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "wx_office": {
@@ -507,12 +525,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2026-12-11T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 31,
-        "feels": 32,
-        "humidity": 29,
+        "iso": "2026-12-11T17:15",
+        "time": "5:15 PM",
+        "hour": 17.25,
+        "temp": 29,
+        "feels": 28,
+        "humidity": 35,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -576,6 +594,15 @@
           "humidity": 29,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-11T17:15",
+          "time": "5:15 PM",
+          "temp": 29,
+          "feels": 28,
+          "humidity": 35,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -597,6 +624,15 @@
         "humidity": 29,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-11T17:15",
+        "time": "5:15 PM",
+        "temp": 29,
+        "feels": 28,
+        "humidity": 35,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "gold": {
@@ -604,9 +640,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12720,
-          "k22": 11660,
-          "change22": -365,
+          "k24": 12851,
+          "k22": 11780,
+          "change22": -245,
           "date": "11 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -622,8 +658,8 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11463,
-          "k24": 12515,
+          "k22": 11655,
+          "k24": 12724,
           "change22": null,
           "date": "11 December 2026",
           "url": "https://ibjarates.com/"
@@ -677,8 +713,8 @@
         },
         {
           "date": "Dec 11, 2026",
-          "k22": 11660,
-          "k24": 12720
+          "k22": 11780,
+          "k24": 12851
         }
       ]
     }
@@ -721,12 +757,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2026-12-11T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 30,
-          "feels": 31,
-          "humidity": 34,
+          "iso": "2026-12-11T17:15",
+          "time": "5:15 PM",
+          "hour": 17.25,
+          "temp": 28,
+          "feels": 28,
+          "humidity": 40,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -790,6 +826,15 @@
             "humidity": 34,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-11T17:15",
+            "time": "5:15 PM",
+            "temp": 28,
+            "feels": 28,
+            "humidity": 40,
+            "label": "Clear sky",
+            "icon": "☀️"
           }
         }
       },
@@ -800,12 +845,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2026-12-11T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 31,
-          "feels": 32,
-          "humidity": 29,
+          "iso": "2026-12-11T17:15",
+          "time": "5:15 PM",
+          "hour": 17.25,
+          "temp": 29,
+          "feels": 28,
+          "humidity": 35,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -867,6 +912,15 @@
             "temp": 31,
             "feels": 32,
             "humidity": 29,
+            "label": "Clear sky",
+            "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-11T17:15",
+            "time": "5:15 PM",
+            "temp": 29,
+            "feels": 28,
+            "humidity": 35,
             "label": "Clear sky",
             "icon": "☀️"
           }
