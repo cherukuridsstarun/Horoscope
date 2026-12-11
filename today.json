@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 11 December 2026",
   "date_key": "2026-12-11",
-  "fetched_ist": "11 Dec 2026, 08:44 PM IST",
+  "fetched_ist": "11 Dec 2026, 10:45 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -408,12 +408,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2026-12-11T20:30",
-        "time": "8:30 PM",
-        "hour": 20.5,
-        "temp": 24,
-        "feels": 25,
-        "humidity": 52,
+        "iso": "2026-12-11T22:45",
+        "time": "10:45 PM",
+        "hour": 22.75,
+        "temp": 23,
+        "feels": 23,
+        "humidity": 56,
         "label": "Clear sky",
         "icon": "🌙"
       },
@@ -486,6 +486,15 @@
           "humidity": 52,
           "label": "Clear sky",
           "icon": "🌙"
+        },
+        "Night": {
+          "iso": "2026-12-11T22:45",
+          "time": "10:45 PM",
+          "temp": 23,
+          "feels": 23,
+          "humidity": 56,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -516,6 +525,15 @@
         "humidity": 52,
         "label": "Clear sky",
         "icon": "🌙"
+      },
+      "Night": {
+        "iso": "2026-12-11T22:45",
+        "time": "10:45 PM",
+        "temp": 23,
+        "feels": 23,
+        "humidity": 56,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "wx_office": {
@@ -525,12 +543,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2026-12-11T20:30",
-        "time": "8:30 PM",
-        "hour": 20.5,
-        "temp": 25,
-        "feels": 25,
-        "humidity": 48,
+        "iso": "2026-12-11T22:45",
+        "time": "10:45 PM",
+        "hour": 22.75,
+        "temp": 23,
+        "feels": 23,
+        "humidity": 53,
         "label": "Clear sky",
         "icon": "🌙"
       },
@@ -603,6 +621,15 @@
           "humidity": 48,
           "label": "Clear sky",
           "icon": "🌙"
+        },
+        "Night": {
+          "iso": "2026-12-11T22:45",
+          "time": "10:45 PM",
+          "temp": 23,
+          "feels": 23,
+          "humidity": 53,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -631,6 +658,15 @@
         "temp": 25,
         "feels": 25,
         "humidity": 48,
+        "label": "Clear sky",
+        "icon": "🌙"
+      },
+      "Night": {
+        "iso": "2026-12-11T22:45",
+        "time": "10:45 PM",
+        "temp": 23,
+        "feels": 23,
+        "humidity": 53,
         "label": "Clear sky",
         "icon": "🌙"
       }
@@ -757,12 +793,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2026-12-11T20:30",
-          "time": "8:30 PM",
-          "hour": 20.5,
-          "temp": 24,
-          "feels": 25,
-          "humidity": 52,
+          "iso": "2026-12-11T22:45",
+          "time": "10:45 PM",
+          "hour": 22.75,
+          "temp": 23,
+          "feels": 23,
+          "humidity": 56,
           "label": "Clear sky",
           "icon": "🌙"
         },
@@ -835,6 +871,15 @@
             "humidity": 52,
             "label": "Clear sky",
             "icon": "🌙"
+          },
+          "Night": {
+            "iso": "2026-12-11T22:45",
+            "time": "10:45 PM",
+            "temp": 23,
+            "feels": 23,
+            "humidity": 56,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       },
@@ -845,12 +890,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2026-12-11T20:30",
-          "time": "8:30 PM",
-          "hour": 20.5,
-          "temp": 25,
-          "feels": 25,
-          "humidity": 48,
+          "iso": "2026-12-11T22:45",
+          "time": "10:45 PM",
+          "hour": 22.75,
+          "temp": 23,
+          "feels": 23,
+          "humidity": 53,
           "label": "Clear sky",
           "icon": "🌙"
         },
@@ -921,6 +966,15 @@
             "temp": 25,
             "feels": 25,
             "humidity": 48,
+            "label": "Clear sky",
+            "icon": "🌙"
+          },
+          "Night": {
+            "iso": "2026-12-11T22:45",
+            "time": "10:45 PM",
+            "temp": 23,
+            "feels": 23,
+            "humidity": 53,
             "label": "Clear sky",
             "icon": "🌙"
           }
