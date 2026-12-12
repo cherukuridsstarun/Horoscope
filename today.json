@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 12 December 2026",
   "date_key": "2026-12-12",
-  "fetched_ist": "12 Dec 2026, 01:28 PM IST",
+  "fetched_ist": "12 Dec 2026, 05:30 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 12, 2026",
       "text": "Stand up and take action, Taurus. Forces may be pulling on you from all angles, and your challenge will be to maintain a healthy balance among all of them. You have a chance to accomplish a great deal by directing your energies outward instead of inward. Other people may be punchy. Counteract this by being patient. Your contribution to the group will be appreciated."
@@ -82,7 +82,7 @@
         },
         {
           "text": "There is a battle of old versus new today. Perhaps a new employee has entered the workplace and is shaking up the environment with his or her radical ideas. At first you may find it hard to adapt. Your challenge today is to be more flexible.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -126,7 +126,7 @@
         },
         {
           "text": "You tend to experience everything on an emotional level. Today, be receptive to the celestial atmosphere by reflecting upon how your emotions influence your health. This knowledge will help direct you in terms of diet and exercise. And it is really not that difficult. If you make the daily intake of fresh produce a goal, go to bed well before midnight, and exercise regularly you will not only secure your good looks but also feel more emotionally balanced.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -293,17 +293,17 @@
     "hc_general": {
       "text": "Stand up and take action, Taurus. Forces may be pulling on you from all angles, and your challenge will be to maintain a healthy balance among all of them. You have a chance to accomplish a great deal by directing your energies outward instead of inward. Other people may be punchy. Counteract this by being patient. Your contribution to the group will be appreciated.",
       "date": "Dec 12, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "There is a battle of old versus new today. Perhaps a new employee has entered the workplace and is shaking up the environment with his or her radical ideas. At first you may find it hard to adapt. Your challenge today is to be more flexible.",
       "date": "Dec 12, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You tend to experience everything on an emotional level. Today, be receptive to the celestial atmosphere by reflecting upon how your emotions influence your health. This knowledge will help direct you in terms of diet and exercise. And it is really not that difficult. If you make the daily intake of fresh produce a goal, go to bed well before midnight, and exercise regularly you will not only secure your good looks but also feel more emotionally balanced.",
       "date": "Dec 12, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Make sure you're up to date with debt payments. Struggle could result if something remains hidden.",
@@ -359,12 +359,12 @@
       "label": "Mostly clear",
       "icon": "🌤️",
       "now": {
-        "iso": "2026-12-12T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 30,
-        "feels": 31,
-        "humidity": 31,
+        "iso": "2026-12-12T17:30",
+        "time": "5:30 PM",
+        "hour": 17.5,
+        "temp": 28,
+        "feels": 27,
+        "humidity": 37,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -428,6 +428,15 @@
           "humidity": 31,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-12T17:30",
+          "time": "5:30 PM",
+          "temp": 28,
+          "feels": 27,
+          "humidity": 37,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -449,6 +458,15 @@
         "humidity": 31,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-12T17:30",
+        "time": "5:30 PM",
+        "temp": 28,
+        "feels": 27,
+        "humidity": 37,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "wx_office": {
@@ -458,12 +476,12 @@
       "label": "Partly cloudy",
       "icon": "⛅",
       "now": {
-        "iso": "2026-12-12T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 31,
-        "feels": 32,
-        "humidity": 28,
+        "iso": "2026-12-12T17:30",
+        "time": "5:30 PM",
+        "hour": 17.5,
+        "temp": 29,
+        "feels": 28,
+        "humidity": 33,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -527,6 +545,15 @@
           "humidity": 28,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-12T17:30",
+          "time": "5:30 PM",
+          "temp": 29,
+          "feels": 28,
+          "humidity": 33,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -546,6 +573,15 @@
         "temp": 31,
         "feels": 32,
         "humidity": 28,
+        "label": "Clear sky",
+        "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-12T17:30",
+        "time": "5:30 PM",
+        "temp": 29,
+        "feels": 28,
+        "humidity": 33,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -672,12 +708,12 @@
         "label": "Mostly clear",
         "icon": "🌤️",
         "now": {
-          "iso": "2026-12-12T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 30,
-          "feels": 31,
-          "humidity": 31,
+          "iso": "2026-12-12T17:30",
+          "time": "5:30 PM",
+          "hour": 17.5,
+          "temp": 28,
+          "feels": 27,
+          "humidity": 37,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -741,6 +777,15 @@
             "humidity": 31,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-12T17:30",
+            "time": "5:30 PM",
+            "temp": 28,
+            "feels": 27,
+            "humidity": 37,
+            "label": "Clear sky",
+            "icon": "☀️"
           }
         }
       },
@@ -751,12 +796,12 @@
         "label": "Partly cloudy",
         "icon": "⛅",
         "now": {
-          "iso": "2026-12-12T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 31,
-          "feels": 32,
-          "humidity": 28,
+          "iso": "2026-12-12T17:30",
+          "time": "5:30 PM",
+          "hour": 17.5,
+          "temp": 29,
+          "feels": 28,
+          "humidity": 33,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -818,6 +863,15 @@
             "temp": 31,
             "feels": 32,
             "humidity": 28,
+            "label": "Clear sky",
+            "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-12T17:30",
+            "time": "5:30 PM",
+            "temp": 29,
+            "feels": 28,
+            "humidity": 33,
             "label": "Clear sky",
             "icon": "☀️"
           }
