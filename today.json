@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Sunday, 13 December 2026",
   "date_key": "2026-12-13",
-  "fetched_ist": "13 Dec 2026, 04:34 AM IST",
+  "fetched_ist": "13 Dec 2026, 10:36 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": false,
       "source_date": null,
       "text": null
@@ -198,7 +198,7 @@
         "label": "Hyderabad jewellers",
         "k24": 12938,
         "k22": 11860,
-        "change22": 80,
+        "change22": 0,
         "date": "13 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -222,11 +222,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "Dec 03, 2026",
-        "k22": 11910,
-        "k24": 12993
-      },
       {
         "date": "Dec 04, 2026",
         "k22": 11655,
@@ -269,6 +264,11 @@
       },
       {
         "date": "Dec 12, 2026",
+        "k22": 11860,
+        "k24": 12938
+      },
+      {
+        "date": "Dec 13, 2026",
         "k22": 11860,
         "k24": 12938
       }
@@ -324,7 +324,7 @@
     },
     "ac": {
       "text": null,
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": []
     },
     "astrosage": {
@@ -369,20 +369,20 @@
       "key": "home",
       "name": "Home",
       "area": "",
-      "label": "Clear sky",
-      "icon": "☀️",
+      "label": "Partly cloudy",
+      "icon": "⛅",
       "now": {
-        "iso": "2026-12-13T04:30",
-        "time": "4:30 AM",
-        "hour": 4.5,
-        "temp": 20,
-        "feels": 23,
-        "humidity": 86,
+        "iso": "2026-12-13T10:30",
+        "time": "10:30 AM",
+        "hour": 10.5,
+        "temp": 27,
+        "feels": 29,
+        "humidity": 51,
         "label": "Clear sky",
-        "icon": "🌙"
+        "icon": "☀️"
       },
       "high": 32,
-      "low": 20,
+      "low": 19,
       "rain": 0,
       "uv": 6.45,
       "periods": [
@@ -417,33 +417,53 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "🌙",
-          "label": "Mostly clear",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 22,
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2026-12-13T10:30",
+          "time": "10:30 AM",
+          "temp": 27,
+          "feels": 29,
+          "humidity": 51,
+          "label": "Clear sky",
+          "icon": "☀️"
+        }
+      }
     },
-    "wxlog_home": {},
+    "wxlog_home": {
+      "Morning": {
+        "iso": "2026-12-13T10:30",
+        "time": "10:30 AM",
+        "temp": 27,
+        "feels": 29,
+        "humidity": 51,
+        "label": "Clear sky",
+        "icon": "☀️"
+      }
+    },
     "wx_office": {
       "key": "office",
       "name": "Office",
       "area": "",
-      "label": "Mostly clear",
-      "icon": "🌤️",
+      "label": "Partly cloudy",
+      "icon": "⛅",
       "now": {
-        "iso": "2026-12-13T04:30",
-        "time": "4:30 AM",
-        "hour": 4.5,
-        "temp": 20,
-        "feels": 22,
-        "humidity": 91,
+        "iso": "2026-12-13T10:30",
+        "time": "10:30 AM",
+        "hour": 10.5,
+        "temp": 28,
+        "feels": 29,
+        "humidity": 42,
         "label": "Clear sky",
-        "icon": "🌙"
+        "icon": "☀️"
       },
       "high": 32,
-      "low": 19,
+      "low": 18,
       "rain": 0,
       "uv": 6.45,
       "periods": [
@@ -478,15 +498,35 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "🌙",
-          "label": "Mostly clear",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 22,
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2026-12-13T10:30",
+          "time": "10:30 AM",
+          "temp": 28,
+          "feels": 29,
+          "humidity": 42,
+          "label": "Clear sky",
+          "icon": "☀️"
+        }
+      }
     },
-    "wxlog_office": {},
+    "wxlog_office": {
+      "Morning": {
+        "iso": "2026-12-13T10:30",
+        "time": "10:30 AM",
+        "temp": 28,
+        "feels": 29,
+        "humidity": 42,
+        "label": "Clear sky",
+        "icon": "☀️"
+      }
+    },
     "gold": {
       "rows": {
         "GoodReturns": {
@@ -494,7 +534,7 @@
           "label": "Hyderabad jewellers",
           "k24": 12938,
           "k22": 11860,
-          "change22": 80,
+          "change22": 0,
           "date": "13 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -518,11 +558,6 @@
         }
       },
       "trend": [
-        {
-          "date": "Dec 03, 2026",
-          "k22": 11910,
-          "k24": 12993
-        },
         {
           "date": "Dec 04, 2026",
           "k22": 11655,
@@ -567,6 +602,11 @@
           "date": "Dec 12, 2026",
           "k22": 11860,
           "k24": 12938
+        },
+        {
+          "date": "Dec 13, 2026",
+          "k22": 11860,
+          "k24": 12938
         }
       ]
     }
@@ -606,20 +646,20 @@
         "key": "home",
         "name": "Home",
         "area": "",
-        "label": "Clear sky",
-        "icon": "☀️",
+        "label": "Partly cloudy",
+        "icon": "⛅",
         "now": {
-          "iso": "2026-12-13T04:30",
-          "time": "4:30 AM",
-          "hour": 4.5,
-          "temp": 20,
-          "feels": 23,
-          "humidity": 86,
+          "iso": "2026-12-13T10:30",
+          "time": "10:30 AM",
+          "hour": 10.5,
+          "temp": 27,
+          "feels": 29,
+          "humidity": 51,
           "label": "Clear sky",
-          "icon": "🌙"
+          "icon": "☀️"
         },
         "high": 32,
-        "low": 20,
+        "low": 19,
         "rain": 0,
         "uv": 6.45,
         "periods": [
@@ -654,32 +694,42 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "🌙",
-            "label": "Mostly clear",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 22,
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2026-12-13T10:30",
+            "time": "10:30 AM",
+            "temp": 27,
+            "feels": 29,
+            "humidity": 51,
+            "label": "Clear sky",
+            "icon": "☀️"
+          }
+        }
       },
       {
         "key": "office",
         "name": "Office",
         "area": "",
-        "label": "Mostly clear",
-        "icon": "🌤️",
+        "label": "Partly cloudy",
+        "icon": "⛅",
         "now": {
-          "iso": "2026-12-13T04:30",
-          "time": "4:30 AM",
-          "hour": 4.5,
-          "temp": 20,
-          "feels": 22,
-          "humidity": 91,
+          "iso": "2026-12-13T10:30",
+          "time": "10:30 AM",
+          "hour": 10.5,
+          "temp": 28,
+          "feels": 29,
+          "humidity": 42,
           "label": "Clear sky",
-          "icon": "🌙"
+          "icon": "☀️"
         },
         "high": 32,
-        "low": 19,
+        "low": 18,
         "rain": 0,
         "uv": 6.45,
         "periods": [
@@ -714,13 +764,23 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "🌙",
-            "label": "Mostly clear",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 22,
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2026-12-13T10:30",
+            "time": "10:30 AM",
+            "temp": 28,
+            "feels": 29,
+            "humidity": 42,
+            "label": "Clear sky",
+            "icon": "☀️"
+          }
+        }
       }
     ]
   }
