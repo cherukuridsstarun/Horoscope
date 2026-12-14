@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Monday, 14 December 2026",
   "date_key": "2026-12-14",
-  "fetched_ist": "14 Dec 2026, 07:46 PM IST",
+  "fetched_ist": "14 Dec 2026, 09:58 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -371,14 +371,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-14T19:45",
-        "time": "7:45 PM",
-        "hour": 19.75,
-        "temp": 26,
-        "feels": 27,
-        "humidity": 53,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "iso": "2026-12-14T21:45",
+        "time": "9:45 PM",
+        "hour": 21.75,
+        "temp": 24,
+        "feels": 26,
+        "humidity": 60,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 32,
       "low": 19,
@@ -449,6 +449,15 @@
           "humidity": 53,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Night": {
+          "iso": "2026-12-14T21:45",
+          "time": "9:45 PM",
+          "temp": 24,
+          "feels": 26,
+          "humidity": 60,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -479,6 +488,15 @@
         "humidity": 53,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Night": {
+        "iso": "2026-12-14T21:45",
+        "time": "9:45 PM",
+        "temp": 24,
+        "feels": 26,
+        "humidity": 60,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -488,14 +506,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-14T19:45",
-        "time": "7:45 PM",
-        "hour": 19.75,
-        "temp": 27,
+        "iso": "2026-12-14T21:45",
+        "time": "9:45 PM",
+        "hour": 21.75,
+        "temp": 25,
         "feels": 26,
-        "humidity": 41,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "humidity": 59,
+        "label": "Mostly clear",
+        "icon": "🌙"
       },
       "high": 31,
       "low": 19,
@@ -566,6 +584,15 @@
           "humidity": 41,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Night": {
+          "iso": "2026-12-14T21:45",
+          "time": "9:45 PM",
+          "temp": 25,
+          "feels": 26,
+          "humidity": 59,
+          "label": "Mostly clear",
+          "icon": "🌙"
         }
       }
     },
@@ -596,6 +623,15 @@
         "humidity": 41,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Night": {
+        "iso": "2026-12-14T21:45",
+        "time": "9:45 PM",
+        "temp": 25,
+        "feels": 26,
+        "humidity": 59,
+        "label": "Mostly clear",
+        "icon": "🌙"
       }
     },
     "gold": {
@@ -720,14 +756,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-14T19:45",
-          "time": "7:45 PM",
-          "hour": 19.75,
-          "temp": 26,
-          "feels": 27,
-          "humidity": 53,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "iso": "2026-12-14T21:45",
+          "time": "9:45 PM",
+          "hour": 21.75,
+          "temp": 24,
+          "feels": 26,
+          "humidity": 60,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 32,
         "low": 19,
@@ -798,6 +834,15 @@
             "humidity": 53,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Night": {
+            "iso": "2026-12-14T21:45",
+            "time": "9:45 PM",
+            "temp": 24,
+            "feels": 26,
+            "humidity": 60,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -808,14 +853,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-14T19:45",
-          "time": "7:45 PM",
-          "hour": 19.75,
-          "temp": 27,
+          "iso": "2026-12-14T21:45",
+          "time": "9:45 PM",
+          "hour": 21.75,
+          "temp": 25,
           "feels": 26,
-          "humidity": 41,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "humidity": 59,
+          "label": "Mostly clear",
+          "icon": "🌙"
         },
         "high": 31,
         "low": 19,
@@ -886,6 +931,15 @@
             "humidity": 41,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Night": {
+            "iso": "2026-12-14T21:45",
+            "time": "9:45 PM",
+            "temp": 25,
+            "feels": 26,
+            "humidity": 59,
+            "label": "Mostly clear",
+            "icon": "🌙"
           }
         }
       }
