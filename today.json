@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Monday, 14 December 2026",
   "date_key": "2026-12-14",
-  "fetched_ist": "14 Dec 2026, 11:30 AM IST",
+  "fetched_ist": "14 Dec 2026, 03:49 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 14, 2026",
       "text": "You might find it hard to connect with anyone on a deep and meaningful level today, Taurus, so just free yourself and have a good time. Take a more refined and disciplined approach to your projects. You will find that you can be productive after sundown. Later you should consider snuggling up close to someone you trust and care about deeply."
@@ -83,7 +83,7 @@
         },
         {
           "text": "You may catch yourself daydreaming instead of working today, but this is fine. The truth is that you are likely to find more answers in your daydreams than you will find in reality. Don't be afraid to stare into the clouds for the solutions you seek.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -118,7 +118,7 @@
           "src": "GaneshaSpeaks"
         },
         {
-          "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Struggle could result if something remains hidden.",
+          "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
         }
@@ -134,7 +134,7 @@
         },
         {
           "text": "You can feel betrayed when there is confusion between friends. It's important to develop ways of dealing with this confusion so that you can attain clarity before engaging in the kind of drama that betrayal can cause. Before you approach anyone about confusion, you need to be clear yourself. An exercise regimen is a great way to bring clarity into your life. There is a set schedule to abide by and a sense of accomplishment to enjoy after each workout.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -213,10 +213,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11655,
-        "k24": 12724,
+        "k22": 11558,
+        "k24": 12618,
         "change22": null,
-        "date": "11 December 2026",
+        "date": "14 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -305,20 +305,20 @@
     "hc_general": {
       "text": "You might find it hard to connect with anyone on a deep and meaningful level today, Taurus, so just free yourself and have a good time. Take a more refined and disciplined approach to your projects. You will find that you can be productive after sundown. Later you should consider snuggling up close to someone you trust and care about deeply.",
       "date": "Dec 14, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "You may catch yourself daydreaming instead of working today, but this is fine. The truth is that you are likely to find more answers in your daydreams than you will find in reality. Don't be afraid to stare into the clouds for the solutions you seek.",
       "date": "Dec 14, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You can feel betrayed when there is confusion between friends. It's important to develop ways of dealing with this confusion so that you can attain clarity before engaging in the kind of drama that betrayal can cause. Before you approach anyone about confusion, you need to be clear yourself. An exercise regimen is a great way to bring clarity into your life. There is a set schedule to abide by and a sense of accomplishment to enjoy after each workout.",
       "date": "Dec 14, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
-      "text": "This week you're entering the social whirl in a big way. You're coming out of your shell a bit and becoming more confident in the way you communicate your ideas. This is great for drawing meaningful people into your life and positive for furthering your dreams. Make sure you're up to date with debt payments. Struggle could result if something remains hidden.",
+      "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
       "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2"
     },
     "ac": {
@@ -371,12 +371,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-14T11:30",
-        "time": "11:30 AM",
-        "hour": 11.5,
-        "temp": 30,
+        "iso": "2026-12-14T15:45",
+        "time": "3:45 PM",
+        "hour": 15.75,
+        "temp": 31,
         "feels": 31,
-        "humidity": 34,
+        "humidity": 29,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -407,8 +407,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 27,
           "rain": 0
         },
@@ -416,8 +416,8 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "🌙",
-          "label": "Mostly clear",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 22,
           "rain": 0
         }
@@ -429,6 +429,15 @@
           "temp": 30,
           "feels": 31,
           "humidity": 34,
+          "label": "Cloudy",
+          "icon": "☁️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-14T15:45",
+          "time": "3:45 PM",
+          "temp": 31,
+          "feels": 31,
+          "humidity": 29,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -443,6 +452,15 @@
         "humidity": 34,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-14T15:45",
+        "time": "3:45 PM",
+        "temp": 31,
+        "feels": 31,
+        "humidity": 29,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -452,12 +470,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-14T11:30",
-        "time": "11:30 AM",
-        "hour": 11.5,
-        "temp": 30,
+        "iso": "2026-12-14T15:45",
+        "time": "3:45 PM",
+        "hour": 15.75,
+        "temp": 31,
         "feels": 30,
-        "humidity": 33,
+        "humidity": 30,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -488,17 +506,17 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
-          "temp": 28,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 27,
           "rain": 0
         },
         {
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 23,
           "rain": 0
         }
@@ -512,6 +530,15 @@
           "humidity": 33,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-14T15:45",
+          "time": "3:45 PM",
+          "temp": 31,
+          "feels": 30,
+          "humidity": 30,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -522,6 +549,15 @@
         "temp": 30,
         "feels": 30,
         "humidity": 33,
+        "label": "Cloudy",
+        "icon": "☁️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-14T15:45",
+        "time": "3:45 PM",
+        "temp": 31,
+        "feels": 30,
+        "humidity": 30,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -549,10 +585,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11655,
-          "k24": 12724,
+          "k22": 11558,
+          "k24": 12618,
           "change22": null,
-          "date": "11 December 2026",
+          "date": "14 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -648,12 +684,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-14T11:30",
-          "time": "11:30 AM",
-          "hour": 11.5,
-          "temp": 30,
+          "iso": "2026-12-14T15:45",
+          "time": "3:45 PM",
+          "hour": 15.75,
+          "temp": 31,
           "feels": 31,
-          "humidity": 34,
+          "humidity": 29,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -684,8 +720,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 27,
             "rain": 0
           },
@@ -693,8 +729,8 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "🌙",
-            "label": "Mostly clear",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 22,
             "rain": 0
           }
@@ -708,6 +744,15 @@
             "humidity": 34,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-14T15:45",
+            "time": "3:45 PM",
+            "temp": 31,
+            "feels": 31,
+            "humidity": 29,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -718,12 +763,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-14T11:30",
-          "time": "11:30 AM",
-          "hour": 11.5,
-          "temp": 30,
+          "iso": "2026-12-14T15:45",
+          "time": "3:45 PM",
+          "hour": 15.75,
+          "temp": 31,
           "feels": 30,
-          "humidity": 33,
+          "humidity": 30,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -754,17 +799,17 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 28,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 27,
             "rain": 0
           },
           {
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 23,
             "rain": 0
           }
@@ -776,6 +821,15 @@
             "temp": 30,
             "feels": 30,
             "humidity": 33,
+            "label": "Cloudy",
+            "icon": "☁️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-14T15:45",
+            "time": "3:45 PM",
+            "temp": 31,
+            "feels": 30,
+            "humidity": 30,
             "label": "Cloudy",
             "icon": "☁️"
           }
