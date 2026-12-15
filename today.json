@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 15 December 2026",
   "date_key": "2026-12-15",
-  "fetched_ist": "15 Dec 2026, 09:04 AM IST",
+  "fetched_ist": "15 Dec 2026, 04:10 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 15, 2026",
       "text": "Go ahead and act confidently, Taurus. You will probably find that you're more stable and grounded in general, leaving you free to explore and take more risks than you normally would. Your intuition may be strong, so don't hesitate to rely on it. Make sure your actions are clear and decisive. You have a great deal of power, so use it wisely."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": false,
       "source_date": null,
       "text": null
@@ -103,7 +103,7 @@
         },
         {
           "text": "Someone will to try to talk you into a new scheme today. Your first reaction will be to rebel against it and insist that an older approach is best. Be careful of jumping too hastily to this conclusion. Consider something new and you will be rewarded.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -151,7 +151,7 @@
         },
         {
           "text": "You are doing a great job taking care of others, but the question is: how are you? The emotional pull drawing you to take care of others makes you neglect your own self-care. This cannot be good for your own balance. Start today with a hot bath with a few drops of Eucalyptus oil. Eucalyptus awakens our inner drive to succeed and draw from our own resources to reach our goals. This is an essential oil you can find at an online or regular health food store, and you certainly should have some!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -203,9 +203,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12845,
-        "k22": 11774,
-        "change22": -1,
+        "k24": 12791,
+        "k22": 11725,
+        "change22": -50,
         "date": "15 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -221,10 +221,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11521,
-        "k24": 12578,
+        "k22": 11538,
+        "k24": 12596,
         "change22": null,
-        "date": "14 December 2026",
+        "date": "15 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -276,8 +276,8 @@
       },
       {
         "date": "Dec 15, 2026",
-        "k22": 11774,
-        "k24": 12845
+        "k22": 11725,
+        "k24": 12791
       }
     ]
   },
@@ -313,17 +313,17 @@
     "hc_general": {
       "text": "Go ahead and act confidently, Taurus. You will probably find that you're more stable and grounded in general, leaving you free to explore and take more risks than you normally would. Your intuition may be strong, so don't hesitate to rely on it. Make sure your actions are clear and decisive. You have a great deal of power, so use it wisely.",
       "date": "Dec 15, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Someone will to try to talk you into a new scheme today. Your first reaction will be to rebel against it and insist that an older approach is best. Be careful of jumping too hastily to this conclusion. Consider something new and you will be rewarded.",
       "date": "Dec 15, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You are doing a great job taking care of others, but the question is: how are you? The emotional pull drawing you to take care of others makes you neglect your own self-care. This cannot be good for your own balance. Start today with a hot bath with a few drops of Eucalyptus oil. Eucalyptus awakens our inner drive to succeed and draw from our own resources to reach our goals. This is an essential oil you can find at an online or regular health food store, and you certainly should have some!",
       "date": "Dec 15, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
@@ -331,7 +331,7 @@
     },
     "ac": {
       "text": null,
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": []
     },
     "astrosage": {
@@ -376,96 +376,15 @@
       "key": "home",
       "name": "Home",
       "area": "",
-      "label": "Cloudy",
-      "icon": "☁️",
-      "now": {
-        "iso": "2026-12-15T09:00",
-        "time": "9:00 AM",
-        "hour": 9.0,
-        "temp": 23,
-        "feels": 24,
-        "humidity": 70,
-        "label": "Partly cloudy",
-        "icon": "⛅"
-      },
-      "high": 29,
-      "low": 19,
-      "rain": 0,
-      "uv": 6.35,
-      "periods": [
-        {
-          "name": "Morning",
-          "from": 6,
-          "to": 12,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 23,
-          "rain": 0
-        },
-        {
-          "name": "Afternoon",
-          "from": 12,
-          "to": 17,
-          "icon": "🌤️",
-          "label": "Mostly clear",
-          "temp": 28,
-          "rain": 0
-        },
-        {
-          "name": "Evening",
-          "from": 17,
-          "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 26,
-          "rain": 0
-        },
-        {
-          "name": "Night",
-          "from": 21,
-          "to": 30,
-          "icon": "🌙",
-          "label": "Mostly clear",
-          "temp": 21,
-          "rain": 0
-        }
-      ],
-      "log": {
-        "Morning": {
-          "iso": "2026-12-15T09:00",
-          "time": "9:00 AM",
-          "temp": 23,
-          "feels": 24,
-          "humidity": 70,
-          "label": "Partly cloudy",
-          "icon": "⛅"
-        }
-      }
-    },
-    "wxlog_home": {
-      "Morning": {
-        "iso": "2026-12-15T09:00",
-        "time": "9:00 AM",
-        "temp": 23,
-        "feels": 24,
-        "humidity": 70,
-        "label": "Partly cloudy",
-        "icon": "⛅"
-      }
-    },
-    "wx_office": {
-      "key": "office",
-      "name": "Office",
-      "area": "",
       "label": "Partly cloudy",
       "icon": "⛅",
       "now": {
-        "iso": "2026-12-15T09:00",
-        "time": "9:00 AM",
-        "hour": 9.0,
-        "temp": 23,
-        "feels": 24,
-        "humidity": 69,
+        "iso": "2026-12-15T16:00",
+        "time": "4:00 PM",
+        "hour": 16.0,
+        "temp": 29,
+        "feels": 29,
+        "humidity": 40,
         "label": "Mostly clear",
         "icon": "🌤️"
       },
@@ -496,8 +415,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 26,
           "rain": 0
         },
@@ -505,8 +424,107 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "⛅",
+          "icon": "🌙",
+          "label": "Clear sky",
+          "temp": 22,
+          "rain": 0
+        }
+      ],
+      "log": {
+        "Morning": {
+          "iso": "2026-12-15T09:00",
+          "time": "9:00 AM",
+          "temp": 23,
+          "feels": 24,
+          "humidity": 70,
           "label": "Partly cloudy",
+          "icon": "⛅"
+        },
+        "Afternoon": {
+          "iso": "2026-12-15T16:00",
+          "time": "4:00 PM",
+          "temp": 29,
+          "feels": 29,
+          "humidity": 40,
+          "label": "Mostly clear",
+          "icon": "🌤️"
+        }
+      }
+    },
+    "wxlog_home": {
+      "Morning": {
+        "iso": "2026-12-15T09:00",
+        "time": "9:00 AM",
+        "temp": 23,
+        "feels": 24,
+        "humidity": 70,
+        "label": "Partly cloudy",
+        "icon": "⛅"
+      },
+      "Afternoon": {
+        "iso": "2026-12-15T16:00",
+        "time": "4:00 PM",
+        "temp": 29,
+        "feels": 29,
+        "humidity": 40,
+        "label": "Mostly clear",
+        "icon": "🌤️"
+      }
+    },
+    "wx_office": {
+      "key": "office",
+      "name": "Office",
+      "area": "",
+      "label": "Partly cloudy",
+      "icon": "⛅",
+      "now": {
+        "iso": "2026-12-15T16:00",
+        "time": "4:00 PM",
+        "hour": 16.0,
+        "temp": 30,
+        "feels": 30,
+        "humidity": 38,
+        "label": "Mostly clear",
+        "icon": "🌤️"
+      },
+      "high": 30,
+      "low": 20,
+      "rain": 0,
+      "uv": 6.3,
+      "periods": [
+        {
+          "name": "Morning",
+          "from": 6,
+          "to": 12,
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 23,
+          "rain": 0
+        },
+        {
+          "name": "Afternoon",
+          "from": 12,
+          "to": 17,
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 30,
+          "rain": 0
+        },
+        {
+          "name": "Evening",
+          "from": 17,
+          "to": 21,
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 27,
+          "rain": 0
+        },
+        {
+          "name": "Night",
+          "from": 21,
+          "to": 30,
+          "icon": "🌙",
+          "label": "Mostly clear",
           "temp": 22,
           "rain": 0
         }
@@ -518,6 +536,15 @@
           "temp": 23,
           "feels": 24,
           "humidity": 69,
+          "label": "Mostly clear",
+          "icon": "🌤️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-15T16:00",
+          "time": "4:00 PM",
+          "temp": 30,
+          "feels": 30,
+          "humidity": 38,
           "label": "Mostly clear",
           "icon": "🌤️"
         }
@@ -532,6 +559,15 @@
         "humidity": 69,
         "label": "Mostly clear",
         "icon": "🌤️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-15T16:00",
+        "time": "4:00 PM",
+        "temp": 30,
+        "feels": 30,
+        "humidity": 38,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "gold": {
@@ -539,9 +575,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12845,
-          "k22": 11774,
-          "change22": -1,
+          "k24": 12791,
+          "k22": 11725,
+          "change22": -50,
           "date": "15 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -557,10 +593,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11521,
-          "k24": 12578,
+          "k22": 11538,
+          "k24": 12596,
           "change22": null,
-          "date": "14 December 2026",
+          "date": "15 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -612,8 +648,8 @@
         },
         {
           "date": "Dec 15, 2026",
-          "k22": 11774,
-          "k24": 12845
+          "k22": 11725,
+          "k24": 12791
         }
       ]
     }
@@ -653,85 +689,15 @@
         "key": "home",
         "name": "Home",
         "area": "",
-        "label": "Cloudy",
-        "icon": "☁️",
-        "now": {
-          "iso": "2026-12-15T09:00",
-          "time": "9:00 AM",
-          "hour": 9.0,
-          "temp": 23,
-          "feels": 24,
-          "humidity": 70,
-          "label": "Partly cloudy",
-          "icon": "⛅"
-        },
-        "high": 29,
-        "low": 19,
-        "rain": 0,
-        "uv": 6.35,
-        "periods": [
-          {
-            "name": "Morning",
-            "from": 6,
-            "to": 12,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 23,
-            "rain": 0
-          },
-          {
-            "name": "Afternoon",
-            "from": 12,
-            "to": 17,
-            "icon": "🌤️",
-            "label": "Mostly clear",
-            "temp": 28,
-            "rain": 0
-          },
-          {
-            "name": "Evening",
-            "from": 17,
-            "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 26,
-            "rain": 0
-          },
-          {
-            "name": "Night",
-            "from": 21,
-            "to": 30,
-            "icon": "🌙",
-            "label": "Mostly clear",
-            "temp": 21,
-            "rain": 0
-          }
-        ],
-        "log": {
-          "Morning": {
-            "iso": "2026-12-15T09:00",
-            "time": "9:00 AM",
-            "temp": 23,
-            "feels": 24,
-            "humidity": 70,
-            "label": "Partly cloudy",
-            "icon": "⛅"
-          }
-        }
-      },
-      {
-        "key": "office",
-        "name": "Office",
-        "area": "",
         "label": "Partly cloudy",
         "icon": "⛅",
         "now": {
-          "iso": "2026-12-15T09:00",
-          "time": "9:00 AM",
-          "hour": 9.0,
-          "temp": 23,
-          "feels": 24,
-          "humidity": 69,
+          "iso": "2026-12-15T16:00",
+          "time": "4:00 PM",
+          "hour": 16.0,
+          "temp": 29,
+          "feels": 29,
+          "humidity": 40,
           "label": "Mostly clear",
           "icon": "🌤️"
         },
@@ -762,8 +728,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 26,
             "rain": 0
           },
@@ -771,8 +737,87 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "⛅",
+            "icon": "🌙",
+            "label": "Clear sky",
+            "temp": 22,
+            "rain": 0
+          }
+        ],
+        "log": {
+          "Morning": {
+            "iso": "2026-12-15T09:00",
+            "time": "9:00 AM",
+            "temp": 23,
+            "feels": 24,
+            "humidity": 70,
             "label": "Partly cloudy",
+            "icon": "⛅"
+          },
+          "Afternoon": {
+            "iso": "2026-12-15T16:00",
+            "time": "4:00 PM",
+            "temp": 29,
+            "feels": 29,
+            "humidity": 40,
+            "label": "Mostly clear",
+            "icon": "🌤️"
+          }
+        }
+      },
+      {
+        "key": "office",
+        "name": "Office",
+        "area": "",
+        "label": "Partly cloudy",
+        "icon": "⛅",
+        "now": {
+          "iso": "2026-12-15T16:00",
+          "time": "4:00 PM",
+          "hour": 16.0,
+          "temp": 30,
+          "feels": 30,
+          "humidity": 38,
+          "label": "Mostly clear",
+          "icon": "🌤️"
+        },
+        "high": 30,
+        "low": 20,
+        "rain": 0,
+        "uv": 6.3,
+        "periods": [
+          {
+            "name": "Morning",
+            "from": 6,
+            "to": 12,
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 23,
+            "rain": 0
+          },
+          {
+            "name": "Afternoon",
+            "from": 12,
+            "to": 17,
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 30,
+            "rain": 0
+          },
+          {
+            "name": "Evening",
+            "from": 17,
+            "to": 21,
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 27,
+            "rain": 0
+          },
+          {
+            "name": "Night",
+            "from": 21,
+            "to": 30,
+            "icon": "🌙",
+            "label": "Mostly clear",
             "temp": 22,
             "rain": 0
           }
@@ -784,6 +829,15 @@
             "temp": 23,
             "feels": 24,
             "humidity": 69,
+            "label": "Mostly clear",
+            "icon": "🌤️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-15T16:00",
+            "time": "4:00 PM",
+            "temp": 30,
+            "feels": 30,
+            "humidity": 38,
             "label": "Mostly clear",
             "icon": "🌤️"
           }
