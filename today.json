@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 15 December 2026",
   "date_key": "2026-12-15",
-  "fetched_ist": "15 Dec 2026, 04:10 PM IST",
+  "fetched_ist": "15 Dec 2026, 05:54 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -221,8 +221,8 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11538,
-        "k24": 12596,
+        "k22": 11513,
+        "k24": 12569,
         "change22": null,
         "date": "15 December 2026",
         "url": "https://ibjarates.com/"
@@ -379,14 +379,14 @@
       "label": "Partly cloudy",
       "icon": "⛅",
       "now": {
-        "iso": "2026-12-15T16:00",
-        "time": "4:00 PM",
-        "hour": 16.0,
-        "temp": 29,
-        "feels": 29,
-        "humidity": 40,
+        "iso": "2026-12-15T17:45",
+        "time": "5:45 PM",
+        "hour": 17.75,
+        "temp": 27,
+        "feels": 27,
+        "humidity": 45,
         "label": "Mostly clear",
-        "icon": "🌤️"
+        "icon": "🌙"
       },
       "high": 30,
       "low": 20,
@@ -448,6 +448,15 @@
           "humidity": 40,
           "label": "Mostly clear",
           "icon": "🌤️"
+        },
+        "Evening": {
+          "iso": "2026-12-15T17:45",
+          "time": "5:45 PM",
+          "temp": 27,
+          "feels": 27,
+          "humidity": 45,
+          "label": "Mostly clear",
+          "icon": "🌙"
         }
       }
     },
@@ -469,6 +478,15 @@
         "humidity": 40,
         "label": "Mostly clear",
         "icon": "🌤️"
+      },
+      "Evening": {
+        "iso": "2026-12-15T17:45",
+        "time": "5:45 PM",
+        "temp": 27,
+        "feels": 27,
+        "humidity": 45,
+        "label": "Mostly clear",
+        "icon": "🌙"
       }
     },
     "wx_office": {
@@ -478,14 +496,14 @@
       "label": "Partly cloudy",
       "icon": "⛅",
       "now": {
-        "iso": "2026-12-15T16:00",
-        "time": "4:00 PM",
-        "hour": 16.0,
-        "temp": 30,
-        "feels": 30,
-        "humidity": 38,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-15T17:45",
+        "time": "5:45 PM",
+        "hour": 17.75,
+        "temp": 28,
+        "feels": 28,
+        "humidity": 43,
+        "label": "Clear sky",
+        "icon": "🌙"
       },
       "high": 30,
       "low": 20,
@@ -547,6 +565,15 @@
           "humidity": 38,
           "label": "Mostly clear",
           "icon": "🌤️"
+        },
+        "Evening": {
+          "iso": "2026-12-15T17:45",
+          "time": "5:45 PM",
+          "temp": 28,
+          "feels": 28,
+          "humidity": 43,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -568,6 +595,15 @@
         "humidity": 38,
         "label": "Mostly clear",
         "icon": "🌤️"
+      },
+      "Evening": {
+        "iso": "2026-12-15T17:45",
+        "time": "5:45 PM",
+        "temp": 28,
+        "feels": 28,
+        "humidity": 43,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "gold": {
@@ -593,8 +629,8 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11538,
-          "k24": 12596,
+          "k22": 11513,
+          "k24": 12569,
           "change22": null,
           "date": "15 December 2026",
           "url": "https://ibjarates.com/"
@@ -692,14 +728,14 @@
         "label": "Partly cloudy",
         "icon": "⛅",
         "now": {
-          "iso": "2026-12-15T16:00",
-          "time": "4:00 PM",
-          "hour": 16.0,
-          "temp": 29,
-          "feels": 29,
-          "humidity": 40,
+          "iso": "2026-12-15T17:45",
+          "time": "5:45 PM",
+          "hour": 17.75,
+          "temp": 27,
+          "feels": 27,
+          "humidity": 45,
           "label": "Mostly clear",
-          "icon": "🌤️"
+          "icon": "🌙"
         },
         "high": 30,
         "low": 20,
@@ -761,6 +797,15 @@
             "humidity": 40,
             "label": "Mostly clear",
             "icon": "🌤️"
+          },
+          "Evening": {
+            "iso": "2026-12-15T17:45",
+            "time": "5:45 PM",
+            "temp": 27,
+            "feels": 27,
+            "humidity": 45,
+            "label": "Mostly clear",
+            "icon": "🌙"
           }
         }
       },
@@ -771,14 +816,14 @@
         "label": "Partly cloudy",
         "icon": "⛅",
         "now": {
-          "iso": "2026-12-15T16:00",
-          "time": "4:00 PM",
-          "hour": 16.0,
-          "temp": 30,
-          "feels": 30,
-          "humidity": 38,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-15T17:45",
+          "time": "5:45 PM",
+          "hour": 17.75,
+          "temp": 28,
+          "feels": 28,
+          "humidity": 43,
+          "label": "Clear sky",
+          "icon": "🌙"
         },
         "high": 30,
         "low": 20,
@@ -840,6 +885,15 @@
             "humidity": 38,
             "label": "Mostly clear",
             "icon": "🌤️"
+          },
+          "Evening": {
+            "iso": "2026-12-15T17:45",
+            "time": "5:45 PM",
+            "temp": 28,
+            "feels": 28,
+            "humidity": 43,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       }
