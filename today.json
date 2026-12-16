@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Wednesday, 16 December 2026",
   "date_key": "2026-12-16",
-  "fetched_ist": "16 Dec 2026, 01:06 PM IST",
+  "fetched_ist": "16 Dec 2026, 03:29 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 16, 2026",
       "text": "Other people may be demanding of you, Taurus, so do what you can to please them. Don't go overboard in thinking you need to be someone you're not, and certainly don't do anything that makes you feel uncomfortable. There are likely to be some imbalances that need minor adjustments."
@@ -87,7 +87,7 @@
         },
         {
           "text": "Strong-willed people may stand in your way today. Do your best to avoid them altogether. Their thinking is not along the same lines as yours. Communication with these types of people is only going to complicate matters instead of clarifying them.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -139,7 +139,7 @@
         },
         {
           "text": "Focus and concentration is something that you tend to admire in others, being easily distracted yourself. Since when has your nature limited you? This month is a wonderful opportunity to choose something to focus on and go after it. Try to focus on your body, choosing one healthy habit to maintain for an entire month. Increasing your intake of water is one suggestion - you will definitely see results!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -301,17 +301,17 @@
     "hc_general": {
       "text": "Other people may be demanding of you, Taurus, so do what you can to please them. Don't go overboard in thinking you need to be someone you're not, and certainly don't do anything that makes you feel uncomfortable. Be generous with your affection, but make sure you receive emotional support in return. There are likely to be some imbalances that need minor adjustments.",
       "date": "Dec 16, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Strong-willed people may stand in your way today. Do your best to avoid them altogether. Their thinking is not along the same lines as yours. Communication with these types of people is only going to complicate matters instead of clarifying them.",
       "date": "Dec 16, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Focus and concentration is something that you tend to admire in others, being easily distracted yourself. Since when has your nature limited you? This month is a wonderful opportunity to choose something to focus on and go after it. Try to focus on your body, choosing one healthy habit to maintain for an entire month. Increasing your intake of water is one suggestion - you will definitely see results!",
       "date": "Dec 16, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
@@ -367,14 +367,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-16T13:00",
-        "time": "1:00 PM",
-        "hour": 13.0,
-        "temp": 28,
-        "feels": 30,
-        "humidity": 42,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-12-16T15:15",
+        "time": "3:15 PM",
+        "hour": 15.25,
+        "temp": 29,
+        "feels": 29,
+        "humidity": 38,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       },
       "high": 29,
       "low": 19,
@@ -429,13 +429,13 @@
           "icon": "☁️"
         },
         "Afternoon": {
-          "iso": "2026-12-16T13:00",
-          "time": "1:00 PM",
-          "temp": 28,
-          "feels": 30,
-          "humidity": 42,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-12-16T15:15",
+          "time": "3:15 PM",
+          "temp": 29,
+          "feels": 29,
+          "humidity": 38,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         }
       }
     },
@@ -450,13 +450,13 @@
         "icon": "☁️"
       },
       "Afternoon": {
-        "iso": "2026-12-16T13:00",
-        "time": "1:00 PM",
-        "temp": 28,
-        "feels": 30,
-        "humidity": 42,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-12-16T15:15",
+        "time": "3:15 PM",
+        "temp": 29,
+        "feels": 29,
+        "humidity": 38,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "wx_office": {
@@ -466,14 +466,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-16T13:00",
-        "time": "1:00 PM",
-        "hour": 13.0,
-        "temp": 28,
-        "feels": 30,
-        "humidity": 41,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-12-16T15:15",
+        "time": "3:15 PM",
+        "hour": 15.25,
+        "temp": 29,
+        "feels": 29,
+        "humidity": 37,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       },
       "high": 29,
       "low": 19,
@@ -528,13 +528,13 @@
           "icon": "⛅"
         },
         "Afternoon": {
-          "iso": "2026-12-16T13:00",
-          "time": "1:00 PM",
-          "temp": 28,
-          "feels": 30,
-          "humidity": 41,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-12-16T15:15",
+          "time": "3:15 PM",
+          "temp": 29,
+          "feels": 29,
+          "humidity": 37,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         }
       }
     },
@@ -549,13 +549,13 @@
         "icon": "⛅"
       },
       "Afternoon": {
-        "iso": "2026-12-16T13:00",
-        "time": "1:00 PM",
-        "temp": 28,
-        "feels": 30,
-        "humidity": 41,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-12-16T15:15",
+        "time": "3:15 PM",
+        "temp": 29,
+        "feels": 29,
+        "humidity": 37,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "gold": {
@@ -680,14 +680,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-16T13:00",
-          "time": "1:00 PM",
-          "hour": 13.0,
-          "temp": 28,
-          "feels": 30,
-          "humidity": 42,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-12-16T15:15",
+          "time": "3:15 PM",
+          "hour": 15.25,
+          "temp": 29,
+          "feels": 29,
+          "humidity": 38,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         },
         "high": 29,
         "low": 19,
@@ -742,13 +742,13 @@
             "icon": "☁️"
           },
           "Afternoon": {
-            "iso": "2026-12-16T13:00",
-            "time": "1:00 PM",
-            "temp": 28,
-            "feels": 30,
-            "humidity": 42,
-            "label": "Partly cloudy",
-            "icon": "⛅"
+            "iso": "2026-12-16T15:15",
+            "time": "3:15 PM",
+            "temp": 29,
+            "feels": 29,
+            "humidity": 38,
+            "label": "Mostly clear",
+            "icon": "🌤️"
           }
         }
       },
@@ -759,14 +759,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-16T13:00",
-          "time": "1:00 PM",
-          "hour": 13.0,
-          "temp": 28,
-          "feels": 30,
-          "humidity": 41,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-12-16T15:15",
+          "time": "3:15 PM",
+          "hour": 15.25,
+          "temp": 29,
+          "feels": 29,
+          "humidity": 37,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         },
         "high": 29,
         "low": 19,
@@ -821,13 +821,13 @@
             "icon": "⛅"
           },
           "Afternoon": {
-            "iso": "2026-12-16T13:00",
-            "time": "1:00 PM",
-            "temp": 28,
-            "feels": 30,
-            "humidity": 41,
-            "label": "Partly cloudy",
-            "icon": "⛅"
+            "iso": "2026-12-16T15:15",
+            "time": "3:15 PM",
+            "temp": 29,
+            "feels": 29,
+            "humidity": 37,
+            "label": "Mostly clear",
+            "icon": "🌤️"
           }
         }
       }
