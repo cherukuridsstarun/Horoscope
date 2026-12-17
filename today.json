@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Thursday, 17 December 2026",
   "date_key": "2026-12-17",
-  "fetched_ist": "17 Dec 2026, 07:48 PM IST",
+  "fetched_ist": "17 Dec 2026, 11:45 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -368,12 +368,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-17T19:45",
-        "time": "7:45 PM",
-        "hour": 19.75,
-        "temp": 25,
-        "feels": 27,
-        "humidity": 60,
+        "iso": "2026-12-17T23:45",
+        "time": "11:45 PM",
+        "hour": 23.75,
+        "temp": 23,
+        "feels": 24,
+        "humidity": 69,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -446,6 +446,15 @@
           "humidity": 60,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Night": {
+          "iso": "2026-12-17T23:45",
+          "time": "11:45 PM",
+          "temp": 23,
+          "feels": 24,
+          "humidity": 69,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -476,6 +485,15 @@
         "humidity": 60,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Night": {
+        "iso": "2026-12-17T23:45",
+        "time": "11:45 PM",
+        "temp": 23,
+        "feels": 24,
+        "humidity": 69,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -485,12 +503,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-17T19:45",
-        "time": "7:45 PM",
-        "hour": 19.75,
-        "temp": 26,
-        "feels": 26,
-        "humidity": 43,
+        "iso": "2026-12-17T23:45",
+        "time": "11:45 PM",
+        "hour": 23.75,
+        "temp": 23,
+        "feels": 24,
+        "humidity": 69,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -563,6 +581,15 @@
           "humidity": 43,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Night": {
+          "iso": "2026-12-17T23:45",
+          "time": "11:45 PM",
+          "temp": 23,
+          "feels": 24,
+          "humidity": 69,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -591,6 +618,15 @@
         "temp": 26,
         "feels": 26,
         "humidity": 43,
+        "label": "Cloudy",
+        "icon": "☁️"
+      },
+      "Night": {
+        "iso": "2026-12-17T23:45",
+        "time": "11:45 PM",
+        "temp": 23,
+        "feels": 24,
+        "humidity": 69,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -717,12 +753,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-17T19:45",
-          "time": "7:45 PM",
-          "hour": 19.75,
-          "temp": 25,
-          "feels": 27,
-          "humidity": 60,
+          "iso": "2026-12-17T23:45",
+          "time": "11:45 PM",
+          "hour": 23.75,
+          "temp": 23,
+          "feels": 24,
+          "humidity": 69,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -795,6 +831,15 @@
             "humidity": 60,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Night": {
+            "iso": "2026-12-17T23:45",
+            "time": "11:45 PM",
+            "temp": 23,
+            "feels": 24,
+            "humidity": 69,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -805,12 +850,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-17T19:45",
-          "time": "7:45 PM",
-          "hour": 19.75,
-          "temp": 26,
-          "feels": 26,
-          "humidity": 43,
+          "iso": "2026-12-17T23:45",
+          "time": "11:45 PM",
+          "hour": 23.75,
+          "temp": 23,
+          "feels": 24,
+          "humidity": 69,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -881,6 +926,15 @@
             "temp": 26,
             "feels": 26,
             "humidity": 43,
+            "label": "Cloudy",
+            "icon": "☁️"
+          },
+          "Night": {
+            "iso": "2026-12-17T23:45",
+            "time": "11:45 PM",
+            "temp": 23,
+            "feels": 24,
+            "humidity": 69,
             "label": "Cloudy",
             "icon": "☁️"
           }
