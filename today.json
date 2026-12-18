@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 18 December 2026",
   "date_key": "2026-12-18",
-  "fetched_ist": "18 Dec 2026, 07:19 PM IST",
+  "fetched_ist": "18 Dec 2026, 11:30 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -376,14 +376,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-18T19:15",
-        "time": "7:15 PM",
-        "hour": 19.25,
-        "temp": 26,
-        "feels": 27,
-        "humidity": 52,
-        "label": "Mostly clear",
-        "icon": "🌙"
+        "iso": "2026-12-18T23:30",
+        "time": "11:30 PM",
+        "hour": 23.5,
+        "temp": 23,
+        "feels": 25,
+        "humidity": 68,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 31,
       "low": 20,
@@ -454,6 +454,15 @@
           "humidity": 52,
           "label": "Mostly clear",
           "icon": "🌙"
+        },
+        "Night": {
+          "iso": "2026-12-18T23:30",
+          "time": "11:30 PM",
+          "temp": 23,
+          "feels": 25,
+          "humidity": 68,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -484,6 +493,15 @@
         "humidity": 52,
         "label": "Mostly clear",
         "icon": "🌙"
+      },
+      "Night": {
+        "iso": "2026-12-18T23:30",
+        "time": "11:30 PM",
+        "temp": 23,
+        "feels": 25,
+        "humidity": 68,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -493,14 +511,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-18T19:15",
-        "time": "7:15 PM",
-        "hour": 19.25,
-        "temp": 26,
-        "feels": 26,
-        "humidity": 42,
-        "label": "Mostly clear",
-        "icon": "🌙"
+        "iso": "2026-12-18T23:30",
+        "time": "11:30 PM",
+        "hour": 23.5,
+        "temp": 23,
+        "feels": 25,
+        "humidity": 65,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 30,
       "low": 19,
@@ -571,6 +589,15 @@
           "humidity": 42,
           "label": "Mostly clear",
           "icon": "🌙"
+        },
+        "Night": {
+          "iso": "2026-12-18T23:30",
+          "time": "11:30 PM",
+          "temp": 23,
+          "feels": 25,
+          "humidity": 65,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -601,6 +628,15 @@
         "humidity": 42,
         "label": "Mostly clear",
         "icon": "🌙"
+      },
+      "Night": {
+        "iso": "2026-12-18T23:30",
+        "time": "11:30 PM",
+        "temp": 23,
+        "feels": 25,
+        "humidity": 65,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "gold": {
@@ -725,14 +761,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-18T19:15",
-          "time": "7:15 PM",
-          "hour": 19.25,
-          "temp": 26,
-          "feels": 27,
-          "humidity": 52,
-          "label": "Mostly clear",
-          "icon": "🌙"
+          "iso": "2026-12-18T23:30",
+          "time": "11:30 PM",
+          "hour": 23.5,
+          "temp": 23,
+          "feels": 25,
+          "humidity": 68,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 31,
         "low": 20,
@@ -803,6 +839,15 @@
             "humidity": 52,
             "label": "Mostly clear",
             "icon": "🌙"
+          },
+          "Night": {
+            "iso": "2026-12-18T23:30",
+            "time": "11:30 PM",
+            "temp": 23,
+            "feels": 25,
+            "humidity": 68,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -813,14 +858,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-18T19:15",
-          "time": "7:15 PM",
-          "hour": 19.25,
-          "temp": 26,
-          "feels": 26,
-          "humidity": 42,
-          "label": "Mostly clear",
-          "icon": "🌙"
+          "iso": "2026-12-18T23:30",
+          "time": "11:30 PM",
+          "hour": 23.5,
+          "temp": 23,
+          "feels": 25,
+          "humidity": 65,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 30,
         "low": 19,
@@ -891,6 +936,15 @@
             "humidity": 42,
             "label": "Mostly clear",
             "icon": "🌙"
+          },
+          "Night": {
+            "iso": "2026-12-18T23:30",
+            "time": "11:30 PM",
+            "temp": 23,
+            "feels": 25,
+            "humidity": 65,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       }
