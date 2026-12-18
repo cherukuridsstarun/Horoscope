@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 18 December 2026",
   "date_key": "2026-12-18",
-  "fetched_ist": "18 Dec 2026, 07:20 AM IST",
+  "fetched_ist": "18 Dec 2026, 10:59 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": false,
       "source_date": null,
       "text": null
@@ -200,9 +200,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12763,
-        "k22": 11699,
-        "change22": -1,
+        "k24": 12737,
+        "k22": 11675,
+        "change22": -25,
         "date": "18 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -273,8 +273,8 @@
       },
       {
         "date": "Dec 18, 2026",
-        "k22": 11699,
-        "k24": 12763
+        "k22": 11675,
+        "k24": 12737
       }
     ]
   },
@@ -328,7 +328,7 @@
     },
     "ac": {
       "text": null,
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": []
     },
     "astrosage": {
@@ -376,14 +376,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-18T07:15",
-        "time": "7:15 AM",
-        "hour": 7.25,
-        "temp": 21,
-        "feels": 23,
-        "humidity": 75,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-18T10:45",
+        "time": "10:45 AM",
+        "hour": 10.75,
+        "temp": 28,
+        "feels": 30,
+        "humidity": 45,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 32,
       "low": 21,
@@ -429,25 +429,25 @@
       ],
       "log": {
         "Morning": {
-          "iso": "2026-12-18T07:15",
-          "time": "7:15 AM",
-          "temp": 21,
-          "feels": 23,
-          "humidity": 75,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-18T10:45",
+          "time": "10:45 AM",
+          "temp": 28,
+          "feels": 30,
+          "humidity": 45,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
     "wxlog_home": {
       "Morning": {
-        "iso": "2026-12-18T07:15",
-        "time": "7:15 AM",
-        "temp": 21,
-        "feels": 23,
-        "humidity": 75,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-18T10:45",
+        "time": "10:45 AM",
+        "temp": 28,
+        "feels": 30,
+        "humidity": 45,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -457,14 +457,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-18T07:15",
-        "time": "7:15 AM",
-        "hour": 7.25,
-        "temp": 20,
-        "feels": 22,
-        "humidity": 82,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-18T10:45",
+        "time": "10:45 AM",
+        "hour": 10.75,
+        "temp": 28,
+        "feels": 30,
+        "humidity": 45,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 30,
       "low": 20,
@@ -510,25 +510,25 @@
       ],
       "log": {
         "Morning": {
-          "iso": "2026-12-18T07:15",
-          "time": "7:15 AM",
-          "temp": 20,
-          "feels": 22,
-          "humidity": 82,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-18T10:45",
+          "time": "10:45 AM",
+          "temp": 28,
+          "feels": 30,
+          "humidity": 45,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
     "wxlog_office": {
       "Morning": {
-        "iso": "2026-12-18T07:15",
-        "time": "7:15 AM",
-        "temp": 20,
-        "feels": 22,
-        "humidity": 82,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-18T10:45",
+        "time": "10:45 AM",
+        "temp": 28,
+        "feels": 30,
+        "humidity": 45,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "gold": {
@@ -536,9 +536,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12763,
-          "k22": 11699,
-          "change22": -1,
+          "k24": 12737,
+          "k22": 11675,
+          "change22": -25,
           "date": "18 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -609,8 +609,8 @@
         },
         {
           "date": "Dec 18, 2026",
-          "k22": 11699,
-          "k24": 12763
+          "k22": 11675,
+          "k24": 12737
         }
       ]
     }
@@ -653,14 +653,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-18T07:15",
-          "time": "7:15 AM",
-          "hour": 7.25,
-          "temp": 21,
-          "feels": 23,
-          "humidity": 75,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-18T10:45",
+          "time": "10:45 AM",
+          "hour": 10.75,
+          "temp": 28,
+          "feels": 30,
+          "humidity": 45,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 32,
         "low": 21,
@@ -706,13 +706,13 @@
         ],
         "log": {
           "Morning": {
-            "iso": "2026-12-18T07:15",
-            "time": "7:15 AM",
-            "temp": 21,
-            "feels": 23,
-            "humidity": 75,
-            "label": "Mostly clear",
-            "icon": "🌤️"
+            "iso": "2026-12-18T10:45",
+            "time": "10:45 AM",
+            "temp": 28,
+            "feels": 30,
+            "humidity": 45,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -723,14 +723,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-18T07:15",
-          "time": "7:15 AM",
-          "hour": 7.25,
-          "temp": 20,
-          "feels": 22,
-          "humidity": 82,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-18T10:45",
+          "time": "10:45 AM",
+          "hour": 10.75,
+          "temp": 28,
+          "feels": 30,
+          "humidity": 45,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 30,
         "low": 20,
@@ -776,13 +776,13 @@
         ],
         "log": {
           "Morning": {
-            "iso": "2026-12-18T07:15",
-            "time": "7:15 AM",
-            "temp": 20,
-            "feels": 22,
-            "humidity": 82,
-            "label": "Mostly clear",
-            "icon": "🌤️"
+            "iso": "2026-12-18T10:45",
+            "time": "10:45 AM",
+            "temp": 28,
+            "feels": 30,
+            "humidity": 45,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       }
