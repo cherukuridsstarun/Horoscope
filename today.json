@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 18 December 2026",
   "date_key": "2026-12-18",
-  "fetched_ist": "18 Dec 2026, 12:55 PM IST",
+  "fetched_ist": "18 Dec 2026, 07:19 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 18, 2026",
       "text": "You will be busy today, Taurus. Nevertheless, you still may end the day with your desk piled high with projects - not because you're unproductive, but rather because you're popular and your work is valued. You may be wishing you weren't quite so valuable! Don't get stressed about all you have to do. No one expects you to get it all done immediately. Get some rest. Tomorrow is another day."
@@ -79,7 +79,7 @@
         },
         {
           "text": "Someone has a rather over-inflated idea of themselves and unfortunately, this is blocking the way for new ideas to come through. You are caught in a difficult position since you can't move forward until this issue is resolved.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -143,7 +143,7 @@
         },
         {
           "text": "If you find yourself waking up on the wrong side of the bed more days than not, it's probably got something to do with an unconscious desire that has gone unmet for too long. One way to bring the unconscious more into our conscious, daily lives is to keep a dream journal. It only takes a few minutes each morning. Before you get dressed, before you have breakfast spend a few minutes sketching out what happened in your dream.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -218,8 +218,8 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11506,
-        "k24": 12562,
+        "k22": 11448,
+        "k24": 12497,
         "change22": null,
         "date": "18 December 2026",
         "url": "https://ibjarates.com/"
@@ -310,17 +310,17 @@
     "hc_general": {
       "text": "You will be busy today, Taurus. Nevertheless, you still may end the day with your desk piled high with projects - not because you're unproductive, but rather because you're popular and your work is valued. You may be wishing you weren't quite so valuable! Don't get stressed about all you have to do. No one expects you to get it all done immediately. Get some rest. Tomorrow is another day.",
       "date": "Dec 18, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Someone has a rather over-inflated idea of themselves and unfortunately, this is blocking the way for new ideas to come through. You are caught in a difficult position since you can't move forward until this issue is resolved.",
       "date": "Dec 18, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "If you find yourself waking up on the wrong side of the bed more days than not, it's probably got something to do with an unconscious desire that has gone unmet for too long. One way to bring the unconscious more into our conscious, daily lives is to keep a dream journal. It only takes a few minutes each morning. Before you get dressed, before you have breakfast spend a few minutes sketching out what happened in your dream.",
       "date": "Dec 18, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
@@ -376,14 +376,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-18T12:45",
-        "time": "12:45 PM",
-        "hour": 12.75,
-        "temp": 30,
-        "feels": 32,
-        "humidity": 36,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "iso": "2026-12-18T19:15",
+        "time": "7:15 PM",
+        "hour": 19.25,
+        "temp": 26,
+        "feels": 27,
+        "humidity": 52,
+        "label": "Mostly clear",
+        "icon": "🌙"
       },
       "high": 31,
       "low": 20,
@@ -394,8 +394,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 24,
           "rain": 0
         },
@@ -405,7 +405,7 @@
           "to": 17,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 31,
+          "temp": 30,
           "rain": 0
         },
         {
@@ -414,7 +414,7 @@
           "to": 21,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 27,
+          "temp": 26,
           "rain": 0
         },
         {
@@ -445,6 +445,15 @@
           "humidity": 36,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Evening": {
+          "iso": "2026-12-18T19:15",
+          "time": "7:15 PM",
+          "temp": 26,
+          "feels": 27,
+          "humidity": 52,
+          "label": "Mostly clear",
+          "icon": "🌙"
         }
       }
     },
@@ -466,6 +475,15 @@
         "humidity": 36,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Evening": {
+        "iso": "2026-12-18T19:15",
+        "time": "7:15 PM",
+        "temp": 26,
+        "feels": 27,
+        "humidity": 52,
+        "label": "Mostly clear",
+        "icon": "🌙"
       }
     },
     "wx_office": {
@@ -475,14 +493,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-18T12:45",
-        "time": "12:45 PM",
-        "hour": 12.75,
-        "temp": 30,
-        "feels": 31,
-        "humidity": 39,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2026-12-18T19:15",
+        "time": "7:15 PM",
+        "hour": 19.25,
+        "temp": 26,
+        "feels": 26,
+        "humidity": 42,
+        "label": "Mostly clear",
+        "icon": "🌙"
       },
       "high": 30,
       "low": 19,
@@ -493,8 +511,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 24,
           "rain": 0
         },
@@ -544,6 +562,15 @@
           "humidity": 39,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Evening": {
+          "iso": "2026-12-18T19:15",
+          "time": "7:15 PM",
+          "temp": 26,
+          "feels": 26,
+          "humidity": 42,
+          "label": "Mostly clear",
+          "icon": "🌙"
         }
       }
     },
@@ -565,6 +592,15 @@
         "humidity": 39,
         "label": "Partly cloudy",
         "icon": "⛅"
+      },
+      "Evening": {
+        "iso": "2026-12-18T19:15",
+        "time": "7:15 PM",
+        "temp": 26,
+        "feels": 26,
+        "humidity": 42,
+        "label": "Mostly clear",
+        "icon": "🌙"
       }
     },
     "gold": {
@@ -590,8 +626,8 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11506,
-          "k24": 12562,
+          "k22": 11448,
+          "k24": 12497,
           "change22": null,
           "date": "18 December 2026",
           "url": "https://ibjarates.com/"
@@ -689,14 +725,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-18T12:45",
-          "time": "12:45 PM",
-          "hour": 12.75,
-          "temp": 30,
-          "feels": 32,
-          "humidity": 36,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "iso": "2026-12-18T19:15",
+          "time": "7:15 PM",
+          "hour": 19.25,
+          "temp": 26,
+          "feels": 27,
+          "humidity": 52,
+          "label": "Mostly clear",
+          "icon": "🌙"
         },
         "high": 31,
         "low": 20,
@@ -707,8 +743,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 24,
             "rain": 0
           },
@@ -718,7 +754,7 @@
             "to": 17,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 31,
+            "temp": 30,
             "rain": 0
           },
           {
@@ -727,7 +763,7 @@
             "to": 21,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 27,
+            "temp": 26,
             "rain": 0
           },
           {
@@ -758,6 +794,15 @@
             "humidity": 36,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Evening": {
+            "iso": "2026-12-18T19:15",
+            "time": "7:15 PM",
+            "temp": 26,
+            "feels": 27,
+            "humidity": 52,
+            "label": "Mostly clear",
+            "icon": "🌙"
           }
         }
       },
@@ -768,14 +813,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-18T12:45",
-          "time": "12:45 PM",
-          "hour": 12.75,
-          "temp": 30,
-          "feels": 31,
-          "humidity": 39,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2026-12-18T19:15",
+          "time": "7:15 PM",
+          "hour": 19.25,
+          "temp": 26,
+          "feels": 26,
+          "humidity": 42,
+          "label": "Mostly clear",
+          "icon": "🌙"
         },
         "high": 30,
         "low": 19,
@@ -786,8 +831,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 24,
             "rain": 0
           },
@@ -837,6 +882,15 @@
             "humidity": 39,
             "label": "Partly cloudy",
             "icon": "⛅"
+          },
+          "Evening": {
+            "iso": "2026-12-18T19:15",
+            "time": "7:15 PM",
+            "temp": 26,
+            "feels": 26,
+            "humidity": 42,
+            "label": "Mostly clear",
+            "icon": "🌙"
           }
         }
       }
