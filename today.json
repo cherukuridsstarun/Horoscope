@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 19 December 2026",
   "date_key": "2026-12-19",
-  "fetched_ist": "19 Dec 2026, 12:37 PM IST",
+  "fetched_ist": "19 Dec 2026, 06:43 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 19, 2026",
       "text": "Taurus, you may put your integrity under the microscope today. We all have deep convictions that we would never let go of. But society pressures us, and it isn't always easy to live in perfect harmony with our ideals. Do you have the courage of your convictions?"
@@ -87,7 +87,7 @@
         },
         {
           "text": "This is a terrific day for you to ask for a promotion, raise, or any special favor from someone you work with. If you are hunting for a job, you can be sure that all interviews will go extremely well. Anything you want is within your grasp.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -139,7 +139,7 @@
         },
         {
           "text": "There is a lot of stress in the air, and it is the wise person who takes it upon himself to unwind and get back to reality after a lot of interaction with others. After a lot of excessive communicating, you need to find the sound of your own voice again. Remember? It's the voice that instructs you gently through your health practices: eat this, don't eat that, wake up now to get some exercise in before work so that you don't get into personal conflicts while at work.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -301,17 +301,17 @@
     "hc_general": {
       "text": "Taurus, you may put your integrity under the microscope today. We all have deep convictions that we would never let go of. But society pressures us, and it isn't always easy to live in perfect harmony with our ideals. The question to ask yourself today is just how willing are you to change your most heartfelt beliefs in order to live in society? Do you have the courage of your convictions?",
       "date": "Dec 19, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "This is a terrific day for you to ask for a promotion, raise, or any special favor from someone you work with. If you are hunting for a job, you can be sure that all interviews will go extremely well. Anything you want is within your grasp.",
       "date": "Dec 19, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "There is a lot of stress in the air, and it is the wise person who takes it upon himself to unwind and get back to reality after a lot of interaction with others. After a lot of excessive communicating, you need to find the sound of your own voice again. Remember? It's the voice that instructs you gently through your health practices: eat this, don't eat that, wake up now to get some exercise in before work so that you don't get into personal conflicts while at work.",
       "date": "Dec 19, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
@@ -367,12 +367,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-19T12:30",
-        "time": "12:30 PM",
-        "hour": 12.5,
-        "temp": 28,
-        "feels": 30,
-        "humidity": 46,
+        "iso": "2026-12-19T18:30",
+        "time": "6:30 PM",
+        "hour": 18.5,
+        "temp": 26,
+        "feels": 26,
+        "humidity": 51,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -403,8 +403,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 25,
           "rain": 0
         },
@@ -436,6 +436,15 @@
           "humidity": 46,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Evening": {
+          "iso": "2026-12-19T18:30",
+          "time": "6:30 PM",
+          "temp": 26,
+          "feels": 26,
+          "humidity": 51,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -457,6 +466,15 @@
         "humidity": 46,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Evening": {
+        "iso": "2026-12-19T18:30",
+        "time": "6:30 PM",
+        "temp": 26,
+        "feels": 26,
+        "humidity": 51,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -466,19 +484,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-19T12:30",
-        "time": "12:30 PM",
-        "hour": 12.5,
-        "temp": 28,
-        "feels": 30,
-        "humidity": 43,
-        "label": "Cloudy",
-        "icon": "☁️"
+        "iso": "2026-12-19T18:30",
+        "time": "6:30 PM",
+        "hour": 18.5,
+        "temp": 26,
+        "feels": 25,
+        "humidity": 48,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 29,
       "low": 20,
       "rain": 0,
-      "uv": 6.05,
+      "uv": 6.0,
       "periods": [
         {
           "name": "Morning",
@@ -502,8 +520,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 25,
           "rain": 0
         },
@@ -535,6 +553,15 @@
           "humidity": 43,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Evening": {
+          "iso": "2026-12-19T18:30",
+          "time": "6:30 PM",
+          "temp": 26,
+          "feels": 25,
+          "humidity": 48,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -556,6 +583,15 @@
         "humidity": 43,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Evening": {
+        "iso": "2026-12-19T18:30",
+        "time": "6:30 PM",
+        "temp": 26,
+        "feels": 25,
+        "humidity": 48,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "gold": {
@@ -680,12 +716,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-19T12:30",
-          "time": "12:30 PM",
-          "hour": 12.5,
-          "temp": 28,
-          "feels": 30,
-          "humidity": 46,
+          "iso": "2026-12-19T18:30",
+          "time": "6:30 PM",
+          "hour": 18.5,
+          "temp": 26,
+          "feels": 26,
+          "humidity": 51,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -716,8 +752,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 25,
             "rain": 0
           },
@@ -749,6 +785,15 @@
             "humidity": 46,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Evening": {
+            "iso": "2026-12-19T18:30",
+            "time": "6:30 PM",
+            "temp": 26,
+            "feels": 26,
+            "humidity": 51,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -759,19 +804,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-19T12:30",
-          "time": "12:30 PM",
-          "hour": 12.5,
-          "temp": 28,
-          "feels": 30,
-          "humidity": 43,
-          "label": "Cloudy",
-          "icon": "☁️"
+          "iso": "2026-12-19T18:30",
+          "time": "6:30 PM",
+          "hour": 18.5,
+          "temp": 26,
+          "feels": 25,
+          "humidity": 48,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 29,
         "low": 20,
         "rain": 0,
-        "uv": 6.05,
+        "uv": 6.0,
         "periods": [
           {
             "name": "Morning",
@@ -795,8 +840,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 25,
             "rain": 0
           },
@@ -828,6 +873,15 @@
             "humidity": 43,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Evening": {
+            "iso": "2026-12-19T18:30",
+            "time": "6:30 PM",
+            "temp": 26,
+            "feels": 25,
+            "humidity": 48,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       }
