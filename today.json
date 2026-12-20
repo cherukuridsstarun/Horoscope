@@ -2,14 +2,14 @@
   "sign": "Taurus",
   "date_ist": "Sunday, 20 December 2026",
   "date_key": "2026-12-20",
-  "fetched_ist": "20 Dec 2026, 12:58 AM IST",
+  "fetched_ist": "20 Dec 2026, 07:00 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "19-12-2026",
-      "text": null
+      "ok": true,
+      "source_date": "20-12-2026",
+      "text": "Today is a perfect day to relax and enjoy your health, feels Ganesha. However, precaution should be the buzzword while dealing in money matters. You may develop a new interest in jewellers, artists, bankers and orators."
     },
     {
       "name": "Horoscope.com",
@@ -35,6 +35,10 @@
   ],
   "glance": {
     "good": [
+      {
+        "t": "Today is a perfect day to relax and enjoy your health, feels Ganesha.",
+        "src": "GaneshaSpeaks"
+      },
       {
         "t": "Concentrate on the positive.",
         "src": "Horoscope.com"
@@ -77,6 +81,11 @@
     "career": {
       "readings": [
         {
+          "text": "Today, you are just not in the right mood to make more efforts. You are likely to feel tired or bored. Challenges will come your way, foresees Ganesha and you need to be prepared to take responsibilities. It will be better for you in the long run if you face challenges now.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "You will feel boxed in from all angles. Your back is up against the wall. Right now, your best tactic is to calm down and center yourself before you make your next move. Anything you attempt under this tremendous pressure is likely to backfire.",
           "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
@@ -92,12 +101,21 @@
     "money": {
       "readings": [
         {
+          "text": "Since you are too insecure about financial planning, you would do well to seek the help of other people’s, but ensure that they are your well-wishers. You may plan a long-distance trip.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
         }
       ],
       "bits": [
+        {
+          "t": "However, precaution should be the buzzword while dealing in money matters.",
+          "src": "GaneshaSpeaks"
+        },
         {
           "t": "You will possess a desire to earn quick money.",
           "src": "AstroSage"
@@ -107,12 +125,21 @@
     "health": {
       "readings": [
         {
+          "text": "Ganesha foresees that you may be prone to mood swings today. You could be pulled in different directions that may prevent you from working efficiently. This is also the right time to get rid of your bad habits and start meditation to remain calm.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "Getting the most out of your private time starts with watching what you eat, so that any sudden changes don't make you feel uncomfortable. There is no reason why you shouldn't continue eating your basic three meals, with no snacks aside from fruit or veggies. With all the added stress nowadays, it is especially important to drink lots of water and stay away from dehydrating coffee and black tea.",
           "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
       "bits": [
+        {
+          "t": "Today is a perfect day to relax and enjoy your health, feels Ganesha.",
+          "src": "GaneshaSpeaks"
+        },
         {
           "t": "A good dinner with a good night sleep is expected for your married life today.",
           "src": "AstroSage"
@@ -123,8 +150,8 @@
   "lucky": [
     {
       "src": "GaneshaSpeaks",
-      "number": "8",
-      "color": "Light Olive Green"
+      "number": "7",
+      "color": "Deep Cream"
     },
     {
       "src": "AstroSage",
@@ -167,7 +194,7 @@
         "label": "Hyderabad jewellers",
         "k24": 12748,
         "k22": 11685,
-        "change22": 10,
+        "change22": 0,
         "date": "20 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -191,11 +218,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "Dec 10, 2026",
-        "k22": 12025,
-        "k24": 13118
-      },
       {
         "date": "Dec 11, 2026",
         "k22": 11780,
@@ -240,6 +262,11 @@
         "date": "Dec 19, 2026",
         "k22": 11685,
         "k24": 12748
+      },
+      {
+        "date": "Dec 20, 2026",
+        "k22": 11685,
+        "k24": 12748
       }
     ]
   },
@@ -247,14 +274,30 @@
     "ganesha": {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "19-12-2026",
-      "text": null,
+      "ok": true,
+      "source_date": "20-12-2026",
+      "text": "Today is a perfect day to relax and enjoy your health, feels Ganesha. However, precaution should be the buzzword while dealing in money matters. You may develop a new interest in jewellers, artists, bankers and orators. Dinner will be laced with all the deserving delicacies of a hearty meal.",
       "lucky": {
-        "number": "8",
-        "color": "Light Olive Green"
+        "number": "7",
+        "color": "Deep Cream"
       },
-      "areas": {}
+      "areas": {
+        "health": {
+          "text": "Ganesha foresees that you may be prone to mood swings today. You could be pulled in different directions that may prevent you from working efficiently. This is also the right time to get rid of your bad habits and start meditation to remain calm.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "money": {
+          "text": "Since you are too insecure about financial planning, you would do well to seek the help of other people’s, but ensure that they are your well-wishers. You may plan a long-distance trip.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "career": {
+          "text": "Today, you are just not in the right mood to make more efforts. You are likely to feel tired or bored. Challenges will come your way, foresees Ganesha and you need to be prepared to take responsibilities. It will be better for you in the long run if you face challenges now.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        }
+      }
     },
     "hc_general": {
       "text": "Try not to see the negative in everything today, Taurus. Concentrate on the positive. You will pick up subtle signals from others that can be very helpful as you gather data throughout the day. As you proceed through it, keep in mind that everything need not be a race to the finish line. Enjoy where you are now. There's no reason to rush to the next activity if you're having fun.",
@@ -325,19 +368,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-20T00:45",
-        "time": "12:45 AM",
-        "hour": 0.75,
-        "temp": 21,
-        "feels": 22,
-        "humidity": 71,
-        "label": "Mostly clear",
-        "icon": "🌙"
+        "iso": "2026-12-20T07:00",
+        "time": "7:00 AM",
+        "hour": 7.0,
+        "temp": 18,
+        "feels": 17,
+        "humidity": 55,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 28,
       "low": 18,
       "rain": 0,
-      "uv": 4.8,
+      "uv": 5.35,
       "periods": [
         {
           "name": "Morning",
@@ -376,9 +419,29 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2026-12-20T07:00",
+          "time": "7:00 AM",
+          "temp": 18,
+          "feels": 17,
+          "humidity": 55,
+          "label": "Cloudy",
+          "icon": "☁️"
+        }
+      }
     },
-    "wxlog_home": {},
+    "wxlog_home": {
+      "Morning": {
+        "iso": "2026-12-20T07:00",
+        "time": "7:00 AM",
+        "temp": 18,
+        "feels": 17,
+        "humidity": 55,
+        "label": "Cloudy",
+        "icon": "☁️"
+      }
+    },
     "wx_office": {
       "key": "office",
       "name": "Office",
@@ -386,19 +449,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-20T00:45",
-        "time": "12:45 AM",
-        "hour": 0.75,
-        "temp": 21,
-        "feels": 22,
-        "humidity": 69,
-        "label": "Mostly clear",
-        "icon": "🌙"
+        "iso": "2026-12-20T07:00",
+        "time": "7:00 AM",
+        "hour": 7.0,
+        "temp": 18,
+        "feels": 17,
+        "humidity": 56,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 29,
       "low": 18,
       "rain": 0,
-      "uv": 4.7,
+      "uv": 5.3,
       "periods": [
         {
           "name": "Morning",
@@ -437,9 +500,29 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2026-12-20T07:00",
+          "time": "7:00 AM",
+          "temp": 18,
+          "feels": 17,
+          "humidity": 56,
+          "label": "Cloudy",
+          "icon": "☁️"
+        }
+      }
     },
-    "wxlog_office": {},
+    "wxlog_office": {
+      "Morning": {
+        "iso": "2026-12-20T07:00",
+        "time": "7:00 AM",
+        "temp": 18,
+        "feels": 17,
+        "humidity": 56,
+        "label": "Cloudy",
+        "icon": "☁️"
+      }
+    },
     "gold": {
       "rows": {
         "GoodReturns": {
@@ -447,7 +530,7 @@
           "label": "Hyderabad jewellers",
           "k24": 12748,
           "k22": 11685,
-          "change22": 10,
+          "change22": 0,
           "date": "20 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -471,11 +554,6 @@
         }
       },
       "trend": [
-        {
-          "date": "Dec 10, 2026",
-          "k22": 12025,
-          "k24": 13118
-        },
         {
           "date": "Dec 11, 2026",
           "k22": 11780,
@@ -518,6 +596,11 @@
         },
         {
           "date": "Dec 19, 2026",
+          "k22": 11685,
+          "k24": 12748
+        },
+        {
+          "date": "Dec 20, 2026",
           "k22": 11685,
           "k24": 12748
         }
@@ -568,19 +651,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-20T00:45",
-          "time": "12:45 AM",
-          "hour": 0.75,
-          "temp": 21,
-          "feels": 22,
-          "humidity": 71,
-          "label": "Mostly clear",
-          "icon": "🌙"
+          "iso": "2026-12-20T07:00",
+          "time": "7:00 AM",
+          "hour": 7.0,
+          "temp": 18,
+          "feels": 17,
+          "humidity": 55,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 28,
         "low": 18,
         "rain": 0,
-        "uv": 4.8,
+        "uv": 5.35,
         "periods": [
           {
             "name": "Morning",
@@ -619,7 +702,17 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2026-12-20T07:00",
+            "time": "7:00 AM",
+            "temp": 18,
+            "feels": 17,
+            "humidity": 55,
+            "label": "Cloudy",
+            "icon": "☁️"
+          }
+        }
       },
       {
         "key": "office",
@@ -628,19 +721,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-20T00:45",
-          "time": "12:45 AM",
-          "hour": 0.75,
-          "temp": 21,
-          "feels": 22,
-          "humidity": 69,
-          "label": "Mostly clear",
-          "icon": "🌙"
+          "iso": "2026-12-20T07:00",
+          "time": "7:00 AM",
+          "hour": 7.0,
+          "temp": 18,
+          "feels": 17,
+          "humidity": 56,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 29,
         "low": 18,
         "rain": 0,
-        "uv": 4.7,
+        "uv": 5.3,
         "periods": [
           {
             "name": "Morning",
@@ -679,7 +772,17 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2026-12-20T07:00",
+            "time": "7:00 AM",
+            "temp": 18,
+            "feels": 17,
+            "humidity": 56,
+            "label": "Cloudy",
+            "icon": "☁️"
+          }
+        }
       }
     ]
   }
