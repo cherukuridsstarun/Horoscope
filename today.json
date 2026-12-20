@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Sunday, 20 December 2026",
   "date_key": "2026-12-20",
-  "fetched_ist": "20 Dec 2026, 12:45 PM IST",
+  "fetched_ist": "20 Dec 2026, 06:46 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 20, 2026",
       "text": "Try not to see the negative in everything today, Taurus. Concentrate on the positive. You will pick up subtle signals from others that can be very helpful as you gather data throughout the day. As you proceed through it, keep in mind that everything need not be a race to the finish line. Enjoy where you are now. There's no reason to rush to the next activity if you're having fun."
@@ -87,7 +87,7 @@
         },
         {
           "text": "You will feel boxed in from all angles. Your back is up against the wall. Right now, your best tactic is to calm down and center yourself before you make your next move. Anything you attempt under this tremendous pressure is likely to backfire.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -131,7 +131,7 @@
         },
         {
           "text": "Getting the most out of your private time starts with watching what you eat, so that any sudden changes don't make you feel uncomfortable. There is no reason why you shouldn't continue eating your basic three meals, with no snacks aside from fruit or veggies. With all the added stress nowadays, it is especially important to drink lots of water and stay away from dehydrating coffee and black tea.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -302,17 +302,17 @@
     "hc_general": {
       "text": "Try not to see the negative in everything today, Taurus. Concentrate on the positive. You will pick up subtle signals from others that can be very helpful as you gather data throughout the day. As you proceed through it, keep in mind that everything need not be a race to the finish line. Enjoy where you are now. There's no reason to rush to the next activity if you're having fun.",
       "date": "Dec 20, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "You will feel boxed in from all angles. Your back is up against the wall. Right now, your best tactic is to calm down and center yourself before you make your next move. Anything you attempt under this tremendous pressure is likely to backfire.",
       "date": "Dec 20, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Getting the most out of your private time starts with watching what you eat, so that any sudden changes don't make you feel uncomfortable. There is no reason why you shouldn't continue eating your basic three meals, with no snacks aside from fruit or veggies. With all the added stress nowadays, it is especially important to drink lots of water and stay away from dehydrating coffee and black tea.",
       "date": "Dec 20, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
@@ -368,17 +368,17 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-20T12:45",
-        "time": "12:45 PM",
-        "hour": 12.75,
-        "temp": 28,
-        "feels": 26,
-        "humidity": 22,
+        "iso": "2026-12-20T18:45",
+        "time": "6:45 PM",
+        "hour": 18.75,
+        "temp": 24,
+        "feels": 22,
+        "humidity": 36,
         "label": "Cloudy",
         "icon": "☁️"
       },
-      "high": 28,
-      "low": 18,
+      "high": 29,
+      "low": 17,
       "rain": 0,
       "uv": 3.65,
       "periods": [
@@ -437,6 +437,15 @@
           "humidity": 22,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Evening": {
+          "iso": "2026-12-20T18:45",
+          "time": "6:45 PM",
+          "temp": 24,
+          "feels": 22,
+          "humidity": 36,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -458,6 +467,15 @@
         "humidity": 22,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Evening": {
+        "iso": "2026-12-20T18:45",
+        "time": "6:45 PM",
+        "temp": 24,
+        "feels": 22,
+        "humidity": 36,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -467,12 +485,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-20T12:45",
-        "time": "12:45 PM",
-        "hour": 12.75,
-        "temp": 28,
-        "feels": 27,
-        "humidity": 20,
+        "iso": "2026-12-20T18:45",
+        "time": "6:45 PM",
+        "hour": 18.75,
+        "temp": 25,
+        "feels": 22,
+        "humidity": 30,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -505,7 +523,7 @@
           "to": 21,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 24,
+          "temp": 25,
           "rain": 0
         },
         {
@@ -536,6 +554,15 @@
           "humidity": 20,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Evening": {
+          "iso": "2026-12-20T18:45",
+          "time": "6:45 PM",
+          "temp": 25,
+          "feels": 22,
+          "humidity": 30,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -555,6 +582,15 @@
         "temp": 28,
         "feels": 27,
         "humidity": 20,
+        "label": "Cloudy",
+        "icon": "☁️"
+      },
+      "Evening": {
+        "iso": "2026-12-20T18:45",
+        "time": "6:45 PM",
+        "temp": 25,
+        "feels": 22,
+        "humidity": 30,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -687,17 +723,17 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-20T12:45",
-          "time": "12:45 PM",
-          "hour": 12.75,
-          "temp": 28,
-          "feels": 26,
-          "humidity": 22,
+          "iso": "2026-12-20T18:45",
+          "time": "6:45 PM",
+          "hour": 18.75,
+          "temp": 24,
+          "feels": 22,
+          "humidity": 36,
           "label": "Cloudy",
           "icon": "☁️"
         },
-        "high": 28,
-        "low": 18,
+        "high": 29,
+        "low": 17,
         "rain": 0,
         "uv": 3.65,
         "periods": [
@@ -756,6 +792,15 @@
             "humidity": 22,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Evening": {
+            "iso": "2026-12-20T18:45",
+            "time": "6:45 PM",
+            "temp": 24,
+            "feels": 22,
+            "humidity": 36,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -766,12 +811,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-20T12:45",
-          "time": "12:45 PM",
-          "hour": 12.75,
-          "temp": 28,
-          "feels": 27,
-          "humidity": 20,
+          "iso": "2026-12-20T18:45",
+          "time": "6:45 PM",
+          "hour": 18.75,
+          "temp": 25,
+          "feels": 22,
+          "humidity": 30,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -804,7 +849,7 @@
             "to": 21,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 24,
+            "temp": 25,
             "rain": 0
           },
           {
@@ -833,6 +878,15 @@
             "temp": 28,
             "feels": 27,
             "humidity": 20,
+            "label": "Cloudy",
+            "icon": "☁️"
+          },
+          "Evening": {
+            "iso": "2026-12-20T18:45",
+            "time": "6:45 PM",
+            "temp": 25,
+            "feels": 22,
+            "humidity": 30,
             "label": "Cloudy",
             "icon": "☁️"
           }
