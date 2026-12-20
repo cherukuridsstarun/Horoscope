@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Sunday, 20 December 2026",
   "date_key": "2026-12-20",
-  "fetched_ist": "20 Dec 2026, 07:00 AM IST",
+  "fetched_ist": "20 Dec 2026, 10:39 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": false,
       "source_date": null,
       "text": null
@@ -320,7 +320,7 @@
     },
     "ac": {
       "text": null,
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": []
     },
     "astrosage": {
@@ -368,12 +368,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-20T07:00",
-        "time": "7:00 AM",
-        "hour": 7.0,
-        "temp": 18,
-        "feels": 17,
-        "humidity": 55,
+        "iso": "2026-12-20T10:30",
+        "time": "10:30 AM",
+        "hour": 10.5,
+        "temp": 25,
+        "feels": 23,
+        "humidity": 32,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -415,17 +415,17 @@
           "to": 30,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 20,
+          "temp": 19,
           "rain": 0
         }
       ],
       "log": {
         "Morning": {
-          "iso": "2026-12-20T07:00",
-          "time": "7:00 AM",
-          "temp": 18,
-          "feels": 17,
-          "humidity": 55,
+          "iso": "2026-12-20T10:30",
+          "time": "10:30 AM",
+          "temp": 25,
+          "feels": 23,
+          "humidity": 32,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -433,11 +433,11 @@
     },
     "wxlog_home": {
       "Morning": {
-        "iso": "2026-12-20T07:00",
-        "time": "7:00 AM",
-        "temp": 18,
-        "feels": 17,
-        "humidity": 55,
+        "iso": "2026-12-20T10:30",
+        "time": "10:30 AM",
+        "temp": 25,
+        "feels": 23,
+        "humidity": 32,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -449,17 +449,17 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-20T07:00",
-        "time": "7:00 AM",
-        "hour": 7.0,
-        "temp": 18,
-        "feels": 17,
-        "humidity": 56,
+        "iso": "2026-12-20T10:30",
+        "time": "10:30 AM",
+        "hour": 10.5,
+        "temp": 25,
+        "feels": 24,
+        "humidity": 31,
         "label": "Cloudy",
         "icon": "☁️"
       },
       "high": 29,
-      "low": 18,
+      "low": 17,
       "rain": 0,
       "uv": 5.3,
       "periods": [
@@ -487,7 +487,7 @@
           "to": 21,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 25,
+          "temp": 24,
           "rain": 0
         },
         {
@@ -502,11 +502,11 @@
       ],
       "log": {
         "Morning": {
-          "iso": "2026-12-20T07:00",
-          "time": "7:00 AM",
-          "temp": 18,
-          "feels": 17,
-          "humidity": 56,
+          "iso": "2026-12-20T10:30",
+          "time": "10:30 AM",
+          "temp": 25,
+          "feels": 24,
+          "humidity": 31,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -514,11 +514,11 @@
     },
     "wxlog_office": {
       "Morning": {
-        "iso": "2026-12-20T07:00",
-        "time": "7:00 AM",
-        "temp": 18,
-        "feels": 17,
-        "humidity": 56,
+        "iso": "2026-12-20T10:30",
+        "time": "10:30 AM",
+        "temp": 25,
+        "feels": 24,
+        "humidity": 31,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -651,12 +651,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-20T07:00",
-          "time": "7:00 AM",
-          "hour": 7.0,
-          "temp": 18,
-          "feels": 17,
-          "humidity": 55,
+          "iso": "2026-12-20T10:30",
+          "time": "10:30 AM",
+          "hour": 10.5,
+          "temp": 25,
+          "feels": 23,
+          "humidity": 32,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -698,17 +698,17 @@
             "to": 30,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 20,
+            "temp": 19,
             "rain": 0
           }
         ],
         "log": {
           "Morning": {
-            "iso": "2026-12-20T07:00",
-            "time": "7:00 AM",
-            "temp": 18,
-            "feels": 17,
-            "humidity": 55,
+            "iso": "2026-12-20T10:30",
+            "time": "10:30 AM",
+            "temp": 25,
+            "feels": 23,
+            "humidity": 32,
             "label": "Cloudy",
             "icon": "☁️"
           }
@@ -721,17 +721,17 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-20T07:00",
-          "time": "7:00 AM",
-          "hour": 7.0,
-          "temp": 18,
-          "feels": 17,
-          "humidity": 56,
+          "iso": "2026-12-20T10:30",
+          "time": "10:30 AM",
+          "hour": 10.5,
+          "temp": 25,
+          "feels": 24,
+          "humidity": 31,
           "label": "Cloudy",
           "icon": "☁️"
         },
         "high": 29,
-        "low": 18,
+        "low": 17,
         "rain": 0,
         "uv": 5.3,
         "periods": [
@@ -759,7 +759,7 @@
             "to": 21,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 25,
+            "temp": 24,
             "rain": 0
           },
           {
@@ -774,11 +774,11 @@
         ],
         "log": {
           "Morning": {
-            "iso": "2026-12-20T07:00",
-            "time": "7:00 AM",
-            "temp": 18,
-            "feels": 17,
-            "humidity": 56,
+            "iso": "2026-12-20T10:30",
+            "time": "10:30 AM",
+            "temp": 25,
+            "feels": 24,
+            "humidity": 31,
             "label": "Cloudy",
             "icon": "☁️"
           }
