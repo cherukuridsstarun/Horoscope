@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Monday, 21 December 2026",
   "date_key": "2026-12-21",
-  "fetched_ist": "21 Dec 2026, 01:29 PM IST",
+  "fetched_ist": "21 Dec 2026, 10:20 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 21, 2026",
       "text": "Tension may run high today as things come to a great emotional climax. It might seem as if everyone is out to get you, Taurus, but more than likely this paranoia is a figment of your imagination. Don't get carried away with crazy scenarios that have no basis in reality. People may be acting irrationally, so don't be surprised if reason and logic are nowhere to be found."
@@ -83,7 +83,7 @@
         },
         {
           "text": "The pace is increasing today, so pick up your feet and get moving. Others may see you as lazy or slow if you aren't showing a concerted effort. If you don't have the resources you need to move forward more quickly on a current project, speak up.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -97,7 +97,7 @@
           "src": "GaneshaSpeaks"
         },
         {
-          "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
+          "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
         }
@@ -118,7 +118,7 @@
         },
         {
           "text": "Today's transit can make us feel that everything needs to be perfect before we take another step forward. This is a form of paralysis and should be dealt with accordingly. You have nothing to gain from keeping your health on hold due to some unresolved feelings. If you can't bring yourself to stop eating sweets, that's no reason to put off getting in a good workout! Even if you feel it's useless, you are building a healthy habit that will outlast your negative ones (hopefully)!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -193,10 +193,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11458,
-        "k24": 12509,
+        "k22": 11440,
+        "k24": 12489,
         "change22": null,
-        "date": "21 December 2026",
+        "date": "16 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -285,20 +285,20 @@
     "hc_general": {
       "text": "Tension may run high today as things come to a great emotional climax. It might seem as if everyone is out to get you, Taurus, but more than likely this paranoia is a figment of your imagination. Don't get carried away with crazy scenarios that have no basis in reality. People may be acting irrationally, so don't be surprised if reason and logic are nowhere to be found.",
       "date": "Dec 21, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "The pace is increasing today, so pick up your feet and get moving. Others may see you as lazy or slow if you aren't showing a concerted effort. If you don't have the resources you need to move forward more quickly on a current project, speak up.",
       "date": "Dec 21, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Today's transit can make us feel that everything needs to be perfect before we take another step forward. This is a form of paralysis and should be dealt with accordingly. You have nothing to gain from keeping your health on hold due to some unresolved feelings. If you can't bring yourself to stop eating sweets, that's no reason to put off getting in a good workout! Even if you feel it's useless, you are building a healthy habit that will outlast your negative ones (hopefully)!",
       "date": "Dec 21, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
-      "text": "You aren't always known for subtlety, and this week is no different. Your communication and personal style can be unconventional, at the very least, so tone it down a little if you're trying to make a positive first impression. You're thinking about how to make your career a little more freelance, a little less office-bound. Show them you can be trusted and you can call the shots.",
+      "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
       "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2"
     },
     "ac": {
@@ -351,19 +351,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-21T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 29,
-        "feels": 28,
-        "humidity": 22,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-21T22:15",
+        "time": "10:15 PM",
+        "hour": 22.25,
+        "temp": 21,
+        "feels": 21,
+        "humidity": 56,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 29,
       "low": 17,
       "rain": 0,
-      "uv": 6.25,
+      "uv": 6.2,
       "periods": [
         {
           "name": "Morning",
@@ -387,8 +387,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "🌤️",
-          "label": "Mostly clear",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 24,
           "rain": 0
         },
@@ -420,6 +420,15 @@
           "humidity": 22,
           "label": "Mostly clear",
           "icon": "🌤️"
+        },
+        "Night": {
+          "iso": "2026-12-21T22:15",
+          "time": "10:15 PM",
+          "temp": 21,
+          "feels": 21,
+          "humidity": 56,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -441,6 +450,15 @@
         "humidity": 22,
         "label": "Mostly clear",
         "icon": "🌤️"
+      },
+      "Night": {
+        "iso": "2026-12-21T22:15",
+        "time": "10:15 PM",
+        "temp": 21,
+        "feels": 21,
+        "humidity": 56,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -450,19 +468,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-21T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 29,
-        "feels": 28,
-        "humidity": 21,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-21T22:15",
+        "time": "10:15 PM",
+        "hour": 22.25,
+        "temp": 21,
+        "feels": 21,
+        "humidity": 55,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 30,
       "low": 17,
       "rain": 0,
-      "uv": 6.4,
+      "uv": 6.35,
       "periods": [
         {
           "name": "Morning",
@@ -486,8 +504,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "🌤️",
-          "label": "Mostly clear",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 24,
           "rain": 0
         },
@@ -519,6 +537,15 @@
           "humidity": 21,
           "label": "Mostly clear",
           "icon": "🌤️"
+        },
+        "Night": {
+          "iso": "2026-12-21T22:15",
+          "time": "10:15 PM",
+          "temp": 21,
+          "feels": 21,
+          "humidity": 55,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -540,6 +567,15 @@
         "humidity": 21,
         "label": "Mostly clear",
         "icon": "🌤️"
+      },
+      "Night": {
+        "iso": "2026-12-21T22:15",
+        "time": "10:15 PM",
+        "temp": 21,
+        "feels": 21,
+        "humidity": 55,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "gold": {
@@ -565,10 +601,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11458,
-          "k24": 12509,
+          "k22": 11440,
+          "k24": 12489,
           "change22": null,
-          "date": "21 December 2026",
+          "date": "16 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -670,19 +706,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-21T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 29,
-          "feels": 28,
-          "humidity": 22,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-21T22:15",
+          "time": "10:15 PM",
+          "hour": 22.25,
+          "temp": 21,
+          "feels": 21,
+          "humidity": 56,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 29,
         "low": 17,
         "rain": 0,
-        "uv": 6.25,
+        "uv": 6.2,
         "periods": [
           {
             "name": "Morning",
@@ -706,8 +742,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "🌤️",
-            "label": "Mostly clear",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 24,
             "rain": 0
           },
@@ -739,6 +775,15 @@
             "humidity": 22,
             "label": "Mostly clear",
             "icon": "🌤️"
+          },
+          "Night": {
+            "iso": "2026-12-21T22:15",
+            "time": "10:15 PM",
+            "temp": 21,
+            "feels": 21,
+            "humidity": 56,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -749,19 +794,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-21T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 29,
-          "feels": 28,
-          "humidity": 21,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-21T22:15",
+          "time": "10:15 PM",
+          "hour": 22.25,
+          "temp": 21,
+          "feels": 21,
+          "humidity": 55,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 30,
         "low": 17,
         "rain": 0,
-        "uv": 6.4,
+        "uv": 6.35,
         "periods": [
           {
             "name": "Morning",
@@ -785,8 +830,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "🌤️",
-            "label": "Mostly clear",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 24,
             "rain": 0
           },
@@ -818,6 +863,15 @@
             "humidity": 21,
             "label": "Mostly clear",
             "icon": "🌤️"
+          },
+          "Night": {
+            "iso": "2026-12-21T22:15",
+            "time": "10:15 PM",
+            "temp": 21,
+            "feels": 21,
+            "humidity": 55,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       }
