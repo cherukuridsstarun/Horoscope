@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 22 December 2026",
   "date_key": "2026-12-22",
-  "fetched_ist": "22 Dec 2026, 12:17 PM IST",
+  "fetched_ist": "22 Dec 2026, 01:36 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 22, 2026",
       "text": "You're usually very good at concentrating and getting your chores done, even when chaos reigns around you. This likely won't be the case today. Even you will come under the influence of the erratic. It's too hard to get much done with all the commotion. Don't fret about your lack of productivity. This is one day. Relax and have some fun. Tomorrow you can get down to work."
@@ -87,7 +87,7 @@
         },
         {
           "text": "Using your charm to sweet talk others into getting what you want isn't likely to be as effective as usual. It will only make people resent and resist you. You are better off being honest about where you are falling short and what your needs are.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -126,7 +126,7 @@
         },
         {
           "text": "You will benefit from having variety in your exercise regimen. Boredom can make you give up on a practice that is essential to your health, so try and acquaint yourself with a few forms of exercise that you find challenging and enjoyable. There are literally hundreds of exercise apps and subscriptions on the market today, many of them free or of little cost. Try something that you've never done before but always wanted to learn! This will keep boredom at bay.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -137,7 +137,7 @@
     {
       "src": "GaneshaSpeaks",
       "number": "6",
-      "color": "Deep Pastel Pink"
+      "color": "Olive Green"
     },
     {
       "src": "AstroSage",
@@ -265,7 +265,7 @@
       "text": "You are likely to be mentally alert and watchful today, says Ganesha. Creativity will run through your veins no matter what you attempt. You may dabble in performing arts, designing, graphics or special effects. Your charm will play Pied Piper to the opposite gender today.",
       "lucky": {
         "number": "6",
-        "color": "Deep Pastel Pink"
+        "color": "Olive Green"
       },
       "areas": {
         "health": {
@@ -288,17 +288,17 @@
     "hc_general": {
       "text": "You're usually very good at concentrating and getting your chores done, even when chaos reigns around you. This likely won't be the case today. Even you will come under the influence of the erratic. It's too hard to get much done with all the commotion. Don't fret about your lack of productivity. This is one day. Relax and have some fun. Tomorrow you can get down to work.",
       "date": "Dec 22, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Using your charm to sweet talk others into getting what you want isn't likely to be as effective as usual. It will only make people resent and resist you. You are better off being honest about where you are falling short and what your needs are.",
       "date": "Dec 22, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You will benefit from having variety in your exercise regimen. Boredom can make you give up on a practice that is essential to your health, so try and acquaint yourself with a few forms of exercise that you find challenging and enjoyable. There are literally hundreds of exercise apps and subscriptions on the market today, many of them free or of little cost. Try something that you've never done before but always wanted to learn! This will keep boredom at bay.",
       "date": "Dec 22, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
@@ -354,12 +354,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-22T12:15",
-        "time": "12:15 PM",
-        "hour": 12.25,
-        "temp": 28,
+        "iso": "2026-12-22T13:30",
+        "time": "1:30 PM",
+        "hour": 13.5,
+        "temp": 29,
         "feels": 28,
-        "humidity": 32,
+        "humidity": 29,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -416,11 +416,11 @@
           "icon": "☁️"
         },
         "Afternoon": {
-          "iso": "2026-12-22T12:15",
-          "time": "12:15 PM",
-          "temp": 28,
+          "iso": "2026-12-22T13:30",
+          "time": "1:30 PM",
+          "temp": 29,
           "feels": 28,
-          "humidity": 32,
+          "humidity": 29,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -437,11 +437,11 @@
         "icon": "☁️"
       },
       "Afternoon": {
-        "iso": "2026-12-22T12:15",
-        "time": "12:15 PM",
-        "temp": 28,
+        "iso": "2026-12-22T13:30",
+        "time": "1:30 PM",
+        "temp": 29,
         "feels": 28,
-        "humidity": 32,
+        "humidity": 29,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -453,12 +453,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-22T12:15",
-        "time": "12:15 PM",
-        "hour": 12.25,
-        "temp": 28,
+        "iso": "2026-12-22T13:30",
+        "time": "1:30 PM",
+        "hour": 13.5,
+        "temp": 29,
         "feels": 29,
-        "humidity": 28,
+        "humidity": 25,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -515,11 +515,11 @@
           "icon": "☁️"
         },
         "Afternoon": {
-          "iso": "2026-12-22T12:15",
-          "time": "12:15 PM",
-          "temp": 28,
+          "iso": "2026-12-22T13:30",
+          "time": "1:30 PM",
+          "temp": 29,
           "feels": 29,
-          "humidity": 28,
+          "humidity": 25,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -536,11 +536,11 @@
         "icon": "☁️"
       },
       "Afternoon": {
-        "iso": "2026-12-22T12:15",
-        "time": "12:15 PM",
-        "temp": 28,
+        "iso": "2026-12-22T13:30",
+        "time": "1:30 PM",
+        "temp": 29,
         "feels": 29,
-        "humidity": 28,
+        "humidity": 25,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -667,12 +667,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-22T12:15",
-          "time": "12:15 PM",
-          "hour": 12.25,
-          "temp": 28,
+          "iso": "2026-12-22T13:30",
+          "time": "1:30 PM",
+          "hour": 13.5,
+          "temp": 29,
           "feels": 28,
-          "humidity": 32,
+          "humidity": 29,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -729,11 +729,11 @@
             "icon": "☁️"
           },
           "Afternoon": {
-            "iso": "2026-12-22T12:15",
-            "time": "12:15 PM",
-            "temp": 28,
+            "iso": "2026-12-22T13:30",
+            "time": "1:30 PM",
+            "temp": 29,
             "feels": 28,
-            "humidity": 32,
+            "humidity": 29,
             "label": "Cloudy",
             "icon": "☁️"
           }
@@ -746,12 +746,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-22T12:15",
-          "time": "12:15 PM",
-          "hour": 12.25,
-          "temp": 28,
+          "iso": "2026-12-22T13:30",
+          "time": "1:30 PM",
+          "hour": 13.5,
+          "temp": 29,
           "feels": 29,
-          "humidity": 28,
+          "humidity": 25,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -808,11 +808,11 @@
             "icon": "☁️"
           },
           "Afternoon": {
-            "iso": "2026-12-22T12:15",
-            "time": "12:15 PM",
-            "temp": 28,
+            "iso": "2026-12-22T13:30",
+            "time": "1:30 PM",
+            "temp": 29,
             "feels": 29,
-            "humidity": 28,
+            "humidity": 25,
             "label": "Cloudy",
             "icon": "☁️"
           }
