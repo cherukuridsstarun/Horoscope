@@ -2,14 +2,14 @@
   "sign": "Taurus",
   "date_ist": "Thursday, 24 December 2026",
   "date_key": "2026-12-24",
-  "fetched_ist": "24 Dec 2026, 12:59 AM IST",
+  "fetched_ist": "24 Dec 2026, 02:30 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "23-12-2026",
-      "text": null
+      "ok": true,
+      "source_date": "24-12-2026",
+      "text": "Your analytical skills will help you understand things better, in turn, making you wiser. You may feel an urge to spend on music cassettes, CDs and electronic gadgets."
     },
     {
       "name": "Horoscope.com",
@@ -35,6 +35,10 @@
   ],
   "glance": {
     "good": [
+      {
+        "t": "Your analytical skills will help you understand things better, in turn, making you wiser.",
+        "src": "GaneshaSpeaks"
+      },
       {
         "t": "Their methods may be different, but that doesn't mean they are necessarily any better or worse.",
         "src": "Horoscope.com"
@@ -65,6 +69,11 @@
     "career": {
       "readings": [
         {
+          "text": "Your conversational abilities will gain prominence today. You might reschedule recent activities. You will be able to put across your ideas in a way that they are readily accepted. You will be very polite to you co-workers but very active in your work.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "Your tendency may be to do some wild speculation today. Someone is likely to lure you into an idea that you can't resist. Make sure you don't invest too much of your time, money, and energy into this idea. It is not as sound as it may seem.",
           "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
@@ -75,12 +84,21 @@
     "money": {
       "readings": [
         {
+          "text": "You may feel confused about your financial future and may start speculating over various aspects related to your income. The day is not favouring speculative thinking just be practical.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
         }
       ],
       "bits": [
+        {
+          "t": "You may feel an urge to spend on music cassettes, CDs and electronic gadgets.",
+          "src": "GaneshaSpeaks"
+        },
         {
           "t": "Certain important plans will be executed bringing you fresh financial gains.",
           "src": "AstroSage"
@@ -89,6 +107,11 @@
     },
     "health": {
       "readings": [
+        {
+          "text": "Your efficiency will soar on this awesome day. Things that others avoid doing, and take more time to complete – you shall do willingly and effortlessly. Meetings for official or personal reasons are indicated. But, don’t waste your energy in fruitless discussions.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
         {
           "text": "Every now and then it's important to check your medicine cabinet and throw out the old medicines that you've had for too long. While you're there, check out how much \"fun stuff\" you have in your cabinet. Are there essential oils and Epsom soaks that you forgot about? Lemon Balm is a powerful nerve tonic, and when taken as a tea, supplement, or essential oil, it can do wonders to instill you with a sense of calm and wellbeing.",
           "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
@@ -106,8 +129,8 @@
   "lucky": [
     {
       "src": "GaneshaSpeaks",
-      "number": "6",
-      "color": "Olive Green"
+      "number": "5",
+      "color": "Cream"
     },
     {
       "src": "AstroSage",
@@ -230,14 +253,30 @@
     "ganesha": {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "23-12-2026",
-      "text": null,
+      "ok": true,
+      "source_date": "24-12-2026",
+      "text": "Logic may be your forte today, but in the game of life, sometimes the heart wins and sometimes the head. Your analytical skills will help you understand things better, in turn, making you wiser. You may feel an urge to spend on music cassettes, CDs and electronic gadgets.",
       "lucky": {
-        "number": "6",
-        "color": "Olive Green"
+        "number": "5",
+        "color": "Cream"
       },
-      "areas": {}
+      "areas": {
+        "health": {
+          "text": "Your efficiency will soar on this awesome day. Things that others avoid doing, and take more time to complete – you shall do willingly and effortlessly. Meetings for official or personal reasons are indicated. But, don’t waste your energy in fruitless discussions.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "money": {
+          "text": "You may feel confused about your financial future and may start speculating over various aspects related to your income. The day is not favouring speculative thinking just be practical.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "career": {
+          "text": "Your conversational abilities will gain prominence today. You might reschedule recent activities. You will be able to put across your ideas in a way that they are readily accepted. You will be very polite to you co-workers but very active in your work.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        }
+      }
     },
     "hc_general": {
       "text": "You may not feel like you're in tune with your situation today, Taurus. Try not to get too pushy with your opinions about how things should be done. Honor other people's perspectives and approaches. It may be hard for others to commit to things the same way you do. Their methods may be different, but that doesn't mean they are necessarily any better or worse.",
@@ -308,17 +347,17 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-24T00:45",
-        "time": "12:45 AM",
-        "hour": 0.75,
+        "iso": "2026-12-24T02:30",
+        "time": "2:30 AM",
+        "hour": 2.5,
         "temp": 20,
-        "feels": 20,
-        "humidity": 64,
-        "label": "Mostly clear",
-        "icon": "🌙"
+        "feels": 21,
+        "humidity": 72,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 27,
-      "low": 17,
+      "low": 18,
       "rain": 0,
       "uv": 6.4,
       "periods": [
@@ -355,7 +394,7 @@
           "to": 30,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 19,
+          "temp": 20,
           "rain": 0
         }
       ],
@@ -369,14 +408,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-24T00:45",
-        "time": "12:45 AM",
-        "hour": 0.75,
-        "temp": 21,
+        "iso": "2026-12-24T02:30",
+        "time": "2:30 AM",
+        "hour": 2.5,
+        "temp": 20,
         "feels": 21,
-        "humidity": 60,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "humidity": 68,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 28,
       "low": 18,
@@ -556,17 +595,17 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-24T00:45",
-          "time": "12:45 AM",
-          "hour": 0.75,
+          "iso": "2026-12-24T02:30",
+          "time": "2:30 AM",
+          "hour": 2.5,
           "temp": 20,
-          "feels": 20,
-          "humidity": 64,
-          "label": "Mostly clear",
-          "icon": "🌙"
+          "feels": 21,
+          "humidity": 72,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 27,
-        "low": 17,
+        "low": 18,
         "rain": 0,
         "uv": 6.4,
         "periods": [
@@ -603,7 +642,7 @@
             "to": 30,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 19,
+            "temp": 20,
             "rain": 0
           }
         ],
@@ -616,14 +655,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-24T00:45",
-          "time": "12:45 AM",
-          "hour": 0.75,
-          "temp": 21,
+          "iso": "2026-12-24T02:30",
+          "time": "2:30 AM",
+          "hour": 2.5,
+          "temp": 20,
           "feels": 21,
-          "humidity": 60,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "humidity": 68,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 28,
         "low": 18,
