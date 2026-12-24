@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Thursday, 24 December 2026",
   "date_key": "2026-12-24",
-  "fetched_ist": "24 Dec 2026, 01:28 PM IST",
+  "fetched_ist": "24 Dec 2026, 08:19 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 24, 2026",
       "text": "You may not feel like you're in tune with your situation today, Taurus. Try not to get too pushy with your opinions about how things should be done. Honor other people's perspectives and approaches. It may be hard for others to commit to things the same way you do. Their methods may be different, but that doesn't mean they are necessarily any better or worse."
@@ -75,7 +75,7 @@
         },
         {
           "text": "Your tendency may be to do some wild speculation today. Someone is likely to lure you into an idea that you can't resist. Make sure you don't invest too much of your time, money, and energy into this idea. It is not as sound as it may seem.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -114,7 +114,7 @@
         },
         {
           "text": "Every now and then it's important to check your medicine cabinet and throw out the old medicines that you've had for too long. While you're there, check out how much \"fun stuff\" you have in your cabinet. Are there essential oils and Epsom soaks that you forgot about? Lemon Balm is a powerful nerve tonic, and when taken as a tea, supplement, or essential oil, it can do wonders to instill you with a sense of calm and wellbeing.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -189,8 +189,8 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11516,
-        "k24": 12572,
+        "k22": 11491,
+        "k24": 12545,
         "change22": null,
         "date": "24 December 2026",
         "url": "https://ibjarates.com/"
@@ -281,17 +281,17 @@
     "hc_general": {
       "text": "You may not feel like you're in tune with your situation today, Taurus. Try not to get too pushy with your opinions about how things should be done. Honor other people's perspectives and approaches. It may be hard for others to commit to things the same way you do. Their methods may be different, but that doesn't mean they are necessarily any better or worse.",
       "date": "Dec 24, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Your tendency may be to do some wild speculation today. Someone is likely to lure you into an idea that you can't resist. Make sure you don't invest too much of your time, money, and energy into this idea. It is not as sound as it may seem.",
       "date": "Dec 24, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Every now and then it's important to check your medicine cabinet and throw out the old medicines that you've had for too long. Check the dates and if they are old, into the garbage they go (in sealed containers, preferably, to protect animals and young children). While you're there, check out how much \"fun stuff\" you have in your cabinet. Are there essential oils and Epsom soaks that you forgot about? Lemon Balm is a powerful nerve tonic, and when taken as a tea, supplement, or essential oil, it can do wonders to instill you with a sense of calm and wellbeing.",
       "date": "Dec 24, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
@@ -347,14 +347,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-24T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 26,
-        "feels": 27,
-        "humidity": 46,
+        "iso": "2026-12-24T20:15",
+        "time": "8:15 PM",
+        "hour": 20.25,
+        "temp": 22,
+        "feels": 22,
+        "humidity": 64,
         "label": "Clear sky",
-        "icon": "☀️"
+        "icon": "🌙"
       },
       "high": 26,
       "low": 18,
@@ -392,9 +392,9 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "🌙",
-          "label": "Clear sky",
-          "temp": 19,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 20,
           "rain": 0
         }
       ],
@@ -416,6 +416,15 @@
           "humidity": 46,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-24T20:15",
+          "time": "8:15 PM",
+          "temp": 22,
+          "feels": 22,
+          "humidity": 64,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -437,6 +446,15 @@
         "humidity": 46,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-24T20:15",
+        "time": "8:15 PM",
+        "temp": 22,
+        "feels": 22,
+        "humidity": 64,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "wx_office": {
@@ -446,14 +464,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-24T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 27,
-        "feels": 27,
-        "humidity": 41,
+        "iso": "2026-12-24T20:15",
+        "time": "8:15 PM",
+        "hour": 20.25,
+        "temp": 22,
+        "feels": 23,
+        "humidity": 61,
         "label": "Clear sky",
-        "icon": "☀️"
+        "icon": "🌙"
       },
       "high": 27,
       "low": 18,
@@ -491,9 +509,9 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "🌙",
-          "label": "Clear sky",
-          "temp": 19,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 20,
           "rain": 0
         }
       ],
@@ -515,6 +533,15 @@
           "humidity": 41,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-24T20:15",
+          "time": "8:15 PM",
+          "temp": 22,
+          "feels": 23,
+          "humidity": 61,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -536,6 +563,15 @@
         "humidity": 41,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-24T20:15",
+        "time": "8:15 PM",
+        "temp": 22,
+        "feels": 23,
+        "humidity": 61,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "gold": {
@@ -561,8 +597,8 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11516,
-          "k24": 12572,
+          "k22": 11491,
+          "k24": 12545,
           "change22": null,
           "date": "24 December 2026",
           "url": "https://ibjarates.com/"
@@ -671,14 +707,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-24T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 26,
-          "feels": 27,
-          "humidity": 46,
+          "iso": "2026-12-24T20:15",
+          "time": "8:15 PM",
+          "hour": 20.25,
+          "temp": 22,
+          "feels": 22,
+          "humidity": 64,
           "label": "Clear sky",
-          "icon": "☀️"
+          "icon": "🌙"
         },
         "high": 26,
         "low": 18,
@@ -716,9 +752,9 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "🌙",
-            "label": "Clear sky",
-            "temp": 19,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 20,
             "rain": 0
           }
         ],
@@ -740,6 +776,15 @@
             "humidity": 46,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-24T20:15",
+            "time": "8:15 PM",
+            "temp": 22,
+            "feels": 22,
+            "humidity": 64,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       },
@@ -750,14 +795,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-24T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 27,
-          "feels": 27,
-          "humidity": 41,
+          "iso": "2026-12-24T20:15",
+          "time": "8:15 PM",
+          "hour": 20.25,
+          "temp": 22,
+          "feels": 23,
+          "humidity": 61,
           "label": "Clear sky",
-          "icon": "☀️"
+          "icon": "🌙"
         },
         "high": 27,
         "low": 18,
@@ -795,9 +840,9 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "🌙",
-            "label": "Clear sky",
-            "temp": 19,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 20,
             "rain": 0
           }
         ],
@@ -819,6 +864,15 @@
             "humidity": 41,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-24T20:15",
+            "time": "8:15 PM",
+            "temp": 22,
+            "feels": 23,
+            "humidity": 61,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       }
