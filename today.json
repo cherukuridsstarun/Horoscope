@@ -1,26 +1,26 @@
 {
   "sign": "Taurus",
-  "date_ist": "Thursday, 24 December 2026",
-  "date_key": "2026-12-24",
-  "fetched_ist": "24 Dec 2026, 08:19 PM IST",
+  "date_ist": "Friday, 25 December 2026",
+  "date_key": "2026-12-25",
+  "fetched_ist": "25 Dec 2026, 12:56 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": true,
+      "ok": false,
       "source_date": "24-12-2026",
-      "text": "Your analytical skills will help you understand things better, in turn, making you wiser. You may feel an urge to spend on music cassettes, CDs and electronic gadgets."
+      "text": null
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
       "ok": true,
-      "source_date": "Dec 24, 2026",
-      "text": "You may not feel like you're in tune with your situation today, Taurus. Try not to get too pushy with your opinions about how things should be done. Honor other people's perspectives and approaches. It may be hard for others to commit to things the same way you do. Their methods may be different, but that doesn't mean they are necessarily any better or worse."
+      "source_date": "Dec 25, 2026",
+      "text": "This is a terrific day for you, Taurus. You will feel a greater sense of appreciation and respect for the people around you. The planning and hard work you've contributed recently is finally paying off. People are likely to arrive at your level of thinking. You'll find you can connect on a very productive level. Your emotions are under control and your thoughts crystal clear."
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
       "ok": false,
       "source_date": null,
       "text": null
@@ -29,98 +29,78 @@
       "name": "AstroSage",
       "url": "https://www.astrosage.com/horoscope/daily-taurus-horoscope.asp",
       "ok": true,
-      "source_date": "Thursday, December 24, 2026",
-      "text": "You will remain very active and agile today. Your health will fully support you today. Certain important plans will be executed bringing you fresh financial gains. Great day to pamper yourself and do things that you enjoy the most. Today is a day for high performance and high profile. In your free time today, you can play any game. However, there is a possibility of an accident taking place, which is why you must remain alert all the time."
+      "source_date": "Friday, December 25, 2026",
+      "text": "Cheer up as good time ahead and you will have additional energy. Today, you can come across a person in a party who can give you some important advice to strengthen your economic side. Friends will be more supportive than what you might expect. Success is definitely yours- if you make crucial changes one step at a time. A day when events will be good and disturbing-leaving you confused and tired. You and your partner really need some space for your married life."
     }
   ],
   "glance": {
     "good": [
       {
-        "t": "Your analytical skills will help you understand things better, in turn, making you wiser.",
-        "src": "GaneshaSpeaks"
-      },
-      {
-        "t": "Their methods may be different, but that doesn't mean they are necessarily any better or worse.",
+        "t": "You will feel a greater sense of appreciation and respect for the people around you.",
         "src": "Horoscope.com"
       },
       {
-        "t": "Certain important plans will be executed bringing you fresh financial gains.",
+        "t": "Cheer up as good time ahead and you will have additional energy.",
+        "src": "AstroSage"
+      },
+      {
+        "t": "Success is definitely yours- if you make crucial changes one step at a time.",
+        "src": "AstroSage"
+      },
+      {
+        "t": "A day when events will be good and disturbing-leaving you confused and tired.",
         "src": "AstroSage"
       }
     ],
     "heads": [
       {
-        "t": "It may be hard for others to commit to things the same way you do.",
+        "t": "The planning and hard work you've contributed recently is finally paying off.",
         "src": "Horoscope.com"
       }
     ],
-    "todo": [
-      {
-        "t": "Try not to get too pushy with your opinions about how things should be done.",
-        "src": "Horoscope.com"
-      },
-      {
-        "t": "However, there is a possibility of an accident taking place, which is why you must remain alert all the time.",
-        "src": "AstroSage"
-      }
-    ]
+    "todo": []
   },
   "topics": {
     "career": {
       "readings": [
         {
-          "text": "Your conversational abilities will gain prominence today. You might reschedule recent activities. You will be able to put across your ideas in a way that they are readily accepted. You will be very polite to you co-workers but very active in your work.",
-          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
-          "src": "GaneshaSpeaks"
-        },
-        {
-          "text": "Your tendency may be to do some wild speculation today. Someone is likely to lure you into an idea that you can't resist. Make sure you don't invest too much of your time, money, and energy into this idea. It is not as sound as it may seem.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
+          "text": "Use the wisdom of others to help you make the final push on a project that you are hoping to complete soon. You may have exhausted your own ideas. Now is the time to draw on the ideas of someone new. A fresh perspective is all you need.",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
-      "bits": []
+      "bits": [
+        {
+          "t": "The planning and hard work you've contributed recently is finally paying off.",
+          "src": "Horoscope.com"
+        }
+      ]
     },
     "money": {
       "readings": [
-        {
-          "text": "You may feel confused about your financial future and may start speculating over various aspects related to your income. The day is not favouring speculative thinking just be practical.",
-          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
-          "src": "GaneshaSpeaks"
-        },
         {
           "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
         }
       ],
-      "bits": [
-        {
-          "t": "You may feel an urge to spend on music cassettes, CDs and electronic gadgets.",
-          "src": "GaneshaSpeaks"
-        },
-        {
-          "t": "Certain important plans will be executed bringing you fresh financial gains.",
-          "src": "AstroSage"
-        }
-      ]
+      "bits": []
     },
     "health": {
       "readings": [
         {
-          "text": "Your efficiency will soar on this awesome day. Things that others avoid doing, and take more time to complete – you shall do willingly and effortlessly. Meetings for official or personal reasons are indicated. But, don’t waste your energy in fruitless discussions.",
-          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
-          "src": "GaneshaSpeaks"
-        },
-        {
-          "text": "Every now and then it's important to check your medicine cabinet and throw out the old medicines that you've had for too long. While you're there, check out how much \"fun stuff\" you have in your cabinet. Are there essential oils and Epsom soaks that you forgot about? Lemon Balm is a powerful nerve tonic, and when taken as a tea, supplement, or essential oil, it can do wonders to instill you with a sense of calm and wellbeing.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
+          "text": "Today's planetary configuration emphasizes your emotions. If you set the stage properly, this aspect allows you to see into your mind more clearly. Set the stage with yoga, rest, exercise, and mindful eating. Allow yourself to know what you've been avoiding - ask for awareness so that you can progress along your path. It's important to eschew all inner judgment. The self cannot make itself known amid judgment. Don’t say anything to about yourself you wouldn’t say about a friend.",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
       "bits": [
         {
-          "t": "Your health will fully support you today.",
+          "t": "Cheer up as good time ahead and you will have additional energy.",
+          "src": "AstroSage"
+        },
+        {
+          "t": "A day when events will be good and disturbing-leaving you confused and tired.",
           "src": "AstroSage"
         }
       ]
@@ -134,9 +114,9 @@
     },
     {
       "src": "AstroSage",
-      "number": "8",
-      "color": "Black and Blue",
-      "remedy": "Enjoy a blissful family life by engraving Shukra Yantra on a piece of Silver."
+      "number": "1",
+      "color": "Orange and Gold",
+      "remedy": "Before meeting your girlfriend/boyfriend, have crystal sugar (Mishri) along with water. This will sweeten your relationship."
     }
   ],
   "ratings": {
@@ -144,7 +124,7 @@
     "items": [
       {
         "label": "Health",
-        "stars": 5
+        "stars": 4
       },
       {
         "label": "Wealth",
@@ -160,7 +140,7 @@
       },
       {
         "label": "Married Life",
-        "stars": 5
+        "stars": 2
       }
     ]
   },
@@ -174,16 +154,16 @@
         "k24": 12698,
         "k22": 11640,
         "change22": 80,
-        "date": "24 December 2026",
+        "date": "25 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
       {
         "src": "PolicyBazaar",
         "label": "Hyderabad retail · 22K only",
-        "k22": 11560,
+        "k22": 11640,
         "k24": null,
         "change22": null,
-        "date": "24 December 2026",
+        "date": "25 December 2026",
         "url": "https://www.policybazaar.com/gold-rate/hyderabad/"
       },
       {
@@ -192,7 +172,7 @@
         "k22": 11491,
         "k24": 12545,
         "change22": null,
-        "date": "24 December 2026",
+        "date": "25 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -253,45 +233,29 @@
     "ganesha": {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": true,
+      "ok": false,
       "source_date": "24-12-2026",
-      "text": "Logic may be your forte today, but in the game of life, sometimes the heart wins and sometimes the head. Your analytical skills will help you understand things better, in turn, making you wiser. You may feel an urge to spend on music cassettes, CDs and electronic gadgets.",
+      "text": null,
       "lucky": {
         "number": "5",
         "color": "Cream"
       },
-      "areas": {
-        "health": {
-          "text": "Your efficiency will soar on this awesome day. Things that others avoid doing, and take more time to complete – you shall do willingly and effortlessly. Meetings for official or personal reasons are indicated. But, don’t waste your energy in fruitless discussions.",
-          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
-          "src": "GaneshaSpeaks"
-        },
-        "money": {
-          "text": "You may feel confused about your financial future and may start speculating over various aspects related to your income. The day is not favouring speculative thinking just be practical.",
-          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
-          "src": "GaneshaSpeaks"
-        },
-        "career": {
-          "text": "Your conversational abilities will gain prominence today. You might reschedule recent activities. You will be able to put across your ideas in a way that they are readily accepted. You will be very polite to you co-workers but very active in your work.",
-          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
-          "src": "GaneshaSpeaks"
-        }
-      }
+      "areas": {}
     },
     "hc_general": {
-      "text": "You may not feel like you're in tune with your situation today, Taurus. Try not to get too pushy with your opinions about how things should be done. Honor other people's perspectives and approaches. It may be hard for others to commit to things the same way you do. Their methods may be different, but that doesn't mean they are necessarily any better or worse.",
-      "date": "Dec 24, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
+      "text": "This is a terrific day for you, Taurus. You will feel a greater sense of appreciation and respect for the people around you. The planning and hard work you've contributed recently is finally paying off. People are likely to arrive at your level of thinking. You'll find you can connect on a very productive level. Your emotions are under control and your thoughts crystal clear.",
+      "date": "Dec 25, 2026",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
     },
     "hc_career": {
-      "text": "Your tendency may be to do some wild speculation today. Someone is likely to lure you into an idea that you can't resist. Make sure you don't invest too much of your time, money, and energy into this idea. It is not as sound as it may seem.",
-      "date": "Dec 24, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
+      "text": "Use the wisdom of others to help you make the final push on a project that you are hoping to complete soon. You may have exhausted your own ideas. Now is the time to draw on the ideas of someone new. A fresh perspective is all you need.",
+      "date": "Dec 25, 2026",
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
     },
     "hc_wellness": {
-      "text": "Every now and then it's important to check your medicine cabinet and throw out the old medicines that you've had for too long. Check the dates and if they are old, into the garbage they go (in sealed containers, preferably, to protect animals and young children). While you're there, check out how much \"fun stuff\" you have in your cabinet. Are there essential oils and Epsom soaks that you forgot about? Lemon Balm is a powerful nerve tonic, and when taken as a tea, supplement, or essential oil, it can do wonders to instill you with a sense of calm and wellbeing.",
-      "date": "Dec 24, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
+      "text": "Today's planetary configuration emphasizes your emotions. If you set the stage properly, this aspect allows you to see into your mind more clearly. Set the stage with yoga, rest, exercise, and mindful eating. Allow yourself to know what you've been avoiding - ask for awareness so that you can progress along your path. It's important to eschew all inner judgment. The self cannot make itself known amid judgment. Be your own best friend by practicing unconditional self-love. Don’t say anything to about yourself you wouldn’t say about a friend.",
+      "date": "Dec 25, 2026",
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
     },
     "hc_money": {
       "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
@@ -299,24 +263,24 @@
     },
     "ac": {
       "text": null,
-      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
       "extras": []
     },
     "astrosage": {
       "name": "AstroSage",
       "url": "https://www.astrosage.com/horoscope/daily-taurus-horoscope.asp",
       "ok": true,
-      "source_date": "Thursday, December 24, 2026",
-      "text": "You will remain very active and agile today. Your health will fully support you today.  Certain important plans will be executed bringing you fresh financial gains. Great day to pamper yourself and do things that you enjoy the most. Likely to feel the presence in absence of your partner. Today is a day for high performance and high profile. In your free time today, you can play any game. However, there is a possibility of an accident taking place, which is why you must remain alert all the time.  The day will show the extremity of your partner's romantic side today.",
+      "source_date": "Friday, December 25, 2026",
+      "text": "Cheer up as good time ahead and you will have additional energy. Today, you can come across a person in a party who can give you some important advice to strengthen your economic side.  Friends will be more supportive than what you might expect. Not a very good day from romance as you are unable to find real love. Success is definitely yours- if you make crucial changes one step at a time. A day when events will be good and disturbing-leaving you confused and tired. You and your partner really need some space for your married life.",
       "lucky": {
-        "number": "8",
-        "color": "Black and Blue",
-        "remedy": "Enjoy a blissful family life by engraving Shukra Yantra on a piece of Silver."
+        "number": "1",
+        "color": "Orange and Gold",
+        "remedy": "Before meeting your girlfriend/boyfriend, have crystal sugar (Mishri) along with water. This will sweeten your relationship."
       },
       "ratings": [
         {
           "label": "Health",
-          "stars": 5
+          "stars": 4
         },
         {
           "label": "Wealth",
@@ -328,7 +292,7 @@
         },
         {
           "label": "Love",
-          "stars": 5
+          "stars": 2
         },
         {
           "label": "Occupation",
@@ -336,7 +300,7 @@
         },
         {
           "label": "Married Life",
-          "stars": 5
+          "stars": 2
         }
       ]
     },
@@ -347,19 +311,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-24T20:15",
-        "time": "8:15 PM",
-        "hour": 20.25,
-        "temp": 22,
-        "feels": 22,
-        "humidity": 64,
-        "label": "Clear sky",
-        "icon": "🌙"
+        "iso": "2026-12-25T00:45",
+        "time": "12:45 AM",
+        "hour": 0.75,
+        "temp": 20,
+        "feels": 21,
+        "humidity": 75,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
-      "high": 26,
-      "low": 18,
+      "high": 27,
+      "low": 17,
       "rain": 0,
-      "uv": 6.4,
+      "uv": 5.9,
       "periods": [
         {
           "name": "Morning",
@@ -374,17 +338,17 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 26,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 27,
           "rain": 0
         },
         {
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 23,
           "rain": 0
         },
@@ -398,65 +362,9 @@
           "rain": 0
         }
       ],
-      "log": {
-        "Morning": {
-          "iso": "2026-12-24T11:30",
-          "time": "11:30 AM",
-          "temp": 25,
-          "feels": 26,
-          "humidity": 55,
-          "label": "Clear sky",
-          "icon": "☀️"
-        },
-        "Afternoon": {
-          "iso": "2026-12-24T13:15",
-          "time": "1:15 PM",
-          "temp": 26,
-          "feels": 27,
-          "humidity": 46,
-          "label": "Clear sky",
-          "icon": "☀️"
-        },
-        "Evening": {
-          "iso": "2026-12-24T20:15",
-          "time": "8:15 PM",
-          "temp": 22,
-          "feels": 22,
-          "humidity": 64,
-          "label": "Clear sky",
-          "icon": "🌙"
-        }
-      }
+      "log": {}
     },
-    "wxlog_home": {
-      "Morning": {
-        "iso": "2026-12-24T11:30",
-        "time": "11:30 AM",
-        "temp": 25,
-        "feels": 26,
-        "humidity": 55,
-        "label": "Clear sky",
-        "icon": "☀️"
-      },
-      "Afternoon": {
-        "iso": "2026-12-24T13:15",
-        "time": "1:15 PM",
-        "temp": 26,
-        "feels": 27,
-        "humidity": 46,
-        "label": "Clear sky",
-        "icon": "☀️"
-      },
-      "Evening": {
-        "iso": "2026-12-24T20:15",
-        "time": "8:15 PM",
-        "temp": 22,
-        "feels": 22,
-        "humidity": 64,
-        "label": "Clear sky",
-        "icon": "🌙"
-      }
-    },
+    "wxlog_home": {},
     "wx_office": {
       "key": "office",
       "name": "Office",
@@ -464,19 +372,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-24T20:15",
-        "time": "8:15 PM",
-        "hour": 20.25,
-        "temp": 22,
-        "feels": 23,
-        "humidity": 61,
-        "label": "Clear sky",
-        "icon": "🌙"
+        "iso": "2026-12-25T00:45",
+        "time": "12:45 AM",
+        "hour": 0.75,
+        "temp": 20,
+        "feels": 21,
+        "humidity": 72,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
-      "high": 27,
+      "high": 28,
       "low": 18,
       "rain": 0,
-      "uv": 6.4,
+      "uv": 5.85,
       "periods": [
         {
           "name": "Morning",
@@ -491,8 +399,8 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 27,
           "rain": 0
         },
@@ -500,9 +408,9 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 23,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 24,
           "rain": 0
         },
         {
@@ -515,65 +423,9 @@
           "rain": 0
         }
       ],
-      "log": {
-        "Morning": {
-          "iso": "2026-12-24T11:30",
-          "time": "11:30 AM",
-          "temp": 25,
-          "feels": 26,
-          "humidity": 50,
-          "label": "Clear sky",
-          "icon": "☀️"
-        },
-        "Afternoon": {
-          "iso": "2026-12-24T13:15",
-          "time": "1:15 PM",
-          "temp": 27,
-          "feels": 27,
-          "humidity": 41,
-          "label": "Clear sky",
-          "icon": "☀️"
-        },
-        "Evening": {
-          "iso": "2026-12-24T20:15",
-          "time": "8:15 PM",
-          "temp": 22,
-          "feels": 23,
-          "humidity": 61,
-          "label": "Clear sky",
-          "icon": "🌙"
-        }
-      }
+      "log": {}
     },
-    "wxlog_office": {
-      "Morning": {
-        "iso": "2026-12-24T11:30",
-        "time": "11:30 AM",
-        "temp": 25,
-        "feels": 26,
-        "humidity": 50,
-        "label": "Clear sky",
-        "icon": "☀️"
-      },
-      "Afternoon": {
-        "iso": "2026-12-24T13:15",
-        "time": "1:15 PM",
-        "temp": 27,
-        "feels": 27,
-        "humidity": 41,
-        "label": "Clear sky",
-        "icon": "☀️"
-      },
-      "Evening": {
-        "iso": "2026-12-24T20:15",
-        "time": "8:15 PM",
-        "temp": 22,
-        "feels": 23,
-        "humidity": 61,
-        "label": "Clear sky",
-        "icon": "🌙"
-      }
-    },
+    "wxlog_office": {},
     "gold": {
       "rows": {
         "GoodReturns": {
@@ -582,16 +434,16 @@
           "k24": 12698,
           "k22": 11640,
           "change22": 80,
-          "date": "24 December 2026",
+          "date": "25 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
         "PolicyBazaar": {
           "src": "PolicyBazaar",
           "label": "Hyderabad retail",
-          "k22": 11560,
-          "k24": 12138,
+          "k22": 11640,
+          "k24": 12222,
           "change22": null,
-          "date": "24 December 2026",
+          "date": "25 December 2026",
           "url": "https://www.policybazaar.com/gold-rate/hyderabad/"
         },
         "IBJA": {
@@ -600,7 +452,7 @@
           "k22": 11491,
           "k24": 12545,
           "change22": null,
-          "date": "24 December 2026",
+          "date": "25 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -660,45 +512,34 @@
   },
   "panchang": {
     "city": "Hyderabad",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "sunrise": "6:41 AM",
-    "sunset": "5:49 PM",
-    "sunrise_iso": "2026-12-24T06:41+05:30",
-    "sunset_iso": "2026-12-24T17:49+05:30",
-    "tithi": "Shukla Purnima",
-    "tithi_until": "6:58 AM",
-    "tithi_next": "Krishna Pratipada",
-    "nakshatra": "Ardra",
-    "nak_until": "1:47 AM, 25 Dec",
-    "nak_next": "Punarvasu",
-    "paksha": "Shukla Paksha · waxing moon",
-    "rahu": "1:39 PM to 3:02 PM",
-    "rahu_start": "2026-12-24T13:39+05:30",
-    "rahu_end": "2026-12-24T15:02+05:30"
+    "sunset": "5:50 PM",
+    "sunrise_iso": "2026-12-25T06:41+05:30",
+    "sunset_iso": "2026-12-25T17:50+05:30",
+    "tithi": "Krishna Dwitiya",
+    "tithi_until": "11:27 PM",
+    "tithi_next": "Krishna Tritiya",
+    "nakshatra": "Punarvasu",
+    "nak_until": "10:49 PM",
+    "nak_next": "Pushya",
+    "paksha": "Krishna Paksha · waning moon",
+    "rahu": "10:52 AM to 12:16 PM",
+    "rahu_start": "2026-12-25T10:52+05:30",
+    "rahu_end": "2026-12-25T12:16+05:30"
   },
   "festivals": {
     "today": [
       {
-        "name": "Christmas Eve",
+        "name": "Christmas",
         "moon": false,
         "kind": "festival"
-      },
-      {
-        "name": "Purnima · full moon",
-        "moon": false,
-        "kind": "tithi"
       }
     ],
-    "next": {
-      "name": "Christmas",
-      "moon": false,
-      "date": "2026-12-25",
-      "label": "Fri, 25 Dec",
-      "days": 1
-    }
+    "next": null
   },
   "weather": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "places": [
       {
         "key": "home",
@@ -707,19 +548,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-24T20:15",
-          "time": "8:15 PM",
-          "hour": 20.25,
-          "temp": 22,
-          "feels": 22,
-          "humidity": 64,
-          "label": "Clear sky",
-          "icon": "🌙"
+          "iso": "2026-12-25T00:45",
+          "time": "12:45 AM",
+          "hour": 0.75,
+          "temp": 20,
+          "feels": 21,
+          "humidity": 75,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
-        "high": 26,
-        "low": 18,
+        "high": 27,
+        "low": 17,
         "rain": 0,
-        "uv": 6.4,
+        "uv": 5.9,
         "periods": [
           {
             "name": "Morning",
@@ -734,17 +575,17 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 26,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 27,
             "rain": 0
           },
           {
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 23,
             "rain": 0
           },
@@ -758,35 +599,7 @@
             "rain": 0
           }
         ],
-        "log": {
-          "Morning": {
-            "iso": "2026-12-24T11:30",
-            "time": "11:30 AM",
-            "temp": 25,
-            "feels": 26,
-            "humidity": 55,
-            "label": "Clear sky",
-            "icon": "☀️"
-          },
-          "Afternoon": {
-            "iso": "2026-12-24T13:15",
-            "time": "1:15 PM",
-            "temp": 26,
-            "feels": 27,
-            "humidity": 46,
-            "label": "Clear sky",
-            "icon": "☀️"
-          },
-          "Evening": {
-            "iso": "2026-12-24T20:15",
-            "time": "8:15 PM",
-            "temp": 22,
-            "feels": 22,
-            "humidity": 64,
-            "label": "Clear sky",
-            "icon": "🌙"
-          }
-        }
+        "log": {}
       },
       {
         "key": "office",
@@ -795,19 +608,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-24T20:15",
-          "time": "8:15 PM",
-          "hour": 20.25,
-          "temp": 22,
-          "feels": 23,
-          "humidity": 61,
-          "label": "Clear sky",
-          "icon": "🌙"
+          "iso": "2026-12-25T00:45",
+          "time": "12:45 AM",
+          "hour": 0.75,
+          "temp": 20,
+          "feels": 21,
+          "humidity": 72,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
-        "high": 27,
+        "high": 28,
         "low": 18,
         "rain": 0,
-        "uv": 6.4,
+        "uv": 5.85,
         "periods": [
           {
             "name": "Morning",
@@ -822,8 +635,8 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 27,
             "rain": 0
           },
@@ -831,9 +644,9 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 23,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 24,
             "rain": 0
           },
           {
@@ -846,35 +659,7 @@
             "rain": 0
           }
         ],
-        "log": {
-          "Morning": {
-            "iso": "2026-12-24T11:30",
-            "time": "11:30 AM",
-            "temp": 25,
-            "feels": 26,
-            "humidity": 50,
-            "label": "Clear sky",
-            "icon": "☀️"
-          },
-          "Afternoon": {
-            "iso": "2026-12-24T13:15",
-            "time": "1:15 PM",
-            "temp": 27,
-            "feels": 27,
-            "humidity": 41,
-            "label": "Clear sky",
-            "icon": "☀️"
-          },
-          "Evening": {
-            "iso": "2026-12-24T20:15",
-            "time": "8:15 PM",
-            "temp": 22,
-            "feels": 23,
-            "humidity": 61,
-            "label": "Clear sky",
-            "icon": "🌙"
-          }
-        }
+        "log": {}
       }
     ]
   }
