@@ -2,14 +2,14 @@
   "sign": "Taurus",
   "date_ist": "Friday, 25 December 2026",
   "date_key": "2026-12-25",
-  "fetched_ist": "25 Dec 2026, 12:56 AM IST",
+  "fetched_ist": "25 Dec 2026, 02:28 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "24-12-2026",
-      "text": null
+      "ok": true,
+      "source_date": "25-12-2026",
+      "text": "Ganesha predicts that you will work extremely hard to meet your targets today. The dividends may not be what you anticipated, but do not let that bog you down. There will be no cause for anxiety or trouble today, says Ganesha."
     },
     {
       "name": "Horoscope.com",
@@ -54,6 +54,14 @@
     ],
     "heads": [
       {
+        "t": "Ganesha predicts that you will work extremely hard to meet your targets today.",
+        "src": "GaneshaSpeaks"
+      },
+      {
+        "t": "There will be no cause for anxiety or trouble today, says Ganesha.",
+        "src": "GaneshaSpeaks"
+      },
+      {
         "t": "The planning and hard work you've contributed recently is finally paying off.",
         "src": "Horoscope.com"
       }
@@ -64,12 +72,21 @@
     "career": {
       "readings": [
         {
+          "text": "Haste makes waste, says Ganesha. Avoid being impulsive and take stock of a situation before you arrive at any conclusion. A to-do list, made with your priorities topping it, can help you get nearer to your career goal, feels Ganesha.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "Use the wisdom of others to help you make the final push on a project that you are hoping to complete soon. You may have exhausted your own ideas. Now is the time to draw on the ideas of someone new. A fresh perspective is all you need.",
           "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
       "bits": [
+        {
+          "t": "Ganesha predicts that you will work extremely hard to meet your targets today.",
+          "src": "GaneshaSpeaks"
+        },
         {
           "t": "The planning and hard work you've contributed recently is finally paying off.",
           "src": "Horoscope.com"
@@ -78,6 +95,11 @@
     },
     "money": {
       "readings": [
+        {
+          "text": "During the first half of the day you will be after money, feels Ganesha. At least money matters will be uppermost in your mind. Your efforts will be directed towards maintaining financial status quo.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
         {
           "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
@@ -88,6 +110,11 @@
     },
     "health": {
       "readings": [
+        {
+          "text": "This day will be dedicated to your health and well-being. You shall now realise that junk food is good for your taste buds, but it upsets your digestive system. Improve your diet – have fresh fruits and vegetables to stay fit.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
         {
           "text": "Today's planetary configuration emphasizes your emotions. If you set the stage properly, this aspect allows you to see into your mind more clearly. Set the stage with yoga, rest, exercise, and mindful eating. Allow yourself to know what you've been avoiding - ask for awareness so that you can progress along your path. It's important to eschew all inner judgment. The self cannot make itself known amid judgment. Don’t say anything to about yourself you wouldn’t say about a friend.",
           "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
@@ -109,8 +136,8 @@
   "lucky": [
     {
       "src": "GaneshaSpeaks",
-      "number": "5",
-      "color": "Cream"
+      "number": "8",
+      "color": "Emerald Green"
     },
     {
       "src": "AstroSage",
@@ -233,14 +260,30 @@
     "ganesha": {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "24-12-2026",
-      "text": null,
+      "ok": true,
+      "source_date": "25-12-2026",
+      "text": "Ganesha predicts that you will work extremely hard to meet your targets today. The dividends may not be what you anticipated, but do not let that bog you down. There will be no cause for anxiety or trouble today, says Ganesha. Partnership matters may end up in a cat and mouse chase.",
       "lucky": {
-        "number": "5",
-        "color": "Cream"
+        "number": "8",
+        "color": "Emerald Green"
       },
-      "areas": {}
+      "areas": {
+        "health": {
+          "text": "This day will be dedicated to your health and well-being. You shall now realise that junk food is good for your taste buds, but it upsets your digestive system. Improve your diet – have fresh fruits and vegetables to stay fit.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "money": {
+          "text": "During the first half of the day you will be after money, feels Ganesha. At least money matters will be uppermost in your mind. Your efforts will be directed towards maintaining financial status quo.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "career": {
+          "text": "Haste makes waste, says Ganesha. Avoid being impulsive and take stock of a situation before you arrive at any conclusion. A to-do list, made with your priorities topping it, can help you get nearer to your career goal, feels Ganesha.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        }
+      }
     },
     "hc_general": {
       "text": "This is a terrific day for you, Taurus. You will feel a greater sense of appreciation and respect for the people around you. The planning and hard work you've contributed recently is finally paying off. People are likely to arrive at your level of thinking. You'll find you can connect on a very productive level. Your emotions are under control and your thoughts crystal clear.",
@@ -311,9 +354,9 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-25T00:45",
-        "time": "12:45 AM",
-        "hour": 0.75,
+        "iso": "2026-12-25T02:15",
+        "time": "2:15 AM",
+        "hour": 2.25,
         "temp": 20,
         "feels": 21,
         "humidity": 75,
@@ -321,7 +364,7 @@
         "icon": "☁️"
       },
       "high": 27,
-      "low": 17,
+      "low": 18,
       "rain": 0,
       "uv": 5.9,
       "periods": [
@@ -329,8 +372,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 21,
           "rain": 0
         },
@@ -338,8 +381,8 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 27,
           "rain": 0
         },
@@ -347,8 +390,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 23,
           "rain": 0
         },
@@ -356,9 +399,9 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 20,
+          "icon": "⛅",
+          "label": "Partly cloudy",
+          "temp": 19,
           "rain": 0
         }
       ],
@@ -372,12 +415,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-25T00:45",
-        "time": "12:45 AM",
-        "hour": 0.75,
+        "iso": "2026-12-25T02:15",
+        "time": "2:15 AM",
+        "hour": 2.25,
         "temp": 20,
         "feels": 21,
-        "humidity": 72,
+        "humidity": 74,
         "label": "Cloudy",
         "icon": "☁️"
       },
@@ -390,18 +433,18 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 21,
+          "icon": "⛅",
+          "label": "Partly cloudy",
+          "temp": 22,
           "rain": 0
         },
         {
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 27,
+          "icon": "⛅",
+          "label": "Partly cloudy",
+          "temp": 28,
           "rain": 0
         },
         {
@@ -417,9 +460,9 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 20,
+          "icon": "⛅",
+          "label": "Partly cloudy",
+          "temp": 19,
           "rain": 0
         }
       ],
@@ -548,9 +591,9 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-25T00:45",
-          "time": "12:45 AM",
-          "hour": 0.75,
+          "iso": "2026-12-25T02:15",
+          "time": "2:15 AM",
+          "hour": 2.25,
           "temp": 20,
           "feels": 21,
           "humidity": 75,
@@ -558,7 +601,7 @@
           "icon": "☁️"
         },
         "high": 27,
-        "low": 17,
+        "low": 18,
         "rain": 0,
         "uv": 5.9,
         "periods": [
@@ -566,8 +609,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 21,
             "rain": 0
           },
@@ -575,8 +618,8 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 27,
             "rain": 0
           },
@@ -584,8 +627,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 23,
             "rain": 0
           },
@@ -593,9 +636,9 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 20,
+            "icon": "⛅",
+            "label": "Partly cloudy",
+            "temp": 19,
             "rain": 0
           }
         ],
@@ -608,12 +651,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-25T00:45",
-          "time": "12:45 AM",
-          "hour": 0.75,
+          "iso": "2026-12-25T02:15",
+          "time": "2:15 AM",
+          "hour": 2.25,
           "temp": 20,
           "feels": 21,
-          "humidity": 72,
+          "humidity": 74,
           "label": "Cloudy",
           "icon": "☁️"
         },
@@ -626,18 +669,18 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 21,
+            "icon": "⛅",
+            "label": "Partly cloudy",
+            "temp": 22,
             "rain": 0
           },
           {
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 27,
+            "icon": "⛅",
+            "label": "Partly cloudy",
+            "temp": 28,
             "rain": 0
           },
           {
@@ -653,9 +696,9 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 20,
+            "icon": "⛅",
+            "label": "Partly cloudy",
+            "temp": 19,
             "rain": 0
           }
         ],
