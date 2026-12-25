@@ -2,14 +2,14 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 26 December 2026",
   "date_key": "2026-12-26",
-  "fetched_ist": "26 Dec 2026, 12:44 AM IST",
+  "fetched_ist": "26 Dec 2026, 02:32 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "25-12-2026",
-      "text": null
+      "ok": true,
+      "source_date": "26-12-2026",
+      "text": "On the down side, your negativity may lead to mediocre results. You are a fire-fighter when it comes to others’ problems, but can forget digging a well for your own home, says Ganesha."
     },
     {
       "name": "Horoscope.com",
@@ -54,6 +54,10 @@
     ],
     "heads": [
       {
+        "t": "You are a fire-fighter when it comes to others’ problems, but can forget digging a well for your own home, says Ganesha.",
+        "src": "GaneshaSpeaks"
+      },
+      {
         "t": "Otherwise, you may miss out on some of the best things life has to offer!",
         "src": "Horoscope.com"
       },
@@ -73,6 +77,11 @@
     "career": {
       "readings": [
         {
+          "text": "Your wit and creativity will impress your boss today. Good news that the routine tasks will bore you and you will try to be innovative in your projects. Ganesha advises you to understand the intricacies of any task so that you can master it easily.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        {
           "text": "Patience will be required to deal with someone who doesn't have as much foresight as you do. When push comes to shove, don't be afraid to pull out your arsenal of facts that you have slowly and diligently been collecting. You will triumph.",
           "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
           "src": "Horoscope.com"
@@ -82,6 +91,11 @@
     },
     "money": {
       "readings": [
+        {
+          "text": "Ganesha feels that you will remain satisfied with what you are earning, which will also give you peace of mind. Investing too much effort or time in anything else is not likely to benefit you.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
         {
           "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
@@ -97,6 +111,11 @@
     },
     "health": {
       "readings": [
+        {
+          "text": "You will be in good health today. Besides, you may also need to take necessary actions on pending tasks. You could get closer to people whom you like which may further have a positive impact on your health. Avoid taking heavy workload.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
         {
           "text": "Quite often one can hear you complain about not knowing which voice to listen to. There is no \"right\" or \"wrong\", but you, among other signs, are often fooled into thinking so. This is really the main issue for you: accepting the uncertainty in life. To help you acquire security in this insecure world, it is important to ground yourself in a consistent exercise regimen. The benefit is psychological as well as physical. Consistency and discipline will set you free!",
           "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
@@ -118,8 +137,8 @@
   "lucky": [
     {
       "src": "GaneshaSpeaks",
-      "number": "8",
-      "color": "Emerald Green"
+      "number": "4",
+      "color": "Pastel Pink"
     },
     {
       "src": "AstroSage",
@@ -242,14 +261,30 @@
     "ganesha": {
       "name": "GaneshaSpeaks",
       "url": "https://www.ganeshaspeaks.com/horoscopes/daily-horoscope/taurus/",
-      "ok": false,
-      "source_date": "25-12-2026",
-      "text": null,
+      "ok": true,
+      "source_date": "26-12-2026",
+      "text": "There is a strong possibility of receptivity and sensitivity in your love life. On the down side, your negativity may lead to mediocre results. You are a fire-fighter when it comes to others’ problems, but can forget digging a well for your own home, says Ganesha.",
       "lucky": {
-        "number": "8",
-        "color": "Emerald Green"
+        "number": "4",
+        "color": "Pastel Pink"
       },
-      "areas": {}
+      "areas": {
+        "health": {
+          "text": "You will be in good health today. Besides, you may also need to take necessary actions on pending tasks. You could get closer to people whom you like which may further have a positive impact on your health. Avoid taking heavy workload.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-health-and-well-being-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "money": {
+          "text": "Ganesha feels that you will remain satisfied with what you are earning, which will also give you peace of mind. Investing too much effort or time in anything else is not likely to benefit you.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-money-and-finance-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        },
+        "career": {
+          "text": "Your wit and creativity will impress your boss today. Good news that the routine tasks will bore you and you will try to be innovative in your projects. Ganesha advises you to understand the intricacies of any task so that you can master it easily.",
+          "url": "https://www.ganeshaspeaks.com/horoscopes/daily-career-and-business-horoscope/taurus/",
+          "src": "GaneshaSpeaks"
+        }
+      }
     },
     "hc_general": {
       "text": "You can start your day without all the usual planning. Be free to discover your day as it unfolds. This might feel like it's against your nature, but it's good for you to enjoy life's sometimes arbitrary nature every once in a while. Otherwise, you may miss out on some of the best things life has to offer!",
@@ -320,80 +355,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-26T00:30",
-        "time": "12:30 AM",
-        "hour": 0.5,
-        "temp": 20,
+        "iso": "2026-12-26T02:30",
+        "time": "2:30 AM",
+        "hour": 2.5,
+        "temp": 19,
         "feels": 20,
-        "humidity": 67,
-        "label": "Clear sky",
-        "icon": "🌙"
+        "humidity": 77,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 27,
       "low": 17,
       "rain": 0,
       "uv": 5.75,
-      "periods": [
-        {
-          "name": "Morning",
-          "from": 6,
-          "to": 12,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 20,
-          "rain": 0
-        },
-        {
-          "name": "Afternoon",
-          "from": 12,
-          "to": 17,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 26,
-          "rain": 0
-        },
-        {
-          "name": "Evening",
-          "from": 17,
-          "to": 21,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 23,
-          "rain": 0
-        },
-        {
-          "name": "Night",
-          "from": 21,
-          "to": 30,
-          "icon": "🌦️",
-          "label": "Light drizzle",
-          "temp": 20,
-          "rain": 4
-        }
-      ],
-      "log": {}
-    },
-    "wxlog_home": {},
-    "wx_office": {
-      "key": "office",
-      "name": "Office",
-      "area": "",
-      "label": "Cloudy",
-      "icon": "☁️",
-      "now": {
-        "iso": "2026-12-26T00:30",
-        "time": "12:30 AM",
-        "hour": 0.5,
-        "temp": 20,
-        "feels": 20,
-        "humidity": 69,
-        "label": "Clear sky",
-        "icon": "🌙"
-      },
-      "high": 28,
-      "low": 17,
-      "rain": 0,
-      "uv": 6.05,
       "periods": [
         {
           "name": "Morning",
@@ -417,9 +391,9 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
-          "temp": 23,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 24,
           "rain": 0
         },
         {
@@ -428,7 +402,68 @@
           "to": 30,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 20,
+          "temp": 21,
+          "rain": 4
+        }
+      ],
+      "log": {}
+    },
+    "wxlog_home": {},
+    "wx_office": {
+      "key": "office",
+      "name": "Office",
+      "area": "",
+      "label": "Cloudy",
+      "icon": "☁️",
+      "now": {
+        "iso": "2026-12-26T02:30",
+        "time": "2:30 AM",
+        "hour": 2.5,
+        "temp": 19,
+        "feels": 20,
+        "humidity": 77,
+        "label": "Cloudy",
+        "icon": "☁️"
+      },
+      "high": 28,
+      "low": 17,
+      "rain": 0,
+      "uv": 6.05,
+      "periods": [
+        {
+          "name": "Morning",
+          "from": 6,
+          "to": 12,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 21,
+          "rain": 0
+        },
+        {
+          "name": "Afternoon",
+          "from": 12,
+          "to": 17,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 28,
+          "rain": 0
+        },
+        {
+          "name": "Evening",
+          "from": 17,
+          "to": 21,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 24,
+          "rain": 0
+        },
+        {
+          "name": "Night",
+          "from": 21,
+          "to": 30,
+          "icon": "🌦️",
+          "label": "Light drizzle",
+          "temp": 21,
           "rain": 4
         }
       ],
@@ -551,79 +586,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-26T00:30",
-          "time": "12:30 AM",
-          "hour": 0.5,
-          "temp": 20,
+          "iso": "2026-12-26T02:30",
+          "time": "2:30 AM",
+          "hour": 2.5,
+          "temp": 19,
           "feels": 20,
-          "humidity": 67,
-          "label": "Clear sky",
-          "icon": "🌙"
+          "humidity": 77,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 27,
         "low": 17,
         "rain": 0,
         "uv": 5.75,
-        "periods": [
-          {
-            "name": "Morning",
-            "from": 6,
-            "to": 12,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 20,
-            "rain": 0
-          },
-          {
-            "name": "Afternoon",
-            "from": 12,
-            "to": 17,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 26,
-            "rain": 0
-          },
-          {
-            "name": "Evening",
-            "from": 17,
-            "to": 21,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 23,
-            "rain": 0
-          },
-          {
-            "name": "Night",
-            "from": 21,
-            "to": 30,
-            "icon": "🌦️",
-            "label": "Light drizzle",
-            "temp": 20,
-            "rain": 4
-          }
-        ],
-        "log": {}
-      },
-      {
-        "key": "office",
-        "name": "Office",
-        "area": "",
-        "label": "Cloudy",
-        "icon": "☁️",
-        "now": {
-          "iso": "2026-12-26T00:30",
-          "time": "12:30 AM",
-          "hour": 0.5,
-          "temp": 20,
-          "feels": 20,
-          "humidity": 69,
-          "label": "Clear sky",
-          "icon": "🌙"
-        },
-        "high": 28,
-        "low": 17,
-        "rain": 0,
-        "uv": 6.05,
         "periods": [
           {
             "name": "Morning",
@@ -647,9 +622,9 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 23,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 24,
             "rain": 0
           },
           {
@@ -658,7 +633,67 @@
             "to": 30,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 20,
+            "temp": 21,
+            "rain": 4
+          }
+        ],
+        "log": {}
+      },
+      {
+        "key": "office",
+        "name": "Office",
+        "area": "",
+        "label": "Cloudy",
+        "icon": "☁️",
+        "now": {
+          "iso": "2026-12-26T02:30",
+          "time": "2:30 AM",
+          "hour": 2.5,
+          "temp": 19,
+          "feels": 20,
+          "humidity": 77,
+          "label": "Cloudy",
+          "icon": "☁️"
+        },
+        "high": 28,
+        "low": 17,
+        "rain": 0,
+        "uv": 6.05,
+        "periods": [
+          {
+            "name": "Morning",
+            "from": 6,
+            "to": 12,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 21,
+            "rain": 0
+          },
+          {
+            "name": "Afternoon",
+            "from": 12,
+            "to": 17,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 28,
+            "rain": 0
+          },
+          {
+            "name": "Evening",
+            "from": 17,
+            "to": 21,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 24,
+            "rain": 0
+          },
+          {
+            "name": "Night",
+            "from": 21,
+            "to": 30,
+            "icon": "🌦️",
+            "label": "Light drizzle",
+            "temp": 21,
             "rain": 4
           }
         ],
