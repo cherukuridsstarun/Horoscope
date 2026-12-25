@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 25 December 2026",
   "date_key": "2026-12-25",
-  "fetched_ist": "25 Dec 2026, 11:41 AM IST",
+  "fetched_ist": "25 Dec 2026, 01:45 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 25, 2026",
       "text": "This is a terrific day for you, Taurus. You will feel a greater sense of appreciation and respect for the people around you. The planning and hard work you've contributed recently is finally paying off. People are likely to arrive at your level of thinking. You'll find you can connect on a very productive level. Your emotions are under control and your thoughts crystal clear."
@@ -78,7 +78,7 @@
         },
         {
           "text": "Use the wisdom of others to help you make the final push on a project that you are hoping to complete soon. You may have exhausted your own ideas. Now is the time to draw on the ideas of someone new. A fresh perspective is all you need.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -117,7 +117,7 @@
         },
         {
           "text": "Today's planetary configuration emphasizes your emotions. If you set the stage properly, this aspect allows you to see into your mind more clearly. Set the stage with yoga, rest, exercise, and mindful eating. Allow yourself to know what you've been avoiding - ask for awareness so that you can progress along your path. It's important to eschew all inner judgment. The self cannot make itself known amid judgment. Don’t say anything to about yourself you wouldn’t say about a friend.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -288,17 +288,17 @@
     "hc_general": {
       "text": "This is a terrific day for you, Taurus. You will feel a greater sense of appreciation and respect for the people around you. The planning and hard work you've contributed recently is finally paying off. People are likely to arrive at your level of thinking. You'll find you can connect on a very productive level. Your emotions are under control and your thoughts crystal clear.",
       "date": "Dec 25, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Use the wisdom of others to help you make the final push on a project that you are hoping to complete soon. You may have exhausted your own ideas. Now is the time to draw on the ideas of someone new. A fresh perspective is all you need.",
       "date": "Dec 25, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Today's planetary configuration emphasizes your emotions. If you set the stage properly, this aspect allows you to see into your mind more clearly. Set the stage with yoga, rest, exercise, and mindful eating. Allow yourself to know what you've been avoiding - ask for awareness so that you can progress along your path. It's important to eschew all inner judgment. The self cannot make itself known amid judgment. Be your own best friend by practicing unconditional self-love. Don’t say anything to about yourself you wouldn’t say about a friend.",
       "date": "Dec 25, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
@@ -354,12 +354,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-25T11:30",
-        "time": "11:30 AM",
-        "hour": 11.5,
-        "temp": 25,
+        "iso": "2026-12-25T13:45",
+        "time": "1:45 PM",
+        "hour": 13.75,
+        "temp": 27,
         "feels": 25,
-        "humidity": 45,
+        "humidity": 32,
         "label": "Partly cloudy",
         "icon": "⛅"
       },
@@ -390,8 +390,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "🌤️",
-          "label": "Mostly clear",
+          "icon": "☀️",
+          "label": "Clear sky",
           "temp": 23,
           "rain": 0
         },
@@ -414,6 +414,15 @@
           "humidity": 45,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Afternoon": {
+          "iso": "2026-12-25T13:45",
+          "time": "1:45 PM",
+          "temp": 27,
+          "feels": 25,
+          "humidity": 32,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -426,6 +435,15 @@
         "humidity": 45,
         "label": "Partly cloudy",
         "icon": "⛅"
+      },
+      "Afternoon": {
+        "iso": "2026-12-25T13:45",
+        "time": "1:45 PM",
+        "temp": 27,
+        "feels": 25,
+        "humidity": 32,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "wx_office": {
@@ -435,12 +453,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-25T11:30",
-        "time": "11:30 AM",
-        "hour": 11.5,
-        "temp": 26,
+        "iso": "2026-12-25T13:45",
+        "time": "1:45 PM",
+        "hour": 13.75,
+        "temp": 28,
         "feels": 26,
-        "humidity": 43,
+        "humidity": 25,
         "label": "Partly cloudy",
         "icon": "⛅"
       },
@@ -453,8 +471,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 21,
           "rain": 0
         },
@@ -471,8 +489,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 23,
           "rain": 0
         },
@@ -495,6 +513,15 @@
           "humidity": 43,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Afternoon": {
+          "iso": "2026-12-25T13:45",
+          "time": "1:45 PM",
+          "temp": 28,
+          "feels": 26,
+          "humidity": 25,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -505,6 +532,15 @@
         "temp": 26,
         "feels": 26,
         "humidity": 43,
+        "label": "Partly cloudy",
+        "icon": "⛅"
+      },
+      "Afternoon": {
+        "iso": "2026-12-25T13:45",
+        "time": "1:45 PM",
+        "temp": 28,
+        "feels": 26,
+        "humidity": 25,
         "label": "Partly cloudy",
         "icon": "⛅"
       }
@@ -631,12 +667,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-25T11:30",
-          "time": "11:30 AM",
-          "hour": 11.5,
-          "temp": 25,
+          "iso": "2026-12-25T13:45",
+          "time": "1:45 PM",
+          "hour": 13.75,
+          "temp": 27,
           "feels": 25,
-          "humidity": 45,
+          "humidity": 32,
           "label": "Partly cloudy",
           "icon": "⛅"
         },
@@ -667,8 +703,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "🌤️",
-            "label": "Mostly clear",
+            "icon": "☀️",
+            "label": "Clear sky",
             "temp": 23,
             "rain": 0
           },
@@ -691,6 +727,15 @@
             "humidity": 45,
             "label": "Partly cloudy",
             "icon": "⛅"
+          },
+          "Afternoon": {
+            "iso": "2026-12-25T13:45",
+            "time": "1:45 PM",
+            "temp": 27,
+            "feels": 25,
+            "humidity": 32,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       },
@@ -701,12 +746,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-25T11:30",
-          "time": "11:30 AM",
-          "hour": 11.5,
-          "temp": 26,
+          "iso": "2026-12-25T13:45",
+          "time": "1:45 PM",
+          "hour": 13.75,
+          "temp": 28,
           "feels": 26,
-          "humidity": 43,
+          "humidity": 25,
           "label": "Partly cloudy",
           "icon": "⛅"
         },
@@ -719,8 +764,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 21,
             "rain": 0
           },
@@ -737,8 +782,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 23,
             "rain": 0
           },
@@ -759,6 +804,15 @@
             "temp": 26,
             "feels": 26,
             "humidity": 43,
+            "label": "Partly cloudy",
+            "icon": "⛅"
+          },
+          "Afternoon": {
+            "iso": "2026-12-25T13:45",
+            "time": "1:45 PM",
+            "temp": 28,
+            "feels": 26,
+            "humidity": 25,
             "label": "Partly cloudy",
             "icon": "⛅"
           }
