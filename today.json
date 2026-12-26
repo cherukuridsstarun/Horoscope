@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 26 December 2026",
   "date_key": "2026-12-26",
-  "fetched_ist": "26 Dec 2026, 01:24 PM IST",
+  "fetched_ist": "26 Dec 2026, 07:38 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 26, 2026",
       "text": "You can start your day without all the usual planning. Be free to discover your day as it unfolds. This might feel like it's against your nature, but it's good for you to enjoy life's sometimes arbitrary nature every once in a while. Otherwise, you may miss out on some of the best things life has to offer!"
@@ -83,7 +83,7 @@
         },
         {
           "text": "Patience will be required to deal with someone who doesn't have as much foresight as you do. When push comes to shove, don't be afraid to pull out your arsenal of facts that you have slowly and diligently been collecting. You will triumph.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -118,7 +118,7 @@
         },
         {
           "text": "Quite often one can hear you complain about not knowing which voice to listen to. There is no \"right\" or \"wrong\", but you, among other signs, are often fooled into thinking so. This is really the main issue for you: accepting the uncertainty in life. To help you acquire security in this insecure world, it is important to ground yourself in a consistent exercise regimen. The benefit is psychological as well as physical. Consistency and discipline will set you free!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -289,17 +289,17 @@
     "hc_general": {
       "text": "You can start your day without all the usual planning. Be free to discover your day as it unfolds. This might feel like it's against your nature, but it's good for you to enjoy life's sometimes arbitrary nature every once in a while. Otherwise, you may miss out on some of the best things life has to offer!",
       "date": "Dec 26, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Patience will be required to deal with someone who doesn't have as much foresight as you do. When push comes to shove, don't be afraid to pull out your arsenal of facts that you have slowly and diligently been collecting. You will triumph.",
       "date": "Dec 26, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Quite often one can hear you complain about not knowing which voice to listen to. There is no \"right\" or \"wrong\", but you, among other signs, are often fooled into thinking so. This is really the main issue for you: accepting the uncertainty in life. To help you acquire security in this insecure world, it is important to ground yourself in a consistent exercise regimen. The benefit is psychological as well as physical. Consistency and discipline will set you free!",
       "date": "Dec 26, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
@@ -355,19 +355,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-26T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 27,
-        "feels": 27,
-        "humidity": 34,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2026-12-26T19:30",
+        "time": "7:30 PM",
+        "hour": 19.5,
+        "temp": 23,
+        "feels": 24,
+        "humidity": 61,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 27,
       "low": 17,
       "rain": 0,
-      "uv": 5.85,
+      "uv": 6.0,
       "periods": [
         {
           "name": "Morning",
@@ -375,7 +375,7 @@
           "to": 12,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 21,
+          "temp": 20,
           "rain": 0
         },
         {
@@ -384,7 +384,7 @@
           "to": 17,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 27,
+          "temp": 26,
           "rain": 0
         },
         {
@@ -403,7 +403,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 21,
-          "rain": 4
+          "rain": 0
         }
       ],
       "log": {
@@ -424,6 +424,15 @@
           "humidity": 34,
           "label": "Mostly clear",
           "icon": "🌤️"
+        },
+        "Evening": {
+          "iso": "2026-12-26T19:30",
+          "time": "7:30 PM",
+          "temp": 23,
+          "feels": 24,
+          "humidity": 61,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -445,6 +454,15 @@
         "humidity": 34,
         "label": "Mostly clear",
         "icon": "🌤️"
+      },
+      "Evening": {
+        "iso": "2026-12-26T19:30",
+        "time": "7:30 PM",
+        "temp": 23,
+        "feels": 24,
+        "humidity": 61,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -454,19 +472,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-26T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 28,
-        "feels": 27,
-        "humidity": 27,
+        "iso": "2026-12-26T19:30",
+        "time": "7:30 PM",
+        "hour": 19.5,
+        "temp": 24,
+        "feels": 24,
+        "humidity": 56,
         "label": "Cloudy",
         "icon": "☁️"
       },
-      "high": 28,
+      "high": 27,
       "low": 17,
       "rain": 0,
-      "uv": 5.7,
+      "uv": 6.0,
       "periods": [
         {
           "name": "Morning",
@@ -483,7 +501,7 @@
           "to": 17,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 28,
+          "temp": 26,
           "rain": 0
         },
         {
@@ -499,10 +517,10 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "☁️",
-          "label": "Cloudy",
+          "icon": "🌦️",
+          "label": "Light drizzle",
           "temp": 21,
-          "rain": 4
+          "rain": 0
         }
       ],
       "log": {
@@ -521,6 +539,15 @@
           "temp": 28,
           "feels": 27,
           "humidity": 27,
+          "label": "Cloudy",
+          "icon": "☁️"
+        },
+        "Evening": {
+          "iso": "2026-12-26T19:30",
+          "time": "7:30 PM",
+          "temp": 24,
+          "feels": 24,
+          "humidity": 56,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -542,6 +569,15 @@
         "temp": 28,
         "feels": 27,
         "humidity": 27,
+        "label": "Cloudy",
+        "icon": "☁️"
+      },
+      "Evening": {
+        "iso": "2026-12-26T19:30",
+        "time": "7:30 PM",
+        "temp": 24,
+        "feels": 24,
+        "humidity": 56,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -662,19 +698,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-26T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 27,
-          "feels": 27,
-          "humidity": 34,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2026-12-26T19:30",
+          "time": "7:30 PM",
+          "hour": 19.5,
+          "temp": 23,
+          "feels": 24,
+          "humidity": 61,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 27,
         "low": 17,
         "rain": 0,
-        "uv": 5.85,
+        "uv": 6.0,
         "periods": [
           {
             "name": "Morning",
@@ -682,7 +718,7 @@
             "to": 12,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 21,
+            "temp": 20,
             "rain": 0
           },
           {
@@ -691,7 +727,7 @@
             "to": 17,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 27,
+            "temp": 26,
             "rain": 0
           },
           {
@@ -710,7 +746,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 21,
-            "rain": 4
+            "rain": 0
           }
         ],
         "log": {
@@ -731,6 +767,15 @@
             "humidity": 34,
             "label": "Mostly clear",
             "icon": "🌤️"
+          },
+          "Evening": {
+            "iso": "2026-12-26T19:30",
+            "time": "7:30 PM",
+            "temp": 23,
+            "feels": 24,
+            "humidity": 61,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -741,19 +786,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-26T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 28,
-          "feels": 27,
-          "humidity": 27,
+          "iso": "2026-12-26T19:30",
+          "time": "7:30 PM",
+          "hour": 19.5,
+          "temp": 24,
+          "feels": 24,
+          "humidity": 56,
           "label": "Cloudy",
           "icon": "☁️"
         },
-        "high": 28,
+        "high": 27,
         "low": 17,
         "rain": 0,
-        "uv": 5.7,
+        "uv": 6.0,
         "periods": [
           {
             "name": "Morning",
@@ -770,7 +815,7 @@
             "to": 17,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 28,
+            "temp": 26,
             "rain": 0
           },
           {
@@ -786,10 +831,10 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "☁️",
-            "label": "Cloudy",
+            "icon": "🌦️",
+            "label": "Light drizzle",
             "temp": 21,
-            "rain": 4
+            "rain": 0
           }
         ],
         "log": {
@@ -808,6 +853,15 @@
             "temp": 28,
             "feels": 27,
             "humidity": 27,
+            "label": "Cloudy",
+            "icon": "☁️"
+          },
+          "Evening": {
+            "iso": "2026-12-26T19:30",
+            "time": "7:30 PM",
+            "temp": 24,
+            "feels": 24,
+            "humidity": 56,
             "label": "Cloudy",
             "icon": "☁️"
           }
