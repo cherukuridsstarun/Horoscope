@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 26 December 2026",
   "date_key": "2026-12-26",
-  "fetched_ist": "26 Dec 2026, 07:38 PM IST",
+  "fetched_ist": "26 Dec 2026, 11:27 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -355,18 +355,18 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-26T19:30",
-        "time": "7:30 PM",
-        "hour": 19.5,
-        "temp": 23,
-        "feels": 24,
-        "humidity": 61,
+        "iso": "2026-12-26T23:15",
+        "time": "11:15 PM",
+        "hour": 23.25,
+        "temp": 21,
+        "feels": 23,
+        "humidity": 72,
         "label": "Cloudy",
         "icon": "☁️"
       },
       "high": 27,
       "low": 17,
-      "rain": 0,
+      "rain": 2,
       "uv": 6.0,
       "periods": [
         {
@@ -403,7 +403,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 21,
-          "rain": 0
+          "rain": 6
         }
       ],
       "log": {
@@ -431,6 +431,15 @@
           "temp": 23,
           "feels": 24,
           "humidity": 61,
+          "label": "Cloudy",
+          "icon": "☁️"
+        },
+        "Night": {
+          "iso": "2026-12-26T23:15",
+          "time": "11:15 PM",
+          "temp": 21,
+          "feels": 23,
+          "humidity": 72,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -463,6 +472,15 @@
         "humidity": 61,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Night": {
+        "iso": "2026-12-26T23:15",
+        "time": "11:15 PM",
+        "temp": 21,
+        "feels": 23,
+        "humidity": 72,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -472,18 +490,18 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-26T19:30",
-        "time": "7:30 PM",
-        "hour": 19.5,
-        "temp": 24,
-        "feels": 24,
-        "humidity": 56,
+        "iso": "2026-12-26T23:15",
+        "time": "11:15 PM",
+        "hour": 23.25,
+        "temp": 22,
+        "feels": 22,
+        "humidity": 68,
         "label": "Cloudy",
         "icon": "☁️"
       },
       "high": 27,
       "low": 17,
-      "rain": 0,
+      "rain": 2,
       "uv": 6.0,
       "periods": [
         {
@@ -520,7 +538,7 @@
           "icon": "🌦️",
           "label": "Light drizzle",
           "temp": 21,
-          "rain": 0
+          "rain": 6
         }
       ],
       "log": {
@@ -548,6 +566,15 @@
           "temp": 24,
           "feels": 24,
           "humidity": 56,
+          "label": "Cloudy",
+          "icon": "☁️"
+        },
+        "Night": {
+          "iso": "2026-12-26T23:15",
+          "time": "11:15 PM",
+          "temp": 22,
+          "feels": 22,
+          "humidity": 68,
           "label": "Cloudy",
           "icon": "☁️"
         }
@@ -578,6 +605,15 @@
         "temp": 24,
         "feels": 24,
         "humidity": 56,
+        "label": "Cloudy",
+        "icon": "☁️"
+      },
+      "Night": {
+        "iso": "2026-12-26T23:15",
+        "time": "11:15 PM",
+        "temp": 22,
+        "feels": 22,
+        "humidity": 68,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -698,18 +734,18 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-26T19:30",
-          "time": "7:30 PM",
-          "hour": 19.5,
-          "temp": 23,
-          "feels": 24,
-          "humidity": 61,
+          "iso": "2026-12-26T23:15",
+          "time": "11:15 PM",
+          "hour": 23.25,
+          "temp": 21,
+          "feels": 23,
+          "humidity": 72,
           "label": "Cloudy",
           "icon": "☁️"
         },
         "high": 27,
         "low": 17,
-        "rain": 0,
+        "rain": 2,
         "uv": 6.0,
         "periods": [
           {
@@ -746,7 +782,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 21,
-            "rain": 0
+            "rain": 6
           }
         ],
         "log": {
@@ -776,6 +812,15 @@
             "humidity": 61,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Night": {
+            "iso": "2026-12-26T23:15",
+            "time": "11:15 PM",
+            "temp": 21,
+            "feels": 23,
+            "humidity": 72,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -786,18 +831,18 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-26T19:30",
-          "time": "7:30 PM",
-          "hour": 19.5,
-          "temp": 24,
-          "feels": 24,
-          "humidity": 56,
+          "iso": "2026-12-26T23:15",
+          "time": "11:15 PM",
+          "hour": 23.25,
+          "temp": 22,
+          "feels": 22,
+          "humidity": 68,
           "label": "Cloudy",
           "icon": "☁️"
         },
         "high": 27,
         "low": 17,
-        "rain": 0,
+        "rain": 2,
         "uv": 6.0,
         "periods": [
           {
@@ -834,7 +879,7 @@
             "icon": "🌦️",
             "label": "Light drizzle",
             "temp": 21,
-            "rain": 0
+            "rain": 6
           }
         ],
         "log": {
@@ -862,6 +907,15 @@
             "temp": 24,
             "feels": 24,
             "humidity": 56,
+            "label": "Cloudy",
+            "icon": "☁️"
+          },
+          "Night": {
+            "iso": "2026-12-26T23:15",
+            "time": "11:15 PM",
+            "temp": 22,
+            "feels": 22,
+            "humidity": 68,
             "label": "Cloudy",
             "icon": "☁️"
           }
