@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Sunday, 27 December 2026",
   "date_key": "2026-12-27",
-  "fetched_ist": "27 Dec 2026, 01:25 PM IST",
+  "fetched_ist": "27 Dec 2026, 08:01 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 27, 2026",
       "text": "As a Taurus, you don't really like to talk about things. Talking just isn't one of your specialties. Everyone has his/her own role, and yours is to take action and create, not talk about doing it. However, the planetary positions today might make you utter a few very deep words. Come on! Tell us a little something about how you feel deep inside!"
@@ -83,7 +83,7 @@
         },
         {
           "text": "Look to foreign markets, foreign companies, and/or foreign people to give you the boost you need. Regardless of what you are working on at this point, you will receive a favorable boost of energy when you turn to another country for the answers.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -130,7 +130,7 @@
         },
         {
           "text": "Keep this in mind - there are big planets out there doing a dance and you are but a fleck of celestial dust! Drop some of your bigger concerns and focus on what you can do today to improve your health (lots of drinking water, daily exercise, rest). A personal sense of well-being is the priority here. Give way to change and the adjustments will be much easier to take; stand in the way of change and you will feel pain and disappointment.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -292,17 +292,17 @@
     "hc_general": {
       "text": "As a Taurus, you don't really like to talk about things. Talking just isn't one of your specialties. Everyone has his/her own role, and yours is to take action and create, not talk about doing it. However, the planetary positions today might make you utter a few very deep words. Come on! Tell us a little something about how you feel deep inside!",
       "date": "Dec 27, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Look to foreign markets, foreign companies, and/or foreign people to give you the boost you need. Regardless of what you are working on at this point, you will receive a favorable boost of energy when you turn to another country for the answers.",
       "date": "Dec 27, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Keep this in mind - there are big planets out there doing a dance and you are but a fleck of celestial dust! Drop some of your bigger concerns and focus on what you can do today to improve your health (lots of drinking water, daily exercise, rest). A personal sense of well-being is the priority here. Give way to change and the adjustments will be much easier to take; stand in the way of change and you will feel pain and disappointment.",
       "date": "Dec 27, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
@@ -358,19 +358,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-27T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 23,
-        "feels": 24,
-        "humidity": 61,
+        "iso": "2026-12-27T20:00",
+        "time": "8:00 PM",
+        "hour": 20.0,
+        "temp": 22,
+        "feels": 22,
+        "humidity": 57,
         "label": "Cloudy",
         "icon": "☁️"
       },
       "high": 24,
       "low": 19,
-      "rain": 16,
-      "uv": 3.85,
+      "rain": 10,
+      "uv": 4.25,
       "periods": [
         {
           "name": "Morning",
@@ -379,7 +379,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 21,
-          "rain": 16
+          "rain": 4
         },
         {
           "name": "Afternoon",
@@ -388,7 +388,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 24,
-          "rain": 16
+          "rain": 10
         },
         {
           "name": "Evening",
@@ -397,7 +397,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 23,
-          "rain": 2
+          "rain": 0
         },
         {
           "name": "Night",
@@ -427,6 +427,15 @@
           "humidity": 61,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Evening": {
+          "iso": "2026-12-27T20:00",
+          "time": "8:00 PM",
+          "temp": 22,
+          "feels": 22,
+          "humidity": 57,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -448,6 +457,15 @@
         "humidity": 61,
         "label": "Cloudy",
         "icon": "☁️"
+      },
+      "Evening": {
+        "iso": "2026-12-27T20:00",
+        "time": "8:00 PM",
+        "temp": 22,
+        "feels": 22,
+        "humidity": 57,
+        "label": "Cloudy",
+        "icon": "☁️"
       }
     },
     "wx_office": {
@@ -457,19 +475,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-27T13:15",
-        "time": "1:15 PM",
-        "hour": 13.25,
-        "temp": 23,
-        "feels": 23,
-        "humidity": 62,
+        "iso": "2026-12-27T20:00",
+        "time": "8:00 PM",
+        "hour": 20.0,
+        "temp": 22,
+        "feels": 22,
+        "humidity": 56,
         "label": "Cloudy",
         "icon": "☁️"
       },
       "high": 24,
       "low": 19,
-      "rain": 16,
-      "uv": 4.0,
+      "rain": 10,
+      "uv": 3.85,
       "periods": [
         {
           "name": "Morning",
@@ -478,7 +496,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 21,
-          "rain": 16
+          "rain": 4
         },
         {
           "name": "Afternoon",
@@ -487,7 +505,7 @@
           "icon": "☁️",
           "label": "Cloudy",
           "temp": 24,
-          "rain": 16
+          "rain": 10
         },
         {
           "name": "Evening",
@@ -495,8 +513,8 @@
           "to": 21,
           "icon": "☁️",
           "label": "Cloudy",
-          "temp": 22,
-          "rain": 2
+          "temp": 23,
+          "rain": 0
         },
         {
           "name": "Night",
@@ -526,6 +544,15 @@
           "humidity": 62,
           "label": "Cloudy",
           "icon": "☁️"
+        },
+        "Evening": {
+          "iso": "2026-12-27T20:00",
+          "time": "8:00 PM",
+          "temp": 22,
+          "feels": 22,
+          "humidity": 56,
+          "label": "Cloudy",
+          "icon": "☁️"
         }
       }
     },
@@ -545,6 +572,15 @@
         "temp": 23,
         "feels": 23,
         "humidity": 62,
+        "label": "Cloudy",
+        "icon": "☁️"
+      },
+      "Evening": {
+        "iso": "2026-12-27T20:00",
+        "time": "8:00 PM",
+        "temp": 22,
+        "feels": 22,
+        "humidity": 56,
         "label": "Cloudy",
         "icon": "☁️"
       }
@@ -665,19 +701,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-27T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 23,
-          "feels": 24,
-          "humidity": 61,
+          "iso": "2026-12-27T20:00",
+          "time": "8:00 PM",
+          "hour": 20.0,
+          "temp": 22,
+          "feels": 22,
+          "humidity": 57,
           "label": "Cloudy",
           "icon": "☁️"
         },
         "high": 24,
         "low": 19,
-        "rain": 16,
-        "uv": 3.85,
+        "rain": 10,
+        "uv": 4.25,
         "periods": [
           {
             "name": "Morning",
@@ -686,7 +722,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 21,
-            "rain": 16
+            "rain": 4
           },
           {
             "name": "Afternoon",
@@ -695,7 +731,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 24,
-            "rain": 16
+            "rain": 10
           },
           {
             "name": "Evening",
@@ -704,7 +740,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 23,
-            "rain": 2
+            "rain": 0
           },
           {
             "name": "Night",
@@ -734,6 +770,15 @@
             "humidity": 61,
             "label": "Cloudy",
             "icon": "☁️"
+          },
+          "Evening": {
+            "iso": "2026-12-27T20:00",
+            "time": "8:00 PM",
+            "temp": 22,
+            "feels": 22,
+            "humidity": 57,
+            "label": "Cloudy",
+            "icon": "☁️"
           }
         }
       },
@@ -744,19 +789,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-27T13:15",
-          "time": "1:15 PM",
-          "hour": 13.25,
-          "temp": 23,
-          "feels": 23,
-          "humidity": 62,
+          "iso": "2026-12-27T20:00",
+          "time": "8:00 PM",
+          "hour": 20.0,
+          "temp": 22,
+          "feels": 22,
+          "humidity": 56,
           "label": "Cloudy",
           "icon": "☁️"
         },
         "high": 24,
         "low": 19,
-        "rain": 16,
-        "uv": 4.0,
+        "rain": 10,
+        "uv": 3.85,
         "periods": [
           {
             "name": "Morning",
@@ -765,7 +810,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 21,
-            "rain": 16
+            "rain": 4
           },
           {
             "name": "Afternoon",
@@ -774,7 +819,7 @@
             "icon": "☁️",
             "label": "Cloudy",
             "temp": 24,
-            "rain": 16
+            "rain": 10
           },
           {
             "name": "Evening",
@@ -782,8 +827,8 @@
             "to": 21,
             "icon": "☁️",
             "label": "Cloudy",
-            "temp": 22,
-            "rain": 2
+            "temp": 23,
+            "rain": 0
           },
           {
             "name": "Night",
@@ -811,6 +856,15 @@
             "temp": 23,
             "feels": 23,
             "humidity": 62,
+            "label": "Cloudy",
+            "icon": "☁️"
+          },
+          "Evening": {
+            "iso": "2026-12-27T20:00",
+            "time": "8:00 PM",
+            "temp": 22,
+            "feels": 22,
+            "humidity": 56,
             "label": "Cloudy",
             "icon": "☁️"
           }
