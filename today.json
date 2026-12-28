@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Monday, 28 December 2026",
   "date_key": "2026-12-28",
-  "fetched_ist": "28 Dec 2026, 12:15 PM IST",
+  "fetched_ist": "28 Dec 2026, 02:26 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 28, 2026",
       "text": "You may tend to be overprotective of the people closest to you, especially children. You may feel you live in a dangerous world in which people don't care about responsibility to one another. But the people you're trying to protect are probably better prepared and adapted to the world than you think, Taurus. They might try to tell you this even if your support is indispensable."
@@ -66,7 +66,7 @@
         },
         {
           "text": "Don't give up on an important project that you have been working on. This project may not be important to anyone else, but it is important to you, so don't let it slip through the cracks. You are likely to make tremendous progress on it today.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -85,7 +85,7 @@
           "src": "GaneshaSpeaks"
         },
         {
-          "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
+          "text": "Think about how to save and invest your hard-earned cash as well as how to bring in more cash overall. Spending a few minutes each day to study IRAs, 401Ks, and other investment vehicles makes you a financial winner in the end. Not that you weren't already, of course. You may have more tied up in your home than you realize.",
           "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2",
           "src": "Horoscope.com · this week"
         }
@@ -110,7 +110,7 @@
         },
         {
           "text": "You want what you want, and you want it now! Today you may experience that quality of yours commonly known as \"impatience.\" The urgency with which you experience certain feelings may overwhelm those around you this week. Try to focus on understanding what you want and putting it into words that let people know how they can help you most. That overpowering celestial energy can be mitigated by language. Another tip: deal with your frustration with a serious workout or on the bike path!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -277,20 +277,20 @@
     "hc_general": {
       "text": "You may tend to be overprotective of the people closest to you, especially children. You may feel you live in a dangerous world in which people don't care about responsibility to one another. But the people you're trying to protect are probably better prepared and adapted to the world than you think, Taurus. They might try to tell you this even if your support is indispensable.",
       "date": "Dec 28, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Don't give up on an important project that you have been working on. This project may not be important to anyone else, but it is important to you, so don't let it slip through the cracks. You are likely to make tremendous progress on it today.",
       "date": "Dec 28, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You want what you want, and you want it now! Today you may experience that quality of yours commonly known as \"impatience.\" The urgency with which you experience certain feelings may overwhelm those around you this week. Try to focus on understanding what you want and putting it into words that let people know how they can help you most. That overpowering celestial energy can be mitigated by language. Another tip: deal with your frustration with a serious workout or on the bike path!",
       "date": "Dec 28, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
-      "text": "This is a good week to be you. You're beautiful inside and out, and you have the means and the inspiration to change what needs to be addressed. All told, you're magnetic. You'll attract opportunities to earn more, influence others, and get your financial needs met in a big way. Take advantage while this energy supports you.",
+      "text": "Think about how to save and invest your hard-earned cash as well as how to bring in more cash overall. Spending a few minutes each day to study IRAs, 401Ks, and other investment vehicles makes you a financial winner in the end. Not that you weren't already, of course. You may have more tied up in your home than you realize.",
       "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=2"
     },
     "ac": {
@@ -343,16 +343,16 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-28T12:15",
-        "time": "12:15 PM",
-        "hour": 12.25,
-        "temp": 26,
+        "iso": "2026-12-28T14:15",
+        "time": "2:15 PM",
+        "hour": 14.25,
+        "temp": 28,
         "feels": 28,
-        "humidity": 51,
-        "label": "Clear sky",
-        "icon": "☀️"
+        "humidity": 45,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       },
-      "high": 27,
+      "high": 28,
       "low": 18,
       "rain": 2,
       "uv": 6.4,
@@ -361,8 +361,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 21,
           "rain": 0
         },
@@ -379,8 +379,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "🌤️",
-          "label": "Mostly clear",
+          "icon": "☀️",
+          "label": "Clear sky",
           "temp": 24,
           "rain": 0
         },
@@ -390,7 +390,7 @@
           "to": 30,
           "icon": "🌙",
           "label": "Clear sky",
-          "temp": 21,
+          "temp": 20,
           "rain": 0
         }
       ],
@@ -405,13 +405,13 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-28T12:15",
-          "time": "12:15 PM",
-          "temp": 26,
+          "iso": "2026-12-28T14:15",
+          "time": "2:15 PM",
+          "temp": 28,
           "feels": 28,
-          "humidity": 51,
-          "label": "Clear sky",
-          "icon": "☀️"
+          "humidity": 45,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         }
       }
     },
@@ -426,13 +426,13 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-28T12:15",
-        "time": "12:15 PM",
-        "temp": 26,
+        "iso": "2026-12-28T14:15",
+        "time": "2:15 PM",
+        "temp": 28,
         "feels": 28,
-        "humidity": 51,
-        "label": "Clear sky",
-        "icon": "☀️"
+        "humidity": 45,
+        "label": "Mostly clear",
+        "icon": "🌤️"
       }
     },
     "wx_office": {
@@ -442,12 +442,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-28T12:15",
-        "time": "12:15 PM",
-        "hour": 12.25,
-        "temp": 27,
-        "feels": 28,
-        "humidity": 45,
+        "iso": "2026-12-28T14:15",
+        "time": "2:15 PM",
+        "hour": 14.25,
+        "temp": 28,
+        "feels": 29,
+        "humidity": 39,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -460,9 +460,9 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 22,
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 21,
           "rain": 0
         },
         {
@@ -504,11 +504,11 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-28T12:15",
-          "time": "12:15 PM",
-          "temp": 27,
-          "feels": 28,
-          "humidity": 45,
+          "iso": "2026-12-28T14:15",
+          "time": "2:15 PM",
+          "temp": 28,
+          "feels": 29,
+          "humidity": 39,
           "label": "Clear sky",
           "icon": "☀️"
         }
@@ -525,11 +525,11 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-28T12:15",
-        "time": "12:15 PM",
-        "temp": 27,
-        "feels": 28,
-        "humidity": 45,
+        "iso": "2026-12-28T14:15",
+        "time": "2:15 PM",
+        "temp": 28,
+        "feels": 29,
+        "humidity": 39,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -650,16 +650,16 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-28T12:15",
-          "time": "12:15 PM",
-          "hour": 12.25,
-          "temp": 26,
+          "iso": "2026-12-28T14:15",
+          "time": "2:15 PM",
+          "hour": 14.25,
+          "temp": 28,
           "feels": 28,
-          "humidity": 51,
-          "label": "Clear sky",
-          "icon": "☀️"
+          "humidity": 45,
+          "label": "Mostly clear",
+          "icon": "🌤️"
         },
-        "high": 27,
+        "high": 28,
         "low": 18,
         "rain": 2,
         "uv": 6.4,
@@ -668,8 +668,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 21,
             "rain": 0
           },
@@ -686,8 +686,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "🌤️",
-            "label": "Mostly clear",
+            "icon": "☀️",
+            "label": "Clear sky",
             "temp": 24,
             "rain": 0
           },
@@ -697,7 +697,7 @@
             "to": 30,
             "icon": "🌙",
             "label": "Clear sky",
-            "temp": 21,
+            "temp": 20,
             "rain": 0
           }
         ],
@@ -712,13 +712,13 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-28T12:15",
-            "time": "12:15 PM",
-            "temp": 26,
+            "iso": "2026-12-28T14:15",
+            "time": "2:15 PM",
+            "temp": 28,
             "feels": 28,
-            "humidity": 51,
-            "label": "Clear sky",
-            "icon": "☀️"
+            "humidity": 45,
+            "label": "Mostly clear",
+            "icon": "🌤️"
           }
         }
       },
@@ -729,12 +729,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-28T12:15",
-          "time": "12:15 PM",
-          "hour": 12.25,
-          "temp": 27,
-          "feels": 28,
-          "humidity": 45,
+          "iso": "2026-12-28T14:15",
+          "time": "2:15 PM",
+          "hour": 14.25,
+          "temp": 28,
+          "feels": 29,
+          "humidity": 39,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -747,9 +747,9 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 22,
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 21,
             "rain": 0
           },
           {
@@ -791,11 +791,11 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-28T12:15",
-            "time": "12:15 PM",
-            "temp": 27,
-            "feels": 28,
-            "humidity": 45,
+            "iso": "2026-12-28T14:15",
+            "time": "2:15 PM",
+            "temp": 28,
+            "feels": 29,
+            "humidity": 39,
             "label": "Clear sky",
             "icon": "☀️"
           }
