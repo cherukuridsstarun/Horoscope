@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 29 December 2026",
   "date_key": "2026-12-29",
-  "fetched_ist": "29 Dec 2026, 09:59 AM IST",
+  "fetched_ist": "29 Dec 2026, 12:45 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": false,
       "source_date": null,
       "text": null
@@ -214,10 +214,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11427,
-        "k24": 12475,
+        "k22": 11482,
+        "k24": 12535,
         "change22": null,
-        "date": "28 December 2026",
+        "date": "29 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -324,7 +324,7 @@
     },
     "ac": {
       "text": null,
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": []
     },
     "astrosage": {
@@ -369,20 +369,20 @@
       "key": "home",
       "name": "Home",
       "area": "",
-      "label": "Clear sky",
-      "icon": "☀️",
+      "label": "Mostly clear",
+      "icon": "🌤️",
       "now": {
-        "iso": "2026-12-29T09:45",
-        "time": "9:45 AM",
-        "hour": 9.75,
-        "temp": 23,
-        "feels": 25,
-        "humidity": 71,
+        "iso": "2026-12-29T12:45",
+        "time": "12:45 PM",
+        "hour": 12.75,
+        "temp": 28,
+        "feels": 30,
+        "humidity": 46,
         "label": "Clear sky",
         "icon": "☀️"
       },
       "high": 29,
-      "low": 19,
+      "low": 18,
       "rain": 2,
       "uv": 6.4,
       "periods": [
@@ -399,8 +399,8 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 28,
           "rain": 2
         },
@@ -432,6 +432,15 @@
           "humidity": 71,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-29T12:45",
+          "time": "12:45 PM",
+          "temp": 28,
+          "feels": 30,
+          "humidity": 46,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -444,21 +453,30 @@
         "humidity": 71,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-29T12:45",
+        "time": "12:45 PM",
+        "temp": 28,
+        "feels": 30,
+        "humidity": 46,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "wx_office": {
       "key": "office",
       "name": "Office",
       "area": "",
-      "label": "Clear sky",
-      "icon": "☀️",
+      "label": "Mostly clear",
+      "icon": "🌤️",
       "now": {
-        "iso": "2026-12-29T09:45",
-        "time": "9:45 AM",
-        "hour": 9.75,
-        "temp": 24,
-        "feels": 25,
-        "humidity": 64,
+        "iso": "2026-12-29T12:45",
+        "time": "12:45 PM",
+        "hour": 12.75,
+        "temp": 29,
+        "feels": 31,
+        "humidity": 39,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -480,9 +498,9 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 29,
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 30,
           "rain": 2
         },
         {
@@ -498,8 +516,8 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "🌙",
-          "label": "Clear sky",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 22,
           "rain": 0
         }
@@ -513,6 +531,15 @@
           "humidity": 64,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-29T12:45",
+          "time": "12:45 PM",
+          "temp": 29,
+          "feels": 31,
+          "humidity": 39,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -523,6 +550,15 @@
         "temp": 24,
         "feels": 25,
         "humidity": 64,
+        "label": "Clear sky",
+        "icon": "☀️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-29T12:45",
+        "time": "12:45 PM",
+        "temp": 29,
+        "feels": 31,
+        "humidity": 39,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -550,10 +586,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11427,
-          "k24": 12475,
+          "k22": 11482,
+          "k24": 12535,
           "change22": null,
-          "date": "28 December 2026",
+          "date": "29 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -640,20 +676,20 @@
         "key": "home",
         "name": "Home",
         "area": "",
-        "label": "Clear sky",
-        "icon": "☀️",
+        "label": "Mostly clear",
+        "icon": "🌤️",
         "now": {
-          "iso": "2026-12-29T09:45",
-          "time": "9:45 AM",
-          "hour": 9.75,
-          "temp": 23,
-          "feels": 25,
-          "humidity": 71,
+          "iso": "2026-12-29T12:45",
+          "time": "12:45 PM",
+          "hour": 12.75,
+          "temp": 28,
+          "feels": 30,
+          "humidity": 46,
           "label": "Clear sky",
           "icon": "☀️"
         },
         "high": 29,
-        "low": 19,
+        "low": 18,
         "rain": 2,
         "uv": 6.4,
         "periods": [
@@ -670,8 +706,8 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 28,
             "rain": 2
           },
@@ -703,6 +739,15 @@
             "humidity": 71,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-29T12:45",
+            "time": "12:45 PM",
+            "temp": 28,
+            "feels": 30,
+            "humidity": 46,
+            "label": "Clear sky",
+            "icon": "☀️"
           }
         }
       },
@@ -710,15 +755,15 @@
         "key": "office",
         "name": "Office",
         "area": "",
-        "label": "Clear sky",
-        "icon": "☀️",
+        "label": "Mostly clear",
+        "icon": "🌤️",
         "now": {
-          "iso": "2026-12-29T09:45",
-          "time": "9:45 AM",
-          "hour": 9.75,
-          "temp": 24,
-          "feels": 25,
-          "humidity": 64,
+          "iso": "2026-12-29T12:45",
+          "time": "12:45 PM",
+          "hour": 12.75,
+          "temp": 29,
+          "feels": 31,
+          "humidity": 39,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -740,9 +785,9 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 29,
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 30,
             "rain": 2
           },
           {
@@ -758,8 +803,8 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "🌙",
-            "label": "Clear sky",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 22,
             "rain": 0
           }
@@ -771,6 +816,15 @@
             "temp": 24,
             "feels": 25,
             "humidity": 64,
+            "label": "Clear sky",
+            "icon": "☀️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-29T12:45",
+            "time": "12:45 PM",
+            "temp": 29,
+            "feels": 31,
+            "humidity": 39,
             "label": "Clear sky",
             "icon": "☀️"
           }
