@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 29 December 2026",
   "date_key": "2026-12-29",
-  "fetched_ist": "29 Dec 2026, 04:45 AM IST",
+  "fetched_ist": "29 Dec 2026, 05:53 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -196,9 +196,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12595,
-        "k22": 11545,
-        "change22": -120,
+        "k24": 12594,
+        "k22": 11544,
+        "change22": -1,
         "date": "29 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -222,11 +222,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "Dec 19, 2026",
-        "k22": 11685,
-        "k24": 12748
-      },
       {
         "date": "Dec 20, 2026",
         "k22": 11685,
@@ -271,6 +266,11 @@
         "date": "Dec 28, 2026",
         "k22": 11545,
         "k24": 12595
+      },
+      {
+        "date": "Dec 29, 2026",
+        "k22": 11544,
+        "k24": 12594
       }
     ]
   },
@@ -372,12 +372,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2026-12-29T04:45",
-        "time": "4:45 AM",
-        "hour": 4.75,
-        "temp": 20,
+        "iso": "2026-12-29T05:45",
+        "time": "5:45 AM",
+        "hour": 5.75,
+        "temp": 19,
         "feels": 20,
-        "humidity": 77,
+        "humidity": 81,
         "label": "Clear sky",
         "icon": "🌙"
       },
@@ -433,12 +433,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2026-12-29T04:45",
-        "time": "4:45 AM",
-        "hour": 4.75,
+        "iso": "2026-12-29T05:45",
+        "time": "5:45 AM",
+        "hour": 5.75,
         "temp": 20,
         "feels": 20,
-        "humidity": 74,
+        "humidity": 78,
         "label": "Clear sky",
         "icon": "🌙"
       },
@@ -492,9 +492,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12595,
-          "k22": 11545,
-          "change22": -120,
+          "k24": 12594,
+          "k22": 11544,
+          "change22": -1,
           "date": "29 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -518,11 +518,6 @@
         }
       },
       "trend": [
-        {
-          "date": "Dec 19, 2026",
-          "k22": 11685,
-          "k24": 12748
-        },
         {
           "date": "Dec 20, 2026",
           "k22": 11685,
@@ -567,6 +562,11 @@
           "date": "Dec 28, 2026",
           "k22": 11545,
           "k24": 12595
+        },
+        {
+          "date": "Dec 29, 2026",
+          "k22": 11544,
+          "k24": 12594
         }
       ]
     }
@@ -603,12 +603,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2026-12-29T04:45",
-          "time": "4:45 AM",
-          "hour": 4.75,
-          "temp": 20,
+          "iso": "2026-12-29T05:45",
+          "time": "5:45 AM",
+          "hour": 5.75,
+          "temp": 19,
           "feels": 20,
-          "humidity": 77,
+          "humidity": 81,
           "label": "Clear sky",
           "icon": "🌙"
         },
@@ -663,12 +663,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2026-12-29T04:45",
-          "time": "4:45 AM",
-          "hour": 4.75,
+          "iso": "2026-12-29T05:45",
+          "time": "5:45 AM",
+          "hour": 5.75,
           "temp": 20,
           "feels": 20,
-          "humidity": 74,
+          "humidity": 78,
           "label": "Clear sky",
           "icon": "🌙"
         },
