@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Tuesday, 29 December 2026",
   "date_key": "2026-12-29",
-  "fetched_ist": "29 Dec 2026, 12:45 PM IST",
+  "fetched_ist": "29 Dec 2026, 02:23 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 29, 2026",
       "text": "Create your own reality, Taurus. It could be that you have the puppet strings in your hands, but you're too afraid to use them. Don't shy away from responsibility. Take your time and don't lose sight of your goals. The stakes are extra high today, and you will find that the slightest movement is magnified several times over. Be careful how you use your words. They won't be taken lightly."
@@ -91,7 +91,7 @@
         },
         {
           "text": "You have an important piece of information that you need to move through the system today. Unfortunately, however, a strong force is blocking your way. It seems that someone is automatically opposing all new ideas. Don't give up hope at this time.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -139,7 +139,7 @@
         },
         {
           "text": "You feel the planetary alignment today as a positive aspect, supporting those who are willing to turn their good intentions into action. The power of this transit is in experiencing the benefit of exercise and a healthy diet in your emotional life. Begin with today. Concentrate on making your diet a mirror reflection of what you feel is right: heavy on the vegetables, low on the sweets, look for protein in legumes and lay off the saturated fat!",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -306,17 +306,17 @@
     "hc_general": {
       "text": "Create your own reality, Taurus. It could be that you have the puppet strings in your hands, but you're too afraid to use them. Don't shy away from responsibility. Take your time and don't lose sight of your goals. The stakes are extra high today, and you will find that the slightest movement is magnified several times over. Be careful how you use your words. They won't be taken lightly.",
       "date": "Dec 29, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "You have an important piece of information that you need to move through the system today. Unfortunately, however, a strong force is blocking your way. It seems that someone is automatically opposing all new ideas. Don't give up hope at this time.",
       "date": "Dec 29, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You feel the planetary alignment today as a positive aspect, supporting those who are willing to turn their good intentions into action. The power of this transit is in experiencing the benefit of exercise and a healthy diet in your emotional life. Begin with today. Concentrate on making your diet a mirror reflection of what you feel is right: heavy on the vegetables, low on the sweets, look for protein in legumes and lay off the saturated fat!",
       "date": "Dec 29, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "Think about how to save and invest your hard-earned cash as well as how to bring in more cash overall. Spending a few minutes each day to study IRAs, 401Ks, and other investment vehicles makes you a financial winner in the end. Not that you weren't already, of course. You may have more tied up in your home than you realize.",
@@ -372,12 +372,12 @@
       "label": "Mostly clear",
       "icon": "🌤️",
       "now": {
-        "iso": "2026-12-29T12:45",
-        "time": "12:45 PM",
-        "hour": 12.75,
-        "temp": 28,
+        "iso": "2026-12-29T14:15",
+        "time": "2:15 PM",
+        "hour": 14.25,
+        "temp": 29,
         "feels": 30,
-        "humidity": 46,
+        "humidity": 44,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -434,11 +434,11 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-29T12:45",
-          "time": "12:45 PM",
-          "temp": 28,
+          "iso": "2026-12-29T14:15",
+          "time": "2:15 PM",
+          "temp": 29,
           "feels": 30,
-          "humidity": 46,
+          "humidity": 44,
           "label": "Clear sky",
           "icon": "☀️"
         }
@@ -455,11 +455,11 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-29T12:45",
-        "time": "12:45 PM",
-        "temp": 28,
+        "iso": "2026-12-29T14:15",
+        "time": "2:15 PM",
+        "temp": 29,
         "feels": 30,
-        "humidity": 46,
+        "humidity": 44,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -471,12 +471,12 @@
       "label": "Mostly clear",
       "icon": "🌤️",
       "now": {
-        "iso": "2026-12-29T12:45",
-        "time": "12:45 PM",
-        "hour": 12.75,
-        "temp": 29,
+        "iso": "2026-12-29T14:15",
+        "time": "2:15 PM",
+        "hour": 14.25,
+        "temp": 30,
         "feels": 31,
-        "humidity": 39,
+        "humidity": 36,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -533,11 +533,11 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-29T12:45",
-          "time": "12:45 PM",
-          "temp": 29,
+          "iso": "2026-12-29T14:15",
+          "time": "2:15 PM",
+          "temp": 30,
           "feels": 31,
-          "humidity": 39,
+          "humidity": 36,
           "label": "Clear sky",
           "icon": "☀️"
         }
@@ -554,11 +554,11 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-29T12:45",
-        "time": "12:45 PM",
-        "temp": 29,
+        "iso": "2026-12-29T14:15",
+        "time": "2:15 PM",
+        "temp": 30,
         "feels": 31,
-        "humidity": 39,
+        "humidity": 36,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -679,12 +679,12 @@
         "label": "Mostly clear",
         "icon": "🌤️",
         "now": {
-          "iso": "2026-12-29T12:45",
-          "time": "12:45 PM",
-          "hour": 12.75,
-          "temp": 28,
+          "iso": "2026-12-29T14:15",
+          "time": "2:15 PM",
+          "hour": 14.25,
+          "temp": 29,
           "feels": 30,
-          "humidity": 46,
+          "humidity": 44,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -741,11 +741,11 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-29T12:45",
-            "time": "12:45 PM",
-            "temp": 28,
+            "iso": "2026-12-29T14:15",
+            "time": "2:15 PM",
+            "temp": 29,
             "feels": 30,
-            "humidity": 46,
+            "humidity": 44,
             "label": "Clear sky",
             "icon": "☀️"
           }
@@ -758,12 +758,12 @@
         "label": "Mostly clear",
         "icon": "🌤️",
         "now": {
-          "iso": "2026-12-29T12:45",
-          "time": "12:45 PM",
-          "hour": 12.75,
-          "temp": 29,
+          "iso": "2026-12-29T14:15",
+          "time": "2:15 PM",
+          "hour": 14.25,
+          "temp": 30,
           "feels": 31,
-          "humidity": 39,
+          "humidity": 36,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -820,11 +820,11 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-29T12:45",
-            "time": "12:45 PM",
-            "temp": 29,
+            "iso": "2026-12-29T14:15",
+            "time": "2:15 PM",
+            "temp": 30,
             "feels": 31,
-            "humidity": 39,
+            "humidity": 36,
             "label": "Clear sky",
             "icon": "☀️"
           }
