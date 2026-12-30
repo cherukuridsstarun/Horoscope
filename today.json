@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Wednesday, 30 December 2026",
   "date_key": "2026-12-30",
-  "fetched_ist": "30 Dec 2026, 08:36 AM IST",
+  "fetched_ist": "30 Dec 2026, 12:07 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": false,
       "source_date": null,
       "text": null
@@ -183,9 +183,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12716,
-        "k22": 11656,
-        "change22": 1,
+        "k24": 12529,
+        "k22": 11485,
+        "change22": -170,
         "date": "30 December 2026",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -256,8 +256,8 @@
       },
       {
         "date": "Dec 30, 2026",
-        "k22": 11656,
-        "k24": 12716
+        "k22": 11485,
+        "k24": 12529
       }
     ]
   },
@@ -311,7 +311,7 @@
     },
     "ac": {
       "text": null,
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": []
     },
     "astrosage": {
@@ -359,12 +359,12 @@
       "label": "Mostly clear",
       "icon": "🌤️",
       "now": {
-        "iso": "2026-12-30T08:30",
-        "time": "8:30 AM",
-        "hour": 8.5,
-        "temp": 22,
-        "feels": 24,
-        "humidity": 83,
+        "iso": "2026-12-30T12:00",
+        "time": "12:00 PM",
+        "hour": 12.0,
+        "temp": 28,
+        "feels": 30,
+        "humidity": 52,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -419,6 +419,15 @@
           "humidity": 83,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-30T12:00",
+          "time": "12:00 PM",
+          "temp": 28,
+          "feels": 30,
+          "humidity": 52,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -431,6 +440,15 @@
         "humidity": 83,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-30T12:00",
+        "time": "12:00 PM",
+        "temp": 28,
+        "feels": 30,
+        "humidity": 52,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "wx_office": {
@@ -440,12 +458,12 @@
       "label": "Mostly clear",
       "icon": "🌤️",
       "now": {
-        "iso": "2026-12-30T08:30",
-        "time": "8:30 AM",
-        "hour": 8.5,
-        "temp": 22,
-        "feels": 24,
-        "humidity": 80,
+        "iso": "2026-12-30T12:00",
+        "time": "12:00 PM",
+        "hour": 12.0,
+        "temp": 29,
+        "feels": 30,
+        "humidity": 46,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -500,6 +518,15 @@
           "humidity": 80,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Afternoon": {
+          "iso": "2026-12-30T12:00",
+          "time": "12:00 PM",
+          "temp": 29,
+          "feels": 30,
+          "humidity": 46,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -512,6 +539,15 @@
         "humidity": 80,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Afternoon": {
+        "iso": "2026-12-30T12:00",
+        "time": "12:00 PM",
+        "temp": 29,
+        "feels": 30,
+        "humidity": 46,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "gold": {
@@ -519,9 +555,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12716,
-          "k22": 11656,
-          "change22": 1,
+          "k24": 12529,
+          "k22": 11485,
+          "change22": -170,
           "date": "30 December 2026",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -592,8 +628,8 @@
         },
         {
           "date": "Dec 30, 2026",
-          "k22": 11656,
-          "k24": 12716
+          "k22": 11485,
+          "k24": 12529
         }
       ]
     }
@@ -630,12 +666,12 @@
         "label": "Mostly clear",
         "icon": "🌤️",
         "now": {
-          "iso": "2026-12-30T08:30",
-          "time": "8:30 AM",
-          "hour": 8.5,
-          "temp": 22,
-          "feels": 24,
-          "humidity": 83,
+          "iso": "2026-12-30T12:00",
+          "time": "12:00 PM",
+          "hour": 12.0,
+          "temp": 28,
+          "feels": 30,
+          "humidity": 52,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -690,6 +726,15 @@
             "humidity": 83,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-30T12:00",
+            "time": "12:00 PM",
+            "temp": 28,
+            "feels": 30,
+            "humidity": 52,
+            "label": "Clear sky",
+            "icon": "☀️"
           }
         }
       },
@@ -700,12 +745,12 @@
         "label": "Mostly clear",
         "icon": "🌤️",
         "now": {
-          "iso": "2026-12-30T08:30",
-          "time": "8:30 AM",
-          "hour": 8.5,
-          "temp": 22,
-          "feels": 24,
-          "humidity": 80,
+          "iso": "2026-12-30T12:00",
+          "time": "12:00 PM",
+          "hour": 12.0,
+          "temp": 29,
+          "feels": 30,
+          "humidity": 46,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -758,6 +803,15 @@
             "temp": 22,
             "feels": 24,
             "humidity": 80,
+            "label": "Clear sky",
+            "icon": "☀️"
+          },
+          "Afternoon": {
+            "iso": "2026-12-30T12:00",
+            "time": "12:00 PM",
+            "temp": 29,
+            "feels": 30,
+            "humidity": 46,
             "label": "Clear sky",
             "icon": "☀️"
           }
