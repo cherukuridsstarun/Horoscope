@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Wednesday, 30 December 2026",
   "date_key": "2026-12-30",
-  "fetched_ist": "30 Dec 2026, 02:15 PM IST",
+  "fetched_ist": "30 Dec 2026, 08:34 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -201,8 +201,8 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11337,
-        "k24": 12377,
+        "k22": 11253,
+        "k24": 12285,
         "change22": null,
         "date": "30 December 2026",
         "url": "https://ibjarates.com/"
@@ -359,18 +359,18 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-30T14:15",
-        "time": "2:15 PM",
-        "hour": 14.25,
-        "temp": 29,
-        "feels": 30,
-        "humidity": 42,
+        "iso": "2026-12-30T20:30",
+        "time": "8:30 PM",
+        "hour": 20.5,
+        "temp": 24,
+        "feels": 26,
+        "humidity": 66,
         "label": "Clear sky",
-        "icon": "☀️"
+        "icon": "🌙"
       },
       "high": 29,
       "low": 20,
-      "rain": 2,
+      "rain": 6,
       "uv": 6.4,
       "periods": [
         {
@@ -388,8 +388,8 @@
           "to": 17,
           "icon": "🌤️",
           "label": "Mostly clear",
-          "temp": 29,
-          "rain": 2
+          "temp": 28,
+          "rain": 6
         },
         {
           "name": "Evening",
@@ -428,6 +428,15 @@
           "humidity": 42,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-30T20:30",
+          "time": "8:30 PM",
+          "temp": 24,
+          "feels": 26,
+          "humidity": 66,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -449,6 +458,15 @@
         "humidity": 42,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-30T20:30",
+        "time": "8:30 PM",
+        "temp": 24,
+        "feels": 26,
+        "humidity": 66,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "wx_office": {
@@ -458,19 +476,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2026-12-30T14:15",
-        "time": "2:15 PM",
-        "hour": 14.25,
-        "temp": 30,
-        "feels": 30,
-        "humidity": 36,
-        "label": "Clear sky",
-        "icon": "☀️"
+        "iso": "2026-12-30T20:30",
+        "time": "8:30 PM",
+        "hour": 20.5,
+        "temp": 25,
+        "feels": 26,
+        "humidity": 61,
+        "label": "Mostly clear",
+        "icon": "🌙"
       },
       "high": 30,
       "low": 20,
-      "rain": 2,
-      "uv": 6.45,
+      "rain": 6,
+      "uv": 6.4,
       "periods": [
         {
           "name": "Morning",
@@ -485,18 +503,18 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 30,
-          "rain": 2
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 29,
+          "rain": 6
         },
         {
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☁️",
-          "label": "Cloudy",
-          "temp": 27,
+          "icon": "🌤️",
+          "label": "Mostly clear",
+          "temp": 26,
           "rain": 0
         },
         {
@@ -505,7 +523,7 @@
           "to": 30,
           "icon": "🌙",
           "label": "Clear sky",
-          "temp": 23,
+          "temp": 22,
           "rain": 0
         }
       ],
@@ -527,6 +545,15 @@
           "humidity": 36,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2026-12-30T20:30",
+          "time": "8:30 PM",
+          "temp": 25,
+          "feels": 26,
+          "humidity": 61,
+          "label": "Mostly clear",
+          "icon": "🌙"
         }
       }
     },
@@ -548,6 +575,15 @@
         "humidity": 36,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2026-12-30T20:30",
+        "time": "8:30 PM",
+        "temp": 25,
+        "feels": 26,
+        "humidity": 61,
+        "label": "Mostly clear",
+        "icon": "🌙"
       }
     },
     "gold": {
@@ -573,8 +609,8 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11337,
-          "k24": 12377,
+          "k22": 11253,
+          "k24": 12285,
           "change22": null,
           "date": "30 December 2026",
           "url": "https://ibjarates.com/"
@@ -666,18 +702,18 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-30T14:15",
-          "time": "2:15 PM",
-          "hour": 14.25,
-          "temp": 29,
-          "feels": 30,
-          "humidity": 42,
+          "iso": "2026-12-30T20:30",
+          "time": "8:30 PM",
+          "hour": 20.5,
+          "temp": 24,
+          "feels": 26,
+          "humidity": 66,
           "label": "Clear sky",
-          "icon": "☀️"
+          "icon": "🌙"
         },
         "high": 29,
         "low": 20,
-        "rain": 2,
+        "rain": 6,
         "uv": 6.4,
         "periods": [
           {
@@ -695,8 +731,8 @@
             "to": 17,
             "icon": "🌤️",
             "label": "Mostly clear",
-            "temp": 29,
-            "rain": 2
+            "temp": 28,
+            "rain": 6
           },
           {
             "name": "Evening",
@@ -735,6 +771,15 @@
             "humidity": 42,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-30T20:30",
+            "time": "8:30 PM",
+            "temp": 24,
+            "feels": 26,
+            "humidity": 66,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       },
@@ -745,19 +790,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2026-12-30T14:15",
-          "time": "2:15 PM",
-          "hour": 14.25,
-          "temp": 30,
-          "feels": 30,
-          "humidity": 36,
-          "label": "Clear sky",
-          "icon": "☀️"
+          "iso": "2026-12-30T20:30",
+          "time": "8:30 PM",
+          "hour": 20.5,
+          "temp": 25,
+          "feels": 26,
+          "humidity": 61,
+          "label": "Mostly clear",
+          "icon": "🌙"
         },
         "high": 30,
         "low": 20,
-        "rain": 2,
-        "uv": 6.45,
+        "rain": 6,
+        "uv": 6.4,
         "periods": [
           {
             "name": "Morning",
@@ -772,18 +817,18 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 30,
-            "rain": 2
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 29,
+            "rain": 6
           },
           {
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☁️",
-            "label": "Cloudy",
-            "temp": 27,
+            "icon": "🌤️",
+            "label": "Mostly clear",
+            "temp": 26,
             "rain": 0
           },
           {
@@ -792,7 +837,7 @@
             "to": 30,
             "icon": "🌙",
             "label": "Clear sky",
-            "temp": 23,
+            "temp": 22,
             "rain": 0
           }
         ],
@@ -814,6 +859,15 @@
             "humidity": 36,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2026-12-30T20:30",
+            "time": "8:30 PM",
+            "temp": 25,
+            "feels": 26,
+            "humidity": 61,
+            "label": "Mostly clear",
+            "icon": "🌙"
           }
         }
       }
