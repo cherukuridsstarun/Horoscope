@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Wednesday, 30 December 2026",
   "date_key": "2026-12-30",
-  "fetched_ist": "30 Dec 2026, 12:07 PM IST",
+  "fetched_ist": "30 Dec 2026, 02:15 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 30, 2026",
       "text": "This is going to be a great day for you, Taurus. Strangely enough, you will find that tension may help you get things done. There's an easiness today that will create openings for exploring creative outlets. Communicate clearly."
@@ -78,7 +78,7 @@
         },
         {
           "text": "Find a way to incorporate your artistic nature into your work and you will be successful. The victor will be the one who can infuse a more creative and imaginative twist on the situation. You are in the perfect position to let your true colors shine.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -126,7 +126,7 @@
         },
         {
           "text": "You will do well to embrace the uncomfortable tension that you feel going on inside you and get in a good workout to get it out of your system. The wishy-washy feeling created by today's aspect can antagonize the perfectionist in you and make you feel like you are housing a bitter argument. The trick is to bring the tension out of your body and therefore away from you mind. Leaving that energy untouched will only poison your mind and leave you feeling poorly.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -201,10 +201,10 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11405,
-        "k24": 12451,
+        "k22": 11337,
+        "k24": 12377,
         "change22": null,
-        "date": "29 December 2026",
+        "date": "30 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
@@ -293,17 +293,17 @@
     "hc_general": {
       "text": "This is going to be a great day for you, Taurus. Strangely enough, you will find that tension may help you get things done. There's an easiness today that will create openings for exploring creative outlets. Regarding love and romance, try to stay grounded. You and the object of your desire may have two different points of view on the relationship. Communicate clearly.",
       "date": "Dec 30, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Find a way to incorporate your artistic nature into your work and you will be successful. The victor will be the one who can infuse a more creative and imaginative twist on the situation. You are in the perfect position to let your true colors shine.",
       "date": "Dec 30, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "You will do well to embrace the uncomfortable tension that you feel going on inside you and get in a good workout to get it out of your system. The wishy-washy feeling created by today's aspect can antagonize the perfectionist in you and make you feel like you are housing a bitter argument. The trick is to bring the tension out of your body and therefore away from you mind. Leaving that energy untouched will only poison your mind and leave you feeling poorly.",
       "date": "Dec 30, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "Think about how to save and invest your hard-earned cash as well as how to bring in more cash overall. Spending a few minutes each day to study IRAs, 401Ks, and other investment vehicles makes you a financial winner in the end. Not that you weren't already, of course. You may have more tied up in your home than you realize.",
@@ -356,15 +356,15 @@
       "key": "home",
       "name": "Home",
       "area": "",
-      "label": "Mostly clear",
-      "icon": "🌤️",
+      "label": "Cloudy",
+      "icon": "☁️",
       "now": {
-        "iso": "2026-12-30T12:00",
-        "time": "12:00 PM",
-        "hour": 12.0,
-        "temp": 28,
+        "iso": "2026-12-30T14:15",
+        "time": "2:15 PM",
+        "hour": 14.25,
+        "temp": 29,
         "feels": 30,
-        "humidity": 52,
+        "humidity": 42,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -377,8 +377,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 23,
           "rain": 0
         },
@@ -421,11 +421,11 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-30T12:00",
-          "time": "12:00 PM",
-          "temp": 28,
+          "iso": "2026-12-30T14:15",
+          "time": "2:15 PM",
+          "temp": 29,
           "feels": 30,
-          "humidity": 52,
+          "humidity": 42,
           "label": "Clear sky",
           "icon": "☀️"
         }
@@ -442,11 +442,11 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-30T12:00",
-        "time": "12:00 PM",
-        "temp": 28,
+        "iso": "2026-12-30T14:15",
+        "time": "2:15 PM",
+        "temp": 29,
         "feels": 30,
-        "humidity": 52,
+        "humidity": 42,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -455,15 +455,15 @@
       "key": "office",
       "name": "Office",
       "area": "",
-      "label": "Mostly clear",
-      "icon": "🌤️",
+      "label": "Cloudy",
+      "icon": "☁️",
       "now": {
-        "iso": "2026-12-30T12:00",
-        "time": "12:00 PM",
-        "hour": 12.0,
-        "temp": 29,
+        "iso": "2026-12-30T14:15",
+        "time": "2:15 PM",
+        "hour": 14.25,
+        "temp": 30,
         "feels": 30,
-        "humidity": 46,
+        "humidity": 36,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -476,8 +476,8 @@
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 23,
           "rain": 0
         },
@@ -485,8 +485,8 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "🌤️",
-          "label": "Mostly clear",
+          "icon": "☀️",
+          "label": "Clear sky",
           "temp": 30,
           "rain": 2
         },
@@ -494,9 +494,9 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
-          "temp": 26,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 27,
           "rain": 0
         },
         {
@@ -505,7 +505,7 @@
           "to": 30,
           "icon": "🌙",
           "label": "Clear sky",
-          "temp": 22,
+          "temp": 23,
           "rain": 0
         }
       ],
@@ -520,11 +520,11 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-30T12:00",
-          "time": "12:00 PM",
-          "temp": 29,
+          "iso": "2026-12-30T14:15",
+          "time": "2:15 PM",
+          "temp": 30,
           "feels": 30,
-          "humidity": 46,
+          "humidity": 36,
           "label": "Clear sky",
           "icon": "☀️"
         }
@@ -541,11 +541,11 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-30T12:00",
-        "time": "12:00 PM",
-        "temp": 29,
+        "iso": "2026-12-30T14:15",
+        "time": "2:15 PM",
+        "temp": 30,
         "feels": 30,
-        "humidity": 46,
+        "humidity": 36,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -573,10 +573,10 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11405,
-          "k24": 12451,
+          "k22": 11337,
+          "k24": 12377,
           "change22": null,
-          "date": "29 December 2026",
+          "date": "30 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
@@ -663,15 +663,15 @@
         "key": "home",
         "name": "Home",
         "area": "",
-        "label": "Mostly clear",
-        "icon": "🌤️",
+        "label": "Cloudy",
+        "icon": "☁️",
         "now": {
-          "iso": "2026-12-30T12:00",
-          "time": "12:00 PM",
-          "hour": 12.0,
-          "temp": 28,
+          "iso": "2026-12-30T14:15",
+          "time": "2:15 PM",
+          "hour": 14.25,
+          "temp": 29,
           "feels": 30,
-          "humidity": 52,
+          "humidity": 42,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -684,8 +684,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 23,
             "rain": 0
           },
@@ -728,11 +728,11 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-30T12:00",
-            "time": "12:00 PM",
-            "temp": 28,
+            "iso": "2026-12-30T14:15",
+            "time": "2:15 PM",
+            "temp": 29,
             "feels": 30,
-            "humidity": 52,
+            "humidity": 42,
             "label": "Clear sky",
             "icon": "☀️"
           }
@@ -742,15 +742,15 @@
         "key": "office",
         "name": "Office",
         "area": "",
-        "label": "Mostly clear",
-        "icon": "🌤️",
+        "label": "Cloudy",
+        "icon": "☁️",
         "now": {
-          "iso": "2026-12-30T12:00",
-          "time": "12:00 PM",
-          "hour": 12.0,
-          "temp": 29,
+          "iso": "2026-12-30T14:15",
+          "time": "2:15 PM",
+          "hour": 14.25,
+          "temp": 30,
           "feels": 30,
-          "humidity": 46,
+          "humidity": 36,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -763,8 +763,8 @@
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 23,
             "rain": 0
           },
@@ -772,8 +772,8 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "🌤️",
-            "label": "Mostly clear",
+            "icon": "☀️",
+            "label": "Clear sky",
             "temp": 30,
             "rain": 2
           },
@@ -781,9 +781,9 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
-            "temp": 26,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 27,
             "rain": 0
           },
           {
@@ -792,7 +792,7 @@
             "to": 30,
             "icon": "🌙",
             "label": "Clear sky",
-            "temp": 22,
+            "temp": 23,
             "rain": 0
           }
         ],
@@ -807,11 +807,11 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-30T12:00",
-            "time": "12:00 PM",
-            "temp": 29,
+            "iso": "2026-12-30T14:15",
+            "time": "2:15 PM",
+            "temp": 30,
             "feels": 30,
-            "humidity": 46,
+            "humidity": 36,
             "label": "Clear sky",
             "icon": "☀️"
           }
