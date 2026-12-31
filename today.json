@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Thursday, 31 December 2026",
   "date_key": "2026-12-31",
-  "fetched_ist": "31 Dec 2026, 12:02 PM IST",
+  "fetched_ist": "31 Dec 2026, 02:12 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Dec 31, 2026",
       "text": "Although you may want to bring things down a bit so you can better plan, organize, and rearrange, Taurus, this may not be the best course of action today. You're better off keeping things light and uplifting. Things will fall into place as you need them. Trust in others. Realize that some of the best experiences you will have in life are spontaneous. Put your to-do list away."
@@ -91,7 +91,7 @@
         },
         {
           "text": "More power will come to you with the more knowledge you have. Consider taking on a course of study at this time. The more you learn, the more valuable you will be and the more leverage you will have in the workplace. New skills are priceless.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -126,7 +126,7 @@
         },
         {
           "text": "Today's planetary alignment may make you look at yourself intensively. If you see weaknesses, embrace them. If you see strengths, celebrate them. React to yourself the way you would have others react to you in an ideal world, and that world will soon become yours. There is no reason why you cannot achieve your health goals. You can be as beautiful as you want to be. The only requirement is that you take it seriously and dedicate yourself.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -293,17 +293,17 @@
     "hc_general": {
       "text": "Although you may want to bring things down a bit so you can better plan, organize, and rearrange, Taurus, this may not be the best course of action today. You're better off keeping things light and uplifting. Things will fall into place as you need them. Trust in others. Realize that some of the best experiences you will have in life are spontaneous. Put your to-do list away.",
       "date": "Dec 31, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "More power will come to you with the more knowledge you have. Consider taking on a course of study at this time. The more you learn, the more valuable you will be and the more leverage you will have in the workplace. New skills are priceless.",
       "date": "Dec 31, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "Today's planetary alignment may make you look at yourself intensively. If you see weaknesses, embrace them. If you see strengths, celebrate them. React to yourself the way you would have others react to you in an ideal world, and that world will soon become yours. There is no reason why you cannot achieve your health goals. You can be as beautiful as you want to be. The only requirement is that you take it seriously and dedicate yourself.",
       "date": "Dec 31, 2026",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "Think about how to save and invest your hard-earned cash as well as how to bring in more cash overall. Spending a few minutes each day to study IRAs, 401Ks, and other investment vehicles makes you a financial winner in the end. Not that you weren't already, of course. You may have more tied up in your home than you realize.",
@@ -359,16 +359,16 @@
       "label": "Partly cloudy",
       "icon": "⛅",
       "now": {
-        "iso": "2026-12-31T12:00",
-        "time": "12:00 PM",
-        "hour": 12.0,
-        "temp": 28,
+        "iso": "2026-12-31T14:00",
+        "time": "2:00 PM",
+        "hour": 14.0,
+        "temp": 29,
         "feels": 30,
-        "humidity": 44,
+        "humidity": 38,
         "label": "Clear sky",
         "icon": "☀️"
       },
-      "high": 30,
+      "high": 29,
       "low": 20,
       "rain": 0,
       "uv": 6.45,
@@ -379,15 +379,15 @@
           "to": 12,
           "icon": "☀️",
           "label": "Clear sky",
-          "temp": 24,
+          "temp": 23,
           "rain": 0
         },
         {
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "🌤️",
+          "label": "Mostly clear",
           "temp": 29,
           "rain": 0
         },
@@ -395,8 +395,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "☀️",
-          "label": "Clear sky",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 26,
           "rain": 0
         },
@@ -404,9 +404,9 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "⛅",
-          "label": "Partly cloudy",
-          "temp": 22,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 21,
           "rain": 0
         }
       ],
@@ -421,11 +421,11 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-31T12:00",
-          "time": "12:00 PM",
-          "temp": 28,
+          "iso": "2026-12-31T14:00",
+          "time": "2:00 PM",
+          "temp": 29,
           "feels": 30,
-          "humidity": 44,
+          "humidity": 38,
           "label": "Clear sky",
           "icon": "☀️"
         }
@@ -442,11 +442,11 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-31T12:00",
-        "time": "12:00 PM",
-        "temp": 28,
+        "iso": "2026-12-31T14:00",
+        "time": "2:00 PM",
+        "temp": 29,
         "feels": 30,
-        "humidity": 44,
+        "humidity": 38,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -458,12 +458,12 @@
       "label": "Mostly clear",
       "icon": "🌤️",
       "now": {
-        "iso": "2026-12-31T12:00",
-        "time": "12:00 PM",
-        "hour": 12.0,
-        "temp": 29,
+        "iso": "2026-12-31T14:00",
+        "time": "2:00 PM",
+        "hour": 14.0,
+        "temp": 30,
         "feels": 30,
-        "humidity": 39,
+        "humidity": 36,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -485,8 +485,8 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "🌤️",
-          "label": "Mostly clear",
+          "icon": "☀️",
+          "label": "Clear sky",
           "temp": 30,
           "rain": 0
         },
@@ -503,8 +503,8 @@
           "name": "Night",
           "from": 21,
           "to": 30,
-          "icon": "🌙",
-          "label": "Clear sky",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 22,
           "rain": 0
         }
@@ -520,11 +520,11 @@
           "icon": "☀️"
         },
         "Afternoon": {
-          "iso": "2026-12-31T12:00",
-          "time": "12:00 PM",
-          "temp": 29,
+          "iso": "2026-12-31T14:00",
+          "time": "2:00 PM",
+          "temp": 30,
           "feels": 30,
-          "humidity": 39,
+          "humidity": 36,
           "label": "Clear sky",
           "icon": "☀️"
         }
@@ -541,11 +541,11 @@
         "icon": "☀️"
       },
       "Afternoon": {
-        "iso": "2026-12-31T12:00",
-        "time": "12:00 PM",
-        "temp": 29,
+        "iso": "2026-12-31T14:00",
+        "time": "2:00 PM",
+        "temp": 30,
         "feels": 30,
-        "humidity": 39,
+        "humidity": 36,
         "label": "Clear sky",
         "icon": "☀️"
       }
@@ -666,16 +666,16 @@
         "label": "Partly cloudy",
         "icon": "⛅",
         "now": {
-          "iso": "2026-12-31T12:00",
-          "time": "12:00 PM",
-          "hour": 12.0,
-          "temp": 28,
+          "iso": "2026-12-31T14:00",
+          "time": "2:00 PM",
+          "hour": 14.0,
+          "temp": 29,
           "feels": 30,
-          "humidity": 44,
+          "humidity": 38,
           "label": "Clear sky",
           "icon": "☀️"
         },
-        "high": 30,
+        "high": 29,
         "low": 20,
         "rain": 0,
         "uv": 6.45,
@@ -686,15 +686,15 @@
             "to": 12,
             "icon": "☀️",
             "label": "Clear sky",
-            "temp": 24,
+            "temp": 23,
             "rain": 0
           },
           {
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "🌤️",
+            "label": "Mostly clear",
             "temp": 29,
             "rain": 0
           },
@@ -702,8 +702,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "☀️",
-            "label": "Clear sky",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 26,
             "rain": 0
           },
@@ -711,9 +711,9 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 22,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 21,
             "rain": 0
           }
         ],
@@ -728,11 +728,11 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-31T12:00",
-            "time": "12:00 PM",
-            "temp": 28,
+            "iso": "2026-12-31T14:00",
+            "time": "2:00 PM",
+            "temp": 29,
             "feels": 30,
-            "humidity": 44,
+            "humidity": 38,
             "label": "Clear sky",
             "icon": "☀️"
           }
@@ -745,12 +745,12 @@
         "label": "Mostly clear",
         "icon": "🌤️",
         "now": {
-          "iso": "2026-12-31T12:00",
-          "time": "12:00 PM",
-          "hour": 12.0,
-          "temp": 29,
+          "iso": "2026-12-31T14:00",
+          "time": "2:00 PM",
+          "hour": 14.0,
+          "temp": 30,
           "feels": 30,
-          "humidity": 39,
+          "humidity": 36,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -772,8 +772,8 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "🌤️",
-            "label": "Mostly clear",
+            "icon": "☀️",
+            "label": "Clear sky",
             "temp": 30,
             "rain": 0
           },
@@ -790,8 +790,8 @@
             "name": "Night",
             "from": 21,
             "to": 30,
-            "icon": "🌙",
-            "label": "Clear sky",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 22,
             "rain": 0
           }
@@ -807,11 +807,11 @@
             "icon": "☀️"
           },
           "Afternoon": {
-            "iso": "2026-12-31T12:00",
-            "time": "12:00 PM",
-            "temp": 29,
+            "iso": "2026-12-31T14:00",
+            "time": "2:00 PM",
+            "temp": 30,
             "feels": 30,
-            "humidity": 39,
+            "humidity": 36,
             "label": "Clear sky",
             "icon": "☀️"
           }
