@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 01 January 2027",
   "date_key": "2027-01-01",
-  "fetched_ist": "01 Jan 2027, 01:57 AM IST",
+  "fetched_ist": "01 Jan 2027, 03:11 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -364,14 +364,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2027-01-01T01:45",
-        "time": "1:45 AM",
-        "hour": 1.75,
+        "iso": "2027-01-01T03:00",
+        "time": "3:00 AM",
+        "hour": 3.0,
         "temp": 21,
-        "feels": 23,
+        "feels": 22,
         "humidity": 67,
-        "label": "Clear sky",
-        "icon": "🌙"
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 29,
       "low": 19,
@@ -425,14 +425,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2027-01-01T01:45",
-        "time": "1:45 AM",
-        "hour": 1.75,
-        "temp": 22,
+        "iso": "2027-01-01T03:00",
+        "time": "3:00 AM",
+        "hour": 3.0,
+        "temp": 21,
         "feels": 22,
-        "humidity": 64,
-        "label": "Clear sky",
-        "icon": "🌙"
+        "humidity": 67,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 30,
       "low": 20,
@@ -595,14 +595,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2027-01-01T01:45",
-          "time": "1:45 AM",
-          "hour": 1.75,
+          "iso": "2027-01-01T03:00",
+          "time": "3:00 AM",
+          "hour": 3.0,
           "temp": 21,
-          "feels": 23,
+          "feels": 22,
           "humidity": 67,
-          "label": "Clear sky",
-          "icon": "🌙"
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 29,
         "low": 19,
@@ -655,14 +655,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2027-01-01T01:45",
-          "time": "1:45 AM",
-          "hour": 1.75,
-          "temp": 22,
+          "iso": "2027-01-01T03:00",
+          "time": "3:00 AM",
+          "hour": 3.0,
+          "temp": 21,
           "feels": 22,
-          "humidity": 64,
-          "label": "Clear sky",
-          "icon": "🌙"
+          "humidity": 67,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 30,
         "low": 20,
