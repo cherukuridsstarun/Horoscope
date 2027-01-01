@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 01 January 2027",
   "date_key": "2027-01-01",
-  "fetched_ist": "01 Jan 2027, 12:31 PM IST",
+  "fetched_ist": "01 Jan 2027, 02:28 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2",
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2",
       "ok": true,
       "source_date": "Jan 1, 2027",
       "text": "You will recognize and appreciate the need for structure and stability on a day like today, Taurus. This practical energy may work to take away some of the fun out of the equation. You may not realize it, but the fun in your life may be getting chipped away little by little. These are the keys to healthy living."
@@ -79,7 +79,7 @@
         },
         {
           "text": "Nothing will come easily for you today, so prepare yourself. If you have an extra sick day, today might very well be the best day to use it. You are likely to have some sort of tension with just about everyone you come in contact with - so be careful.",
-          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -119,7 +119,7 @@
         },
         {
           "text": "With the planetary alignment of the day you will probably find yourself at home curling up on the sofa with a good book - or maybe fantasizing about doing that if you are too busy. You will feel sensitive during the next few days as long as this celestial energy lasts. It's important to stay in tune with your body if you want to notice what emotions lay beneath the surface. Drinking copious amounts of water gets you in touch with your body and mind.",
-          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2",
+          "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2",
           "src": "Horoscope.com"
         }
       ],
@@ -298,17 +298,17 @@
     "hc_general": {
       "text": "You will recognize and appreciate the need for structure and stability on a day like today, Taurus. This practical energy may work to take away some of the fun out of the equation. You may not realize it, but the fun in your life may be getting chipped away little by little. Hold tight to the things that give you passion and purpose in life. These are the keys to healthy living.",
       "date": "Jan 1, 2027",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=2"
     },
     "hc_career": {
       "text": "Nothing will come easily for you today, so prepare yourself. If you have an extra sick day, today might very well be the best day to use it. You are likely to have some sort of tension with just about everyone you come in contact with - so be careful.",
       "date": "Jan 1, 2027",
-      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=2"
     },
     "hc_wellness": {
       "text": "With the planetary alignment of the day you will probably find yourself at home curling up on the sofa with a good book - or maybe fantasizing about doing that if you are too busy. You will feel sensitive during the next few days as long as this celestial energy lasts. It's important to stay in tune with your body if you want to notice what emotions lay beneath the surface. Drinking copious amounts of water gets you in touch with your body and mind.",
       "date": "Jan 1, 2027",
-      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-tomorrow.aspx?sign=2"
+      "url": "https://www.horoscope.com/us/horoscopes/wellness/horoscope-wellness-daily-today.aspx?sign=2"
     },
     "hc_money": {
       "text": "Think about how to save and invest your hard-earned cash as well as how to bring in more cash overall. Spending a few minutes each day to study IRAs, 401Ks, and other investment vehicles makes you a financial winner in the end. Not that you weren't already, of course. You may have more tied up in your home than you realize.",
@@ -364,12 +364,12 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2027-01-01T12:30",
-        "time": "12:30 PM",
-        "hour": 12.5,
+        "iso": "2027-01-01T14:15",
+        "time": "2:15 PM",
+        "hour": 14.25,
         "temp": 28,
         "feels": 28,
-        "humidity": 42,
+        "humidity": 40,
         "label": "Partly cloudy",
         "icon": "⛅"
       },
@@ -426,11 +426,11 @@
           "icon": "☁️"
         },
         "Afternoon": {
-          "iso": "2027-01-01T12:30",
-          "time": "12:30 PM",
+          "iso": "2027-01-01T14:15",
+          "time": "2:15 PM",
           "temp": 28,
           "feels": 28,
-          "humidity": 42,
+          "humidity": 40,
           "label": "Partly cloudy",
           "icon": "⛅"
         }
@@ -447,11 +447,11 @@
         "icon": "☁️"
       },
       "Afternoon": {
-        "iso": "2027-01-01T12:30",
-        "time": "12:30 PM",
+        "iso": "2027-01-01T14:15",
+        "time": "2:15 PM",
         "temp": 28,
         "feels": 28,
-        "humidity": 42,
+        "humidity": 40,
         "label": "Partly cloudy",
         "icon": "⛅"
       }
@@ -463,14 +463,14 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2027-01-01T12:30",
-        "time": "12:30 PM",
-        "hour": 12.5,
-        "temp": 28,
-        "feels": 29,
-        "humidity": 37,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2027-01-01T14:15",
+        "time": "2:15 PM",
+        "hour": 14.25,
+        "temp": 29,
+        "feels": 28,
+        "humidity": 35,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       },
       "high": 29,
       "low": 19,
@@ -525,13 +525,13 @@
           "icon": "☁️"
         },
         "Afternoon": {
-          "iso": "2027-01-01T12:30",
-          "time": "12:30 PM",
-          "temp": 28,
-          "feels": 29,
-          "humidity": 37,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2027-01-01T14:15",
+          "time": "2:15 PM",
+          "temp": 29,
+          "feels": 28,
+          "humidity": 35,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         }
       }
     },
@@ -546,13 +546,13 @@
         "icon": "☁️"
       },
       "Afternoon": {
-        "iso": "2027-01-01T12:30",
-        "time": "12:30 PM",
-        "temp": 28,
-        "feels": 29,
-        "humidity": 37,
-        "label": "Mostly clear",
-        "icon": "🌤️"
+        "iso": "2027-01-01T14:15",
+        "time": "2:15 PM",
+        "temp": 29,
+        "feels": 28,
+        "humidity": 35,
+        "label": "Partly cloudy",
+        "icon": "⛅"
       }
     },
     "gold": {
@@ -671,12 +671,12 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2027-01-01T12:30",
-          "time": "12:30 PM",
-          "hour": 12.5,
+          "iso": "2027-01-01T14:15",
+          "time": "2:15 PM",
+          "hour": 14.25,
           "temp": 28,
           "feels": 28,
-          "humidity": 42,
+          "humidity": 40,
           "label": "Partly cloudy",
           "icon": "⛅"
         },
@@ -733,11 +733,11 @@
             "icon": "☁️"
           },
           "Afternoon": {
-            "iso": "2027-01-01T12:30",
-            "time": "12:30 PM",
+            "iso": "2027-01-01T14:15",
+            "time": "2:15 PM",
             "temp": 28,
             "feels": 28,
-            "humidity": 42,
+            "humidity": 40,
             "label": "Partly cloudy",
             "icon": "⛅"
           }
@@ -750,14 +750,14 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2027-01-01T12:30",
-          "time": "12:30 PM",
-          "hour": 12.5,
-          "temp": 28,
-          "feels": 29,
-          "humidity": 37,
-          "label": "Mostly clear",
-          "icon": "🌤️"
+          "iso": "2027-01-01T14:15",
+          "time": "2:15 PM",
+          "hour": 14.25,
+          "temp": 29,
+          "feels": 28,
+          "humidity": 35,
+          "label": "Partly cloudy",
+          "icon": "⛅"
         },
         "high": 29,
         "low": 19,
@@ -812,13 +812,13 @@
             "icon": "☁️"
           },
           "Afternoon": {
-            "iso": "2027-01-01T12:30",
-            "time": "12:30 PM",
-            "temp": 28,
-            "feels": 29,
-            "humidity": 37,
-            "label": "Mostly clear",
-            "icon": "🌤️"
+            "iso": "2027-01-01T14:15",
+            "time": "2:15 PM",
+            "temp": 29,
+            "feels": 28,
+            "humidity": 35,
+            "label": "Partly cloudy",
+            "icon": "⛅"
           }
         }
       }
