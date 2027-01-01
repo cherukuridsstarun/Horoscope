@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 01 January 2027",
   "date_key": "2027-01-01",
-  "fetched_ist": "01 Jan 2027, 02:28 PM IST",
+  "fetched_ist": "01 Jan 2027, 09:18 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -206,8 +206,8 @@
       {
         "src": "IBJA",
         "label": "India benchmark (wholesale)",
-        "k22": 11329,
-        "k24": 12368,
+        "k22": 11344,
+        "k24": 12384,
         "change22": null,
         "date": "1 January 2027",
         "url": "https://ibjarates.com/"
@@ -364,19 +364,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2027-01-01T14:15",
-        "time": "2:15 PM",
-        "hour": 14.25,
-        "temp": 28,
-        "feels": 28,
-        "humidity": 40,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2027-01-01T21:15",
+        "time": "9:15 PM",
+        "hour": 21.25,
+        "temp": 23,
+        "feels": 24,
+        "humidity": 64,
+        "label": "Clear sky",
+        "icon": "🌙"
       },
       "high": 28,
       "low": 19,
       "rain": 0,
-      "uv": 6.35,
+      "uv": 6.4,
       "periods": [
         {
           "name": "Morning",
@@ -391,8 +391,8 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 28,
           "rain": 0
         },
@@ -400,8 +400,8 @@
           "name": "Evening",
           "from": 17,
           "to": 21,
-          "icon": "🌤️",
-          "label": "Mostly clear",
+          "icon": "⛅",
+          "label": "Partly cloudy",
           "temp": 25,
           "rain": 0
         },
@@ -433,6 +433,15 @@
           "humidity": 40,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Night": {
+          "iso": "2027-01-01T21:15",
+          "time": "9:15 PM",
+          "temp": 23,
+          "feels": 24,
+          "humidity": 64,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -454,6 +463,15 @@
         "humidity": 40,
         "label": "Partly cloudy",
         "icon": "⛅"
+      },
+      "Night": {
+        "iso": "2027-01-01T21:15",
+        "time": "9:15 PM",
+        "temp": 23,
+        "feels": 24,
+        "humidity": 64,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "wx_office": {
@@ -463,19 +481,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2027-01-01T14:15",
-        "time": "2:15 PM",
-        "hour": 14.25,
-        "temp": 29,
-        "feels": 28,
-        "humidity": 35,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2027-01-01T21:15",
+        "time": "9:15 PM",
+        "hour": 21.25,
+        "temp": 24,
+        "feels": 24,
+        "humidity": 60,
+        "label": "Clear sky",
+        "icon": "🌙"
       },
       "high": 29,
       "low": 19,
       "rain": 0,
-      "uv": 6.4,
+      "uv": 6.45,
       "periods": [
         {
           "name": "Morning",
@@ -490,8 +508,8 @@
           "name": "Afternoon",
           "from": 12,
           "to": 17,
-          "icon": "⛅",
-          "label": "Partly cloudy",
+          "icon": "☁️",
+          "label": "Cloudy",
           "temp": 29,
           "rain": 0
         },
@@ -532,6 +550,15 @@
           "humidity": 35,
           "label": "Partly cloudy",
           "icon": "⛅"
+        },
+        "Night": {
+          "iso": "2027-01-01T21:15",
+          "time": "9:15 PM",
+          "temp": 24,
+          "feels": 24,
+          "humidity": 60,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -553,6 +580,15 @@
         "humidity": 35,
         "label": "Partly cloudy",
         "icon": "⛅"
+      },
+      "Night": {
+        "iso": "2027-01-01T21:15",
+        "time": "9:15 PM",
+        "temp": 24,
+        "feels": 24,
+        "humidity": 60,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "gold": {
@@ -578,8 +614,8 @@
         "IBJA": {
           "src": "IBJA",
           "label": "India benchmark (wholesale)",
-          "k22": 11329,
-          "k24": 12368,
+          "k22": 11344,
+          "k24": 12384,
           "change22": null,
           "date": "1 January 2027",
           "url": "https://ibjarates.com/"
@@ -671,19 +707,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2027-01-01T14:15",
-          "time": "2:15 PM",
-          "hour": 14.25,
-          "temp": 28,
-          "feels": 28,
-          "humidity": 40,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2027-01-01T21:15",
+          "time": "9:15 PM",
+          "hour": 21.25,
+          "temp": 23,
+          "feels": 24,
+          "humidity": 64,
+          "label": "Clear sky",
+          "icon": "🌙"
         },
         "high": 28,
         "low": 19,
         "rain": 0,
-        "uv": 6.35,
+        "uv": 6.4,
         "periods": [
           {
             "name": "Morning",
@@ -698,8 +734,8 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 28,
             "rain": 0
           },
@@ -707,8 +743,8 @@
             "name": "Evening",
             "from": 17,
             "to": 21,
-            "icon": "🌤️",
-            "label": "Mostly clear",
+            "icon": "⛅",
+            "label": "Partly cloudy",
             "temp": 25,
             "rain": 0
           },
@@ -740,6 +776,15 @@
             "humidity": 40,
             "label": "Partly cloudy",
             "icon": "⛅"
+          },
+          "Night": {
+            "iso": "2027-01-01T21:15",
+            "time": "9:15 PM",
+            "temp": 23,
+            "feels": 24,
+            "humidity": 64,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       },
@@ -750,19 +795,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2027-01-01T14:15",
-          "time": "2:15 PM",
-          "hour": 14.25,
-          "temp": 29,
-          "feels": 28,
-          "humidity": 35,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2027-01-01T21:15",
+          "time": "9:15 PM",
+          "hour": 21.25,
+          "temp": 24,
+          "feels": 24,
+          "humidity": 60,
+          "label": "Clear sky",
+          "icon": "🌙"
         },
         "high": 29,
         "low": 19,
         "rain": 0,
-        "uv": 6.4,
+        "uv": 6.45,
         "periods": [
           {
             "name": "Morning",
@@ -777,8 +822,8 @@
             "name": "Afternoon",
             "from": 12,
             "to": 17,
-            "icon": "⛅",
-            "label": "Partly cloudy",
+            "icon": "☁️",
+            "label": "Cloudy",
             "temp": 29,
             "rain": 0
           },
@@ -819,6 +864,15 @@
             "humidity": 35,
             "label": "Partly cloudy",
             "icon": "⛅"
+          },
+          "Night": {
+            "iso": "2027-01-01T21:15",
+            "time": "9:15 PM",
+            "temp": 24,
+            "feels": 24,
+            "humidity": 60,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       }
