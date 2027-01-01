@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Friday, 01 January 2027",
   "date_key": "2027-01-01",
-  "fetched_ist": "01 Jan 2027, 03:11 AM IST",
+  "fetched_ist": "01 Jan 2027, 08:51 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -188,9 +188,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12600,
-        "k22": 11550,
-        "change22": 65,
+        "k24": 12601,
+        "k22": 11551,
+        "change22": 1,
         "date": "1 January 2027",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -209,16 +209,11 @@
         "k22": 11292,
         "k24": 12327,
         "change22": null,
-        "date": "1 January 2027",
+        "date": "31 December 2026",
         "url": "https://ibjarates.com/"
       }
     ],
     "trend": [
-      {
-        "date": "Dec 22, 2026",
-        "k22": 11540,
-        "k24": 12589
-      },
       {
         "date": "Dec 23, 2026",
         "k22": 11560,
@@ -263,6 +258,11 @@
         "date": "Dec 31, 2026",
         "k22": 11550,
         "k24": 12600
+      },
+      {
+        "date": "Jan 01, 2027",
+        "k22": 11551,
+        "k24": 12601
       }
     ]
   },
@@ -364,19 +364,19 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2027-01-01T03:00",
-        "time": "3:00 AM",
-        "hour": 3.0,
-        "temp": 21,
-        "feels": 22,
-        "humidity": 67,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2027-01-01T08:45",
+        "time": "8:45 AM",
+        "hour": 8.75,
+        "temp": 22,
+        "feels": 24,
+        "humidity": 82,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
       "high": 29,
       "low": 19,
       "rain": 0,
-      "uv": 6.1,
+      "uv": 6.15,
       "periods": [
         {
           "name": "Morning",
@@ -415,9 +415,29 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2027-01-01T08:45",
+          "time": "8:45 AM",
+          "temp": 22,
+          "feels": 24,
+          "humidity": 82,
+          "label": "Cloudy",
+          "icon": "☁️"
+        }
+      }
     },
-    "wxlog_home": {},
+    "wxlog_home": {
+      "Morning": {
+        "iso": "2027-01-01T08:45",
+        "time": "8:45 AM",
+        "temp": 22,
+        "feels": 24,
+        "humidity": 82,
+        "label": "Cloudy",
+        "icon": "☁️"
+      }
+    },
     "wx_office": {
       "key": "office",
       "name": "Office",
@@ -425,27 +445,27 @@
       "label": "Cloudy",
       "icon": "☁️",
       "now": {
-        "iso": "2027-01-01T03:00",
-        "time": "3:00 AM",
-        "hour": 3.0,
-        "temp": 21,
-        "feels": 22,
-        "humidity": 67,
-        "label": "Partly cloudy",
-        "icon": "⛅"
+        "iso": "2027-01-01T08:45",
+        "time": "8:45 AM",
+        "hour": 8.75,
+        "temp": 22,
+        "feels": 24,
+        "humidity": 77,
+        "label": "Cloudy",
+        "icon": "☁️"
       },
-      "high": 30,
+      "high": 29,
       "low": 20,
       "rain": 0,
-      "uv": 6.15,
+      "uv": 6.2,
       "periods": [
         {
           "name": "Morning",
           "from": 6,
           "to": 12,
-          "icon": "⛅",
-          "label": "Partly cloudy",
-          "temp": 24,
+          "icon": "☁️",
+          "label": "Cloudy",
+          "temp": 23,
           "rain": 0
         },
         {
@@ -476,17 +496,37 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2027-01-01T08:45",
+          "time": "8:45 AM",
+          "temp": 22,
+          "feels": 24,
+          "humidity": 77,
+          "label": "Cloudy",
+          "icon": "☁️"
+        }
+      }
     },
-    "wxlog_office": {},
+    "wxlog_office": {
+      "Morning": {
+        "iso": "2027-01-01T08:45",
+        "time": "8:45 AM",
+        "temp": 22,
+        "feels": 24,
+        "humidity": 77,
+        "label": "Cloudy",
+        "icon": "☁️"
+      }
+    },
     "gold": {
       "rows": {
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12600,
-          "k22": 11550,
-          "change22": 65,
+          "k24": 12601,
+          "k22": 11551,
+          "change22": 1,
           "date": "1 January 2027",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -505,16 +545,11 @@
           "k22": 11292,
           "k24": 12327,
           "change22": null,
-          "date": "1 January 2027",
+          "date": "31 December 2026",
           "url": "https://ibjarates.com/"
         }
       },
       "trend": [
-        {
-          "date": "Dec 22, 2026",
-          "k22": 11540,
-          "k24": 12589
-        },
         {
           "date": "Dec 23, 2026",
           "k22": 11560,
@@ -559,6 +594,11 @@
           "date": "Dec 31, 2026",
           "k22": 11550,
           "k24": 12600
+        },
+        {
+          "date": "Jan 01, 2027",
+          "k22": 11551,
+          "k24": 12601
         }
       ]
     }
@@ -595,19 +635,19 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2027-01-01T03:00",
-          "time": "3:00 AM",
-          "hour": 3.0,
-          "temp": 21,
-          "feels": 22,
-          "humidity": 67,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2027-01-01T08:45",
+          "time": "8:45 AM",
+          "hour": 8.75,
+          "temp": 22,
+          "feels": 24,
+          "humidity": 82,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
         "high": 29,
         "low": 19,
         "rain": 0,
-        "uv": 6.1,
+        "uv": 6.15,
         "periods": [
           {
             "name": "Morning",
@@ -646,7 +686,17 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2027-01-01T08:45",
+            "time": "8:45 AM",
+            "temp": 22,
+            "feels": 24,
+            "humidity": 82,
+            "label": "Cloudy",
+            "icon": "☁️"
+          }
+        }
       },
       {
         "key": "office",
@@ -655,27 +705,27 @@
         "label": "Cloudy",
         "icon": "☁️",
         "now": {
-          "iso": "2027-01-01T03:00",
-          "time": "3:00 AM",
-          "hour": 3.0,
-          "temp": 21,
-          "feels": 22,
-          "humidity": 67,
-          "label": "Partly cloudy",
-          "icon": "⛅"
+          "iso": "2027-01-01T08:45",
+          "time": "8:45 AM",
+          "hour": 8.75,
+          "temp": 22,
+          "feels": 24,
+          "humidity": 77,
+          "label": "Cloudy",
+          "icon": "☁️"
         },
-        "high": 30,
+        "high": 29,
         "low": 20,
         "rain": 0,
-        "uv": 6.15,
+        "uv": 6.2,
         "periods": [
           {
             "name": "Morning",
             "from": 6,
             "to": 12,
-            "icon": "⛅",
-            "label": "Partly cloudy",
-            "temp": 24,
+            "icon": "☁️",
+            "label": "Cloudy",
+            "temp": 23,
             "rain": 0
           },
           {
@@ -706,7 +756,17 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2027-01-01T08:45",
+            "time": "8:45 AM",
+            "temp": 22,
+            "feels": 24,
+            "humidity": 77,
+            "label": "Cloudy",
+            "icon": "☁️"
+          }
+        }
       }
     ]
   }
