@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 02 January 2027",
   "date_key": "2027-01-02",
-  "fetched_ist": "02 Jan 2027, 08:28 AM IST",
+  "fetched_ist": "02 Jan 2027, 12:02 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Astrology.com",
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "ok": false,
       "source_date": null,
       "text": null
@@ -188,9 +188,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12583,
-        "k22": 11534,
-        "change22": -1,
+        "k24": 12644,
+        "k22": 11590,
+        "change22": 55,
         "date": "2 January 2027",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -261,8 +261,8 @@
       },
       {
         "date": "Jan 02, 2027",
-        "k22": 11534,
-        "k24": 12583
+        "k22": 11590,
+        "k24": 12644
       }
     ]
   },
@@ -316,7 +316,7 @@
     },
     "ac": {
       "text": null,
-      "url": "https://www.astrology.com/horoscope/daily/tomorrow/taurus.html",
+      "url": "https://www.astrology.com/horoscope/daily/taurus.html",
       "extras": []
     },
     "astrosage": {
@@ -364,12 +364,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2027-01-02T08:15",
-        "time": "8:15 AM",
-        "hour": 8.25,
-        "temp": 22,
-        "feels": 22,
-        "humidity": 62,
+        "iso": "2027-01-02T12:00",
+        "time": "12:00 PM",
+        "hour": 12.0,
+        "temp": 28,
+        "feels": 29,
+        "humidity": 42,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -424,6 +424,15 @@
           "humidity": 62,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Afternoon": {
+          "iso": "2027-01-02T12:00",
+          "time": "12:00 PM",
+          "temp": 28,
+          "feels": 29,
+          "humidity": 42,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -436,6 +445,15 @@
         "humidity": 62,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Afternoon": {
+        "iso": "2027-01-02T12:00",
+        "time": "12:00 PM",
+        "temp": 28,
+        "feels": 29,
+        "humidity": 42,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "wx_office": {
@@ -445,12 +463,12 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2027-01-02T08:15",
-        "time": "8:15 AM",
-        "hour": 8.25,
-        "temp": 22,
-        "feels": 22,
-        "humidity": 60,
+        "iso": "2027-01-02T12:00",
+        "time": "12:00 PM",
+        "hour": 12.0,
+        "temp": 28,
+        "feels": 29,
+        "humidity": 39,
         "label": "Clear sky",
         "icon": "☀️"
       },
@@ -505,6 +523,15 @@
           "humidity": 60,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Afternoon": {
+          "iso": "2027-01-02T12:00",
+          "time": "12:00 PM",
+          "temp": 28,
+          "feels": 29,
+          "humidity": 39,
+          "label": "Clear sky",
+          "icon": "☀️"
         }
       }
     },
@@ -517,6 +544,15 @@
         "humidity": 60,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Afternoon": {
+        "iso": "2027-01-02T12:00",
+        "time": "12:00 PM",
+        "temp": 28,
+        "feels": 29,
+        "humidity": 39,
+        "label": "Clear sky",
+        "icon": "☀️"
       }
     },
     "gold": {
@@ -524,9 +560,9 @@
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12583,
-          "k22": 11534,
-          "change22": -1,
+          "k24": 12644,
+          "k22": 11590,
+          "change22": 55,
           "date": "2 January 2027",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -597,8 +633,8 @@
         },
         {
           "date": "Jan 02, 2027",
-          "k22": 11534,
-          "k24": 12583
+          "k22": 11590,
+          "k24": 12644
         }
       ]
     }
@@ -635,12 +671,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2027-01-02T08:15",
-          "time": "8:15 AM",
-          "hour": 8.25,
-          "temp": 22,
-          "feels": 22,
-          "humidity": 62,
+          "iso": "2027-01-02T12:00",
+          "time": "12:00 PM",
+          "hour": 12.0,
+          "temp": 28,
+          "feels": 29,
+          "humidity": 42,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -695,6 +731,15 @@
             "humidity": 62,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Afternoon": {
+            "iso": "2027-01-02T12:00",
+            "time": "12:00 PM",
+            "temp": 28,
+            "feels": 29,
+            "humidity": 42,
+            "label": "Clear sky",
+            "icon": "☀️"
           }
         }
       },
@@ -705,12 +750,12 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2027-01-02T08:15",
-          "time": "8:15 AM",
-          "hour": 8.25,
-          "temp": 22,
-          "feels": 22,
-          "humidity": 60,
+          "iso": "2027-01-02T12:00",
+          "time": "12:00 PM",
+          "hour": 12.0,
+          "temp": 28,
+          "feels": 29,
+          "humidity": 39,
           "label": "Clear sky",
           "icon": "☀️"
         },
@@ -763,6 +808,15 @@
             "temp": 22,
             "feels": 22,
             "humidity": 60,
+            "label": "Clear sky",
+            "icon": "☀️"
+          },
+          "Afternoon": {
+            "iso": "2027-01-02T12:00",
+            "time": "12:00 PM",
+            "temp": 28,
+            "feels": 29,
+            "humidity": 39,
             "label": "Clear sky",
             "icon": "☀️"
           }
