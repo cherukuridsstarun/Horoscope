@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 02 January 2027",
   "date_key": "2027-01-02",
-  "fetched_ist": "02 Jan 2027, 02:07 PM IST",
+  "fetched_ist": "02 Jan 2027, 07:57 PM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -364,14 +364,14 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2027-01-02T14:00",
-        "time": "2:00 PM",
-        "hour": 14.0,
-        "temp": 28,
-        "feels": 29,
-        "humidity": 41,
+        "iso": "2027-01-02T19:45",
+        "time": "7:45 PM",
+        "hour": 19.75,
+        "temp": 24,
+        "feels": 25,
+        "humidity": 58,
         "label": "Clear sky",
-        "icon": "☀️"
+        "icon": "🌙"
       },
       "high": 28,
       "low": 19,
@@ -433,6 +433,15 @@
           "humidity": 41,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2027-01-02T19:45",
+          "time": "7:45 PM",
+          "temp": 24,
+          "feels": 25,
+          "humidity": 58,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -454,6 +463,15 @@
         "humidity": 41,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2027-01-02T19:45",
+        "time": "7:45 PM",
+        "temp": 24,
+        "feels": 25,
+        "humidity": 58,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "wx_office": {
@@ -463,14 +481,14 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2027-01-02T14:00",
-        "time": "2:00 PM",
-        "hour": 14.0,
-        "temp": 29,
-        "feels": 29,
-        "humidity": 38,
+        "iso": "2027-01-02T19:45",
+        "time": "7:45 PM",
+        "hour": 19.75,
+        "temp": 25,
+        "feels": 25,
+        "humidity": 54,
         "label": "Clear sky",
-        "icon": "☀️"
+        "icon": "🌙"
       },
       "high": 29,
       "low": 18,
@@ -492,7 +510,7 @@
           "to": 17,
           "icon": "☀️",
           "label": "Clear sky",
-          "temp": 29,
+          "temp": 28,
           "rain": 0
         },
         {
@@ -532,6 +550,15 @@
           "humidity": 38,
           "label": "Clear sky",
           "icon": "☀️"
+        },
+        "Evening": {
+          "iso": "2027-01-02T19:45",
+          "time": "7:45 PM",
+          "temp": 25,
+          "feels": 25,
+          "humidity": 54,
+          "label": "Clear sky",
+          "icon": "🌙"
         }
       }
     },
@@ -553,6 +580,15 @@
         "humidity": 38,
         "label": "Clear sky",
         "icon": "☀️"
+      },
+      "Evening": {
+        "iso": "2027-01-02T19:45",
+        "time": "7:45 PM",
+        "temp": 25,
+        "feels": 25,
+        "humidity": 54,
+        "label": "Clear sky",
+        "icon": "🌙"
       }
     },
     "gold": {
@@ -671,14 +707,14 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2027-01-02T14:00",
-          "time": "2:00 PM",
-          "hour": 14.0,
-          "temp": 28,
-          "feels": 29,
-          "humidity": 41,
+          "iso": "2027-01-02T19:45",
+          "time": "7:45 PM",
+          "hour": 19.75,
+          "temp": 24,
+          "feels": 25,
+          "humidity": 58,
           "label": "Clear sky",
-          "icon": "☀️"
+          "icon": "🌙"
         },
         "high": 28,
         "low": 19,
@@ -740,6 +776,15 @@
             "humidity": 41,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2027-01-02T19:45",
+            "time": "7:45 PM",
+            "temp": 24,
+            "feels": 25,
+            "humidity": 58,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       },
@@ -750,14 +795,14 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2027-01-02T14:00",
-          "time": "2:00 PM",
-          "hour": 14.0,
-          "temp": 29,
-          "feels": 29,
-          "humidity": 38,
+          "iso": "2027-01-02T19:45",
+          "time": "7:45 PM",
+          "hour": 19.75,
+          "temp": 25,
+          "feels": 25,
+          "humidity": 54,
           "label": "Clear sky",
-          "icon": "☀️"
+          "icon": "🌙"
         },
         "high": 29,
         "low": 18,
@@ -779,7 +824,7 @@
             "to": 17,
             "icon": "☀️",
             "label": "Clear sky",
-            "temp": 29,
+            "temp": 28,
             "rain": 0
           },
           {
@@ -819,6 +864,15 @@
             "humidity": 38,
             "label": "Clear sky",
             "icon": "☀️"
+          },
+          "Evening": {
+            "iso": "2027-01-02T19:45",
+            "time": "7:45 PM",
+            "temp": 25,
+            "feels": 25,
+            "humidity": 54,
+            "label": "Clear sky",
+            "icon": "🌙"
           }
         }
       }
