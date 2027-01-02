@@ -2,7 +2,7 @@
   "sign": "Taurus",
   "date_ist": "Saturday, 02 January 2027",
   "date_key": "2027-01-02",
-  "fetched_ist": "02 Jan 2027, 03:25 AM IST",
+  "fetched_ist": "02 Jan 2027, 08:28 AM IST",
   "sources": [
     {
       "name": "GaneshaSpeaks",
@@ -188,9 +188,9 @@
       {
         "src": "GoodReturns",
         "label": "Hyderabad jewellers",
-        "k24": 12584,
-        "k22": 11535,
-        "change22": -15,
+        "k24": 12583,
+        "k22": 11534,
+        "change22": -1,
         "date": "2 January 2027",
         "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
       },
@@ -202,14 +202,18 @@
         "change22": null,
         "date": "02 January 2027",
         "url": "https://www.policybazaar.com/gold-rate/hyderabad/"
+      },
+      {
+        "src": "IBJA",
+        "label": "India benchmark (wholesale)",
+        "k22": 11344,
+        "k24": 12384,
+        "change22": null,
+        "date": "1 January 2027",
+        "url": "https://ibjarates.com/"
       }
     ],
     "trend": [
-      {
-        "date": "Dec 23, 2026",
-        "k22": 11560,
-        "k24": 12611
-      },
       {
         "date": "Dec 24, 2026",
         "k22": 11640,
@@ -254,6 +258,11 @@
         "date": "Jan 01, 2027",
         "k22": 11535,
         "k24": 12584
+      },
+      {
+        "date": "Jan 02, 2027",
+        "k22": 11534,
+        "k24": 12583
       }
     ]
   },
@@ -355,14 +364,14 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2027-01-02T03:15",
-        "time": "3:15 AM",
-        "hour": 3.25,
-        "temp": 20,
+        "iso": "2027-01-02T08:15",
+        "time": "8:15 AM",
+        "hour": 8.25,
+        "temp": 22,
         "feels": 22,
-        "humidity": 74,
+        "humidity": 62,
         "label": "Clear sky",
-        "icon": "🌙"
+        "icon": "☀️"
       },
       "high": 29,
       "low": 19,
@@ -406,9 +415,29 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2027-01-02T08:15",
+          "time": "8:15 AM",
+          "temp": 22,
+          "feels": 22,
+          "humidity": 62,
+          "label": "Clear sky",
+          "icon": "☀️"
+        }
+      }
     },
-    "wxlog_home": {},
+    "wxlog_home": {
+      "Morning": {
+        "iso": "2027-01-02T08:15",
+        "time": "8:15 AM",
+        "temp": 22,
+        "feels": 22,
+        "humidity": 62,
+        "label": "Clear sky",
+        "icon": "☀️"
+      }
+    },
     "wx_office": {
       "key": "office",
       "name": "Office",
@@ -416,14 +445,14 @@
       "label": "Clear sky",
       "icon": "☀️",
       "now": {
-        "iso": "2027-01-02T03:15",
-        "time": "3:15 AM",
-        "hour": 3.25,
-        "temp": 20,
+        "iso": "2027-01-02T08:15",
+        "time": "8:15 AM",
+        "hour": 8.25,
+        "temp": 22,
         "feels": 22,
-        "humidity": 75,
+        "humidity": 60,
         "label": "Clear sky",
-        "icon": "🌙"
+        "icon": "☀️"
       },
       "high": 30,
       "low": 18,
@@ -467,17 +496,37 @@
           "rain": 0
         }
       ],
-      "log": {}
+      "log": {
+        "Morning": {
+          "iso": "2027-01-02T08:15",
+          "time": "8:15 AM",
+          "temp": 22,
+          "feels": 22,
+          "humidity": 60,
+          "label": "Clear sky",
+          "icon": "☀️"
+        }
+      }
     },
-    "wxlog_office": {},
+    "wxlog_office": {
+      "Morning": {
+        "iso": "2027-01-02T08:15",
+        "time": "8:15 AM",
+        "temp": 22,
+        "feels": 22,
+        "humidity": 60,
+        "label": "Clear sky",
+        "icon": "☀️"
+      }
+    },
     "gold": {
       "rows": {
         "GoodReturns": {
           "src": "GoodReturns",
           "label": "Hyderabad jewellers",
-          "k24": 12584,
-          "k22": 11535,
-          "change22": -15,
+          "k24": 12583,
+          "k22": 11534,
+          "change22": -1,
           "date": "2 January 2027",
           "url": "https://www.goodreturns.in/gold-rates/hyderabad.html"
         },
@@ -490,14 +539,17 @@
           "date": "02 January 2027",
           "url": "https://www.policybazaar.com/gold-rate/hyderabad/"
         },
-        "IBJA": null
+        "IBJA": {
+          "src": "IBJA",
+          "label": "India benchmark (wholesale)",
+          "k22": 11344,
+          "k24": 12384,
+          "change22": null,
+          "date": "1 January 2027",
+          "url": "https://ibjarates.com/"
+        }
       },
       "trend": [
-        {
-          "date": "Dec 23, 2026",
-          "k22": 11560,
-          "k24": 12611
-        },
         {
           "date": "Dec 24, 2026",
           "k22": 11640,
@@ -542,6 +594,11 @@
           "date": "Jan 01, 2027",
           "k22": 11535,
           "k24": 12584
+        },
+        {
+          "date": "Jan 02, 2027",
+          "k22": 11534,
+          "k24": 12583
         }
       ]
     }
@@ -578,14 +635,14 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2027-01-02T03:15",
-          "time": "3:15 AM",
-          "hour": 3.25,
-          "temp": 20,
+          "iso": "2027-01-02T08:15",
+          "time": "8:15 AM",
+          "hour": 8.25,
+          "temp": 22,
           "feels": 22,
-          "humidity": 74,
+          "humidity": 62,
           "label": "Clear sky",
-          "icon": "🌙"
+          "icon": "☀️"
         },
         "high": 29,
         "low": 19,
@@ -629,7 +686,17 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2027-01-02T08:15",
+            "time": "8:15 AM",
+            "temp": 22,
+            "feels": 22,
+            "humidity": 62,
+            "label": "Clear sky",
+            "icon": "☀️"
+          }
+        }
       },
       {
         "key": "office",
@@ -638,14 +705,14 @@
         "label": "Clear sky",
         "icon": "☀️",
         "now": {
-          "iso": "2027-01-02T03:15",
-          "time": "3:15 AM",
-          "hour": 3.25,
-          "temp": 20,
+          "iso": "2027-01-02T08:15",
+          "time": "8:15 AM",
+          "hour": 8.25,
+          "temp": 22,
           "feels": 22,
-          "humidity": 75,
+          "humidity": 60,
           "label": "Clear sky",
-          "icon": "🌙"
+          "icon": "☀️"
         },
         "high": 30,
         "low": 18,
@@ -689,7 +756,17 @@
             "rain": 0
           }
         ],
-        "log": {}
+        "log": {
+          "Morning": {
+            "iso": "2027-01-02T08:15",
+            "time": "8:15 AM",
+            "temp": 22,
+            "feels": 22,
+            "humidity": 60,
+            "label": "Clear sky",
+            "icon": "☀️"
+          }
+        }
       }
     ]
   }
